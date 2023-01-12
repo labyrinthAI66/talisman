@@ -1,4 +1,5 @@
 import { Metadata, TypeRegistry } from "@polkadot/types"
+import { BN } from "@polkadot/util"
 import {
   AddressesByToken,
   Amount,
@@ -25,13 +26,13 @@ import log from "./log"
 type ModuleType = "substrate-assets"
 
 const subAssetTokenId = (chainId: ChainId, assetId: string, tokenSymbol: string) =>
-  `${chainId}-substrate-assets-${assetId}-${tokenSymbol}`.toLowerCase()
+  `${chainId}-substrate-assets-${assetId}-${tokenSymbol}`.toLowerCase().replace(/ /g, "-")
 
 export type SubAssetsToken = NewTokenType<
   ModuleType,
   {
     existentialDeposit: string
-    assetId: number
+    assetId: string
     isFrozen: boolean
     chain: { id: ChainId }
   }
@@ -51,7 +52,7 @@ export type SubAssetsChainMeta = {
 
 export type SubAssetsModuleConfig = {
   tokens?: Array<{
-    assetId: number
+    assetId: string | number
     symbol?: string
     coingeckoId?: string
   }>
@@ -173,12 +174,17 @@ export const SubAssetsModule: BalanceModule<
 
           keepTypes.add(type.id)
 
-          // TODO: Handle other types
-          // (all chains so far are only using Composite for balances,
-          // but later on for other use cases we'll need to at least also handle 'Variant' types)
-          if (type?.type?.def?.__kind === "Composite") {
+          if (type?.type?.def?.__kind === "Array") addDependentTypes([type.type.def.value.type])
+          if (type?.type?.def?.__kind === "Compact") addDependentTypes([type.type.def.value.type])
+          if (type?.type?.def?.__kind === "Composite")
             addDependentTypes(type.type.def.value.fields.map(({ type }) => type))
-          }
+          if (type?.type?.def?.__kind === "Sequence") addDependentTypes([type.type.def.value.type])
+          if (type?.type?.def?.__kind === "Tuple")
+            addDependentTypes(type.type.def.value.map((type) => type))
+          if (type?.type?.def?.__kind === "Variant")
+            addDependentTypes(
+              type.type.def.value.variants.flatMap(({ fields }) => fields.map(({ type }) => type))
+            )
         }
       }
 
@@ -212,17 +218,17 @@ export const SubAssetsModule: BalanceModule<
   ) {
     const { isTestnet, metadata: metadataRpc, metadataVersion } = chainMeta
 
+    const registry = new TypeRegistry()
+    if (metadataRpc !== null && metadataVersion >= 14)
+      registry.setMetadata(new Metadata(registry, metadataRpc))
+
     const tokens: Record<string, SubAssetsToken> = {}
     for (const tokenConfig of moduleConfig?.tokens || []) {
       try {
-        const assetId = tokenConfig.assetId
+        const assetId = new BN(tokenConfig.assetId)
 
-        const registry = new TypeRegistry()
-        if (metadataRpc !== null && metadataVersion >= 14)
-          registry.setMetadata(new Metadata(registry, metadataRpc))
-
-        const assetQuery = new StorageHelper(registry, "assets", "asset", tokenConfig.assetId)
-        const metadataQuery = new StorageHelper(registry, "assets", "metadata", tokenConfig.assetId)
+        const assetQuery = new StorageHelper(registry, "assets", "asset", assetId)
+        const metadataQuery = new StorageHelper(registry, "assets", "metadata", assetId)
 
         const [
           // e.g.
@@ -270,7 +276,7 @@ export const SubAssetsModule: BalanceModule<
         const coingeckoId =
           typeof tokenConfig.coingeckoId === "string" ? tokenConfig.coingeckoId : undefined
 
-        const id = subAssetTokenId(chainId, assetId.toString(), symbol)
+        const id = subAssetTokenId(chainId, assetId.toString(10), symbol)
         const token: SubAssetsToken = {
           id,
           type: "substrate-assets",
@@ -280,7 +286,7 @@ export const SubAssetsModule: BalanceModule<
           logo: githubTokenLogoUrl(id),
           coingeckoId,
           existentialDeposit,
-          assetId,
+          assetId: assetId.toString(10),
           isFrozen,
           chain: { id: chainId },
         }
