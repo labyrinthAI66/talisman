@@ -229,7 +229,7 @@ export const SubTokensModule: BalanceModule<
       } catch (error) {
         log.error(
           `Failed to build substrate-tokens token ${tokenConfig.onChainId} (${tokenConfig.symbol}) on ${chainId}`,
-          error
+          (error as Error)?.message ?? error
         )
         continue
       }
