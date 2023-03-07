@@ -9,7 +9,7 @@ import { useForm } from "react-hook-form"
 import { Button, FormFieldContainer, FormFieldInputText } from "talisman-ui"
 import * as yup from "yup"
 
-import { ContactModalProps } from "./types"
+import { ExistingContactModalProps } from "./types"
 
 type FormValues = {
   name: string
@@ -26,7 +26,7 @@ const ANALYTICS_PAGE: AnalyticsPage = {
   page: "Address book contact edit",
 }
 
-export const ContactEditModal = ({ contact, isOpen, close }: ContactModalProps) => {
+export const ContactEditModal = ({ contact, isOpen, close }: ExistingContactModalProps) => {
   const { edit } = useAddressBook()
   const {
     register,
