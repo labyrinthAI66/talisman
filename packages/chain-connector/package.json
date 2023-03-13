@@ -27,6 +27,7 @@
   },
   "dependencies": {
     "@talismn/chaindata-provider": "workspace:^",
+    "@talismn/connection-meta": "workspace:^",
     "@talismn/util": "workspace:^",
     "anylogger": "^1.0.11"
   },
