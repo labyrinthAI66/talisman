@@ -1,66 +1,8 @@
 export const evmNetworks = [
   {
-    id: "10248",
-    isTestnet: false,
-    sortIndex: 3,
-    name: "0XTade",
-    themeColor: "#505050",
-    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
-    nativeToken: null,
-    tokens: [],
-    explorerUrl: "https://www.0xtscan.com",
-    rpcs: [
-      {
-        url: "https://node.0xtchain.com",
-      },
-    ],
-    substrateChain: null,
-    balancesConfig: [
-      {
-        moduleType: "evm-native",
-        moduleConfig: {
-          symbol: "0XT",
-          decimals: 18,
-          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/unknown.svg",
-        },
-      },
-    ],
-    balancesMetadata: [],
-    isDefault: false,
-  },
-  {
-    id: "846000",
-    isTestnet: false,
-    sortIndex: 5,
-    name: "4GoodNetwork",
-    themeColor: "#505050",
-    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
-    nativeToken: null,
-    tokens: [],
-    explorerUrl: null,
-    rpcs: [
-      {
-        url: "https://chain.deptofgood.com",
-      },
-    ],
-    substrateChain: null,
-    balancesConfig: [
-      {
-        moduleType: "evm-native",
-        moduleConfig: {
-          symbol: "APTA",
-          decimals: 18,
-          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/unknown.svg",
-        },
-      },
-    ],
-    balancesMetadata: [],
-    isDefault: false,
-  },
-  {
     id: "787",
     isTestnet: false,
-    sortIndex: 7,
+    sortIndex: 6,
     name: "Acala",
     themeColor: "#e61059",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/acala.svg",
@@ -91,12 +33,12 @@ export const evmNetworks = [
       },
     ],
     balancesMetadata: [],
-    isDefault: true,
+    isDefault: false,
   },
   {
     id: "47",
     isTestnet: false,
-    sortIndex: 8,
+    sortIndex: 7,
     name: "Acria IntelliChain",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -126,7 +68,7 @@ export const evmNetworks = [
   {
     id: "7576",
     isTestnet: false,
-    sortIndex: 10,
+    sortIndex: 9,
     name: "Adil Chain V2 Mainnet",
     themeColor: "#ffcc00",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/adil.webp",
@@ -155,7 +97,7 @@ export const evmNetworks = [
   {
     id: "123456",
     isTestnet: false,
-    sortIndex: 11,
+    sortIndex: 10,
     name: "ADIL Devnet",
     themeColor: "#ffcc00",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/adil.webp",
@@ -184,7 +126,7 @@ export const evmNetworks = [
   {
     id: "84886",
     isTestnet: false,
-    sortIndex: 12,
+    sortIndex: 11,
     name: "Aerie Network",
     themeColor: "#2b358f",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/aerie.webp",
@@ -214,7 +156,7 @@ export const evmNetworks = [
   {
     id: "9990",
     isTestnet: false,
-    sortIndex: 13,
+    sortIndex: 12,
     name: "Agung Network",
     themeColor: "#10c3c9",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/agung.webp",
@@ -243,7 +185,7 @@ export const evmNetworks = [
   {
     id: "1319",
     isTestnet: false,
-    sortIndex: 14,
+    sortIndex: 13,
     name: "AIA Mainnet",
     themeColor: "#2261e6",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/aia.webp",
@@ -281,7 +223,7 @@ export const evmNetworks = [
   {
     id: "168",
     isTestnet: false,
-    sortIndex: 15,
+    sortIndex: 14,
     name: "AIOZ Network",
     themeColor: "#27201e",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/aioz.webp",
@@ -311,7 +253,7 @@ export const evmNetworks = [
   {
     id: "16718",
     isTestnet: false,
-    sortIndex: 16,
+    sortIndex: 15,
     name: "AirDAO Mainnet",
     themeColor: "#ffffff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/airdao.webp",
@@ -339,38 +281,9 @@ export const evmNetworks = [
     isDefault: false,
   },
   {
-    id: "200625",
-    isTestnet: false,
-    sortIndex: 18,
-    name: "Akroma",
-    themeColor: "#505050",
-    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
-    nativeToken: null,
-    tokens: [],
-    explorerUrl: null,
-    rpcs: [
-      {
-        url: "https://remote.akroma.io",
-      },
-    ],
-    substrateChain: null,
-    balancesConfig: [
-      {
-        moduleType: "evm-native",
-        moduleConfig: {
-          symbol: "AKA",
-          decimals: 18,
-          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/unknown.svg",
-        },
-      },
-    ],
-    balancesMetadata: [],
-    isDefault: false,
-  },
-  {
     id: "201018",
     isTestnet: false,
-    sortIndex: 19,
+    sortIndex: 18,
     name: "Alaya Mainnet",
     themeColor: "#84699d",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/alaya.webp",
@@ -400,7 +313,7 @@ export const evmNetworks = [
   {
     id: "651940",
     isTestnet: false,
-    sortIndex: 21,
+    sortIndex: 20,
     name: "ALL Mainnet",
     themeColor: "#95978b",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/alltra.webp",
@@ -429,7 +342,7 @@ export const evmNetworks = [
   {
     id: "8738",
     isTestnet: false,
-    sortIndex: 22,
+    sortIndex: 21,
     name: "Alph Network",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -456,41 +369,9 @@ export const evmNetworks = [
     isDefault: false,
   },
   {
-    id: "111222333444",
-    isTestnet: false,
-    sortIndex: 23,
-    name: "Alphabet Mainnet",
-    themeColor: "#8c8f97",
-    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/alphabetnetwork.svg",
-    nativeToken: null,
-    tokens: [],
-    explorerUrl: "https://scan.alphabetnetwork.org",
-    rpcs: [
-      {
-        url: "https://londonpublic.alphabetnetwork.org",
-      },
-      {
-        url: "https://main-rpc.com",
-      },
-    ],
-    substrateChain: null,
-    balancesConfig: [
-      {
-        moduleType: "evm-native",
-        moduleConfig: {
-          symbol: "ALT",
-          decimals: 18,
-          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/unknown.svg",
-        },
-      },
-    ],
-    balancesMetadata: [],
-    isDefault: false,
-  },
-  {
     id: "2330",
     isTestnet: false,
-    sortIndex: 25,
+    sortIndex: 24,
     name: "Altcoinchain",
     themeColor: "#ffffff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/altcoinchain.webp",
@@ -519,7 +400,7 @@ export const evmNetworks = [
   {
     id: "4000003",
     isTestnet: false,
-    sortIndex: 26,
+    sortIndex: 25,
     name: "AltLayer Zero Gas Network",
     themeColor: "#6767ab",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/altlayer.webp",
@@ -546,41 +427,9 @@ export const evmNetworks = [
     isDefault: false,
   },
   {
-    id: "3797",
-    isTestnet: false,
-    sortIndex: 27,
-    name: "AlveyChain Mainnet",
-    themeColor: "#f3fa19",
-    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/alveychain.webp",
-    nativeToken: null,
-    tokens: [],
-    explorerUrl: "https://alveyscan.com",
-    rpcs: [
-      {
-        url: "https://rpc.alveychain.com/rpc",
-      },
-      {
-        url: "https://rpc2.alvey.io/rpc",
-      },
-    ],
-    substrateChain: null,
-    balancesConfig: [
-      {
-        moduleType: "evm-native",
-        moduleConfig: {
-          symbol: "ALV",
-          decimals: 18,
-          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/unknown.svg",
-        },
-      },
-    ],
-    balancesMetadata: [],
-    isDefault: false,
-  },
-  {
     id: "1314",
     isTestnet: false,
-    sortIndex: 28,
+    sortIndex: 27,
     name: "Alyx Mainnet",
     themeColor: "#70abf7",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/alyx.webp",
@@ -609,7 +458,7 @@ export const evmNetworks = [
   {
     id: "880",
     isTestnet: false,
-    sortIndex: 29,
+    sortIndex: 28,
     name: "Ambros Chain Mainnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -638,7 +487,7 @@ export const evmNetworks = [
   {
     id: "180",
     isTestnet: false,
-    sortIndex: 30,
+    sortIndex: 29,
     name: "AME Chain Mainnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -668,7 +517,7 @@ export const evmNetworks = [
   {
     id: "1388",
     isTestnet: false,
-    sortIndex: 32,
+    sortIndex: 31,
     name: "AmStar Mainnet",
     themeColor: "#23bfca",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/amstar.webp",
@@ -697,7 +546,7 @@ export const evmNetworks = [
   {
     id: "14288640",
     isTestnet: false,
-    sortIndex: 33,
+    sortIndex: 32,
     name: "Anduschain Mainnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -727,7 +576,7 @@ export const evmNetworks = [
   {
     id: "421613",
     isTestnet: false,
-    sortIndex: 34,
+    sortIndex: 33,
     name: "Arbitrum Goerli",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -759,7 +608,7 @@ export const evmNetworks = [
   {
     id: "42170",
     isTestnet: false,
-    sortIndex: 35,
+    sortIndex: 34,
     name: "Arbitrum Nova",
     themeColor: "#e57310",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/42170.svg",
@@ -862,6 +711,14 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/nftearth.webp",
             },
             {
+              symbol: "GG",
+              coingeckoId: "reboot",
+              contractAddress: "0x000000000026839b3f4181f2cf69336af6153b99",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/reboot.webp",
+            },
+            {
               symbol: "SQUAD",
               coingeckoId: "squad",
               contractAddress: "0x223fb0ceb2c6e5310264efe38151d7d083db91f1",
@@ -893,38 +750,9 @@ export const evmNetworks = [
     isDefault: false,
   },
   {
-    id: "200",
-    isTestnet: false,
-    sortIndex: 36,
-    name: "Arbitrum on xDai",
-    themeColor: "#505050",
-    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
-    nativeToken: null,
-    tokens: [],
-    explorerUrl: "https://blockscout.com/xdai/arbitrum",
-    rpcs: [
-      {
-        url: "https://arbitrum.xdaichain.com/",
-      },
-    ],
-    substrateChain: null,
-    balancesConfig: [
-      {
-        moduleType: "evm-native",
-        moduleConfig: {
-          symbol: "xDAI",
-          decimals: 18,
-          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/unknown.svg",
-        },
-      },
-    ],
-    balancesMetadata: [],
-    isDefault: false,
-  },
-  {
     id: "42161",
     isTestnet: false,
-    sortIndex: 37,
+    sortIndex: 36,
     name: "Arbitrum One",
     themeColor: "#2d374b",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/42161.svg",
@@ -1236,14 +1064,6 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/aitom.webp",
             },
             {
-              symbol: "aCRV",
-              coingeckoId: "aladdin-cvxcrv",
-              contractAddress: "0xebf1f92d4384118bfb91b4496660a95931c92861",
-              decimals: 18,
-              isDefault: false,
-              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/aladdin-cvxcrv.webp",
-            },
-            {
               symbol: "ALIEN",
               coingeckoId: "alienfi",
               contractAddress: "0x6740acb82ac5c63a7ad2397ee1faed7c788f5f8c",
@@ -1332,20 +1152,20 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/ankreth.webp",
             },
             {
-              symbol: "MATTER",
-              coingeckoId: "antimatter",
-              contractAddress: "0xaaa62d9584cbe8e4d68a43ec91bff4ff1fadb202",
-              decimals: 18,
-              isDefault: false,
-              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/antimatter.webp",
-            },
-            {
               symbol: "ANT",
               coingeckoId: "antspace",
               contractAddress: "0x4406509b532b111bd39b5b579561001cbf0d7acf",
               decimals: 9,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/antspace.webp",
+            },
+            {
+              symbol: "AI",
+              coingeckoId: "any-inu",
+              contractAddress: "0x2598c30330d5771ae9f983979209486ae26de875",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/any-inu.webp",
             },
             {
               symbol: "BANANA",
@@ -1454,7 +1274,7 @@ export const evmNetworks = [
             {
               symbol: "ARBI",
               coingeckoId: "arbitrum-ecosystem-index",
-              contractAddress: "0xb1947d7596840d0a14d30cca91be69ddc24ab75d",
+              contractAddress: "0x4810e5a7741ea5fdbb658eda632ddfac3b19e3c6",
               decimals: 18,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/arbitrum-ecosystem-index.webp",
@@ -1604,20 +1424,20 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/aurory.webp",
             },
             {
-              symbol: "DCA",
-              coingeckoId: "autodca",
-              contractAddress: "0x965f298e4ade51c0b0bb24e3369deb6c7d5b3951",
-              decimals: 18,
-              isDefault: false,
-              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/autodca.webp",
-            },
-            {
               symbol: "ATE",
               coingeckoId: "autoearn-token",
               contractAddress: "0xd5da32ad4c7510457c0e46fa4332f75f6c4c4dc0",
               decimals: 18,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/autoearn-token.webp",
+            },
+            {
+              symbol: "Avive",
+              coingeckoId: "avive",
+              contractAddress: "0x5117f4ad0bc70dbb3b05bf39a1ec1ee40dd67654",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/avive.webp",
             },
             {
               symbol: "AXL",
@@ -1684,6 +1504,14 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/balancer.webp",
             },
             {
+              symbol: "RDNT-WETH",
+              coingeckoId: "balancer-80-rdnt-20-weth",
+              contractAddress: "0x32df62dc3aed2cd6224193052ce665dc18165841",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/unknown.svg",
+            },
+            {
               symbol: "BBO",
               coingeckoId: "bamboo-token-c90b31ff-8355-41d6-a495-2b16418524c2",
               contractAddress: "0x86efb351b092a32d833a1ad7374d9bf0fc164aab",
@@ -1698,6 +1526,14 @@ export const evmNetworks = [
               decimals: 18,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/banana-coin.webp",
+            },
+            {
+              symbol: "BARK",
+              coingeckoId: "bark-ai",
+              contractAddress: "0x70ba1a777b3f639c58fd5bc6a5c8780ddcef533b",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/bark-ai.webp",
             },
             {
               symbol: "BOND",
@@ -1748,6 +1584,14 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/biconomy.webp",
             },
             {
+              symbol: "XBIT",
+              coingeckoId: "bitago",
+              contractAddress: "0xc4a0e0915d538b5ec2e6895261d34f70c64fb13d",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/bitago.webp",
+            },
+            {
               symbol: "BTC.b",
               coingeckoId: "bitcoin-avalanche-bridged-btc-b",
               contractAddress: "0x2297aebd383787a160dd0d9f71508148769342e3",
@@ -1770,6 +1614,14 @@ export const evmNetworks = [
               decimals: 18,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/black-rabbit-ai.webp",
+            },
+            {
+              symbol: "BLOB",
+              coingeckoId: "blobcoin",
+              contractAddress: "0x91c0ab2e50db1afe9e673bbb1fd5a3e0e4adf1f9",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/blobcoin.webp",
             },
             {
               symbol: "BLOK",
@@ -1804,12 +1656,36 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/bolide.webp",
             },
             {
+              symbol: "BONER",
+              coingeckoId: "boner",
+              contractAddress: "0xf9ca0ec182a94f6231df9b14bd147ef7fb9fa17c",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/boner.webp",
+            },
+            {
               symbol: "Bonk",
               coingeckoId: "bonk",
               contractAddress: "0x09199d9a5f4448d0848e4395d065e1ad9c4a1f74",
               decimals: 5,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/bonk.webp",
+            },
+            {
+              symbol: "BOO",
+              coingeckoId: "boo-2",
+              contractAddress: "0x28514bd097d5f9ecea778cc7a4ca4bac5fedb0b6",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/boo-2.webp",
+            },
+            {
+              symbol: "Boop",
+              coingeckoId: "boop-2",
+              contractAddress: "0x13a7dedb7169a17be92b0e3c7c2315b46f4772b3",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/boop-2.webp",
             },
             {
               symbol: "axlSOMM",
@@ -1964,14 +1840,6 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/checkdot.webp",
             },
             {
-              symbol: "Chibi",
-              coingeckoId: "chibi-finance",
-              contractAddress: "0xb3180df05e46f9fcdd589a2023470a9007df01ca",
-              decimals: 18,
-              isDefault: false,
-              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/chibi-finance.webp",
-            },
-            {
               symbol: "Cr",
               coingeckoId: "chromium-dollar",
               contractAddress: "0xe018c227bc84e44c96391d3067fab5a9a46b7e62",
@@ -2044,14 +1912,6 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/connext.webp",
             },
             {
-              symbol: "COTI",
-              coingeckoId: "coti",
-              contractAddress: "0x6fe14d3cc2f7bddffba5cdb3bbe7467dd81ea101",
-              decimals: 18,
-              isDefault: false,
-              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/coti.webp",
-            },
-            {
               symbol: "CRAZYRABBIT",
               coingeckoId: "crazyrabbit",
               contractAddress: "0xe4177c1400a8eee1799835dcde2489c6f0d5d616",
@@ -2098,22 +1958,6 @@ export const evmNetworks = [
               decimals: 18,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/crypto-index-pool.webp",
-            },
-            {
-              symbol: "CVI",
-              coingeckoId: "crypto-volatility-token",
-              contractAddress: "0x8096ad3107715747361acefe685943bfb427c722",
-              decimals: 18,
-              isDefault: false,
-              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/crypto-volatility-token.webp",
-            },
-            {
-              symbol: "ZOON",
-              coingeckoId: "cryptozoon-arb",
-              contractAddress: "0xc614d40998dc18e51d4070756c9112c0dc8374e1",
-              decimals: 18,
-              isDefault: false,
-              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/cryptozoon-arb.webp",
             },
             {
               symbol: "CRV",
@@ -2198,7 +2042,7 @@ export const evmNetworks = [
             {
               symbol: "gDEX",
               coingeckoId: "dexfi-governance",
-              contractAddress: "0xda064d44871ba31dae33a65b3e23b37e44e9168a",
+              contractAddress: "0x92a212d9f5eef0b262ac7d84aea64a0d0758b94f",
               decimals: 18,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/dexfi-governance.webp",
@@ -2484,9 +2328,17 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/dxdao.webp",
             },
             {
+              symbol: "ECLIP",
+              coingeckoId: "eclipse-fi",
+              contractAddress: "0x93ca0d85837ff83158cd14d65b169cdb223b1921",
+              decimals: 6,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/eclipse-fi.webp",
+            },
+            {
               symbol: "EDG",
               coingeckoId: "edgeware",
-              contractAddress: "0x6e7118b82fb9608342c288a90eeb5e614aaee2e9",
+              contractAddress: "0x4e0da40b9063dc48364c1c0ffb4ae9d091fc2270",
               decimals: 18,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/edgeware.webp",
@@ -2676,12 +2528,28 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/unknown.svg",
             },
             {
+              symbol: "FLAME",
+              coingeckoId: "flame-2",
+              contractAddress: "0x4a7779abed707a9c7deadbbef5c15f3e52370a99",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/flame-2.webp",
+            },
+            {
               symbol: "FLASH",
               coingeckoId: "flash-stake",
               contractAddress: "0xc628534100180582e43271448098cb2c185795bd",
               decimals: 18,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/flash-stake.webp",
+            },
+            {
+              symbol: "FFM",
+              coingeckoId: "florence-finance-medici",
+              contractAddress: "0x3269a3c00ab86c753856fd135d97b87facb0d848",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/florence-finance-medici.webp",
             },
             {
               symbol: "fUSDC",
@@ -2876,14 +2744,6 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/ghast.webp",
             },
             {
-              symbol: "GLSD",
-              coingeckoId: "glsd-coin",
-              contractAddress: "0xf40f19cafaaa25bf9b52134646c6e325e76e0e93",
-              decimals: 18,
-              isDefault: false,
-              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/glsd-coin.webp",
-            },
-            {
               symbol: "GMBL",
               coingeckoId: "gmbl-computer-chip",
               contractAddress: "0xe9a5af50874c0ef2748b5db70104b5ccb5557f6d",
@@ -3026,6 +2886,14 @@ export const evmNetworks = [
               decimals: 18,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/granary.webp",
+            },
+            {
+              symbol: "GRIMACE",
+              coingeckoId: "grimace",
+              contractAddress: "0x764bfc309090e7f93edce53e5befa374cdcb7b8e",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/grimace.webp",
             },
             {
               symbol: "GUARD",
@@ -3228,6 +3096,14 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/indexed-finance.webp",
             },
             {
+              symbol: "ITP",
+              coingeckoId: "interport-token",
+              contractAddress: "0x2b1d36f5b61addaf7da7ebbd11b35fd8cfb0de31",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/interport-token.webp",
+            },
+            {
               symbol: "iUSD",
               coingeckoId: "izumi-bond-usd",
               contractAddress: "0x0a3bb08b3a15a19b4de82f8acfc862606fb69a2d",
@@ -3314,14 +3190,6 @@ export const evmNetworks = [
               decimals: 18,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/kewl.webp",
-            },
-            {
-              symbol: "KOKO",
-              coingeckoId: "kokomo-finance",
-              contractAddress: "0x7da25bc4cfaed3f29414c6779676e53b19a356f5",
-              decimals: 18,
-              isDefault: false,
-              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/kokomo-finance.webp",
             },
             {
               symbol: "KOM",
@@ -3870,7 +3738,7 @@ export const evmNetworks = [
             {
               symbol: "NISHIB",
               coingeckoId: "nitroshiba",
-              contractAddress: "0x4dad357726b41bb8932764340ee9108cc5ad33a0",
+              contractAddress: "0x910d3c72c5177c3f1bfb0863b793ec23fa7f6990",
               decimals: 18,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/nitroshiba.webp",
@@ -3882,6 +3750,14 @@ export const evmNetworks = [
               decimals: 18,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/noisegpt.webp",
+            },
+            {
+              symbol: "NOLA",
+              coingeckoId: "nola",
+              contractAddress: "0xf8388c2b6edf00e2e27eef5200b1befb24ce141d",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/nola.webp",
             },
             {
               symbol: "GO!",
@@ -3964,6 +3840,14 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/olympus.webp",
             },
             {
+              symbol: "OMNI",
+              coingeckoId: "omnicat",
+              contractAddress: "0x9e20461bc2c4c980f62f1b279d71734207a6a356",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/omnicat.webp",
+            },
+            {
               symbol: "OSEA",
               coingeckoId: "omnisea",
               contractAddress: "0xc72633f995e98ac3bb8a89e6a9c4af335c3d6e44",
@@ -4012,6 +3896,14 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/openleverage.webp",
             },
             {
+              symbol: "OPUL",
+              coingeckoId: "opulous",
+              contractAddress: "0x0c5fa0e07949f941a6c2c29a008252db1527d6ee",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/opulous.webp",
+            },
+            {
               symbol: "opxveSLIZ",
               coingeckoId: "opxsliz",
               contractAddress: "0xd29f8a9e76ef42ba9f749583ed07cae7bfaec389",
@@ -4042,14 +3934,6 @@ export const evmNetworks = [
               decimals: 18,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/otterhome.webp",
-            },
-            {
-              symbol: "OVL",
-              coingeckoId: "overlay-protocol",
-              contractAddress: "0x4305c4bc521b052f17d389c2fe9d37cabeb70d54",
-              decimals: 18,
-              isDefault: false,
-              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/overlay-protocol.webp",
             },
             {
               symbol: "DAI+",
@@ -4284,6 +4168,14 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/poison-finance.webp",
             },
             {
+              symbol: "FIN",
+              coingeckoId: "poolshark",
+              contractAddress: "0x903ca00944d0b51e50d9f4fc96167c89f211542a",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/poolshark.webp",
+            },
+            {
               symbol: "POP",
               coingeckoId: "popcorn",
               contractAddress: "0x68ead55c258d6fa5e46d67fc90f53211eab885be",
@@ -4306,6 +4198,14 @@ export const evmNetworks = [
               decimals: 18,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/possum.webp",
+            },
+            {
+              symbol: "POST",
+              coingeckoId: "post-tech",
+              contractAddress: "0xc29b9c4f45fd4f07768cf913acde0c7772b47124",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/post-tech.webp",
             },
             {
               symbol: "PREMIA",
@@ -4380,12 +4280,12 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/radiant-capital.webp",
             },
             {
-              symbol: "RADT",
-              coingeckoId: "radiate-protocol",
-              contractAddress: "0x7ca0b5ca80291b1feb2d45702ffe56a7a53e7a97",
+              symbol: "RDP",
+              coingeckoId: "radpie",
+              contractAddress: "0x54bdbf3ce36f451ec61493236b8e6213ac87c0f6",
               decimals: 18,
               isDefault: false,
-              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/radiate-protocol.webp",
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/radpie.webp",
             },
             {
               symbol: "RAM",
@@ -4418,6 +4318,14 @@ export const evmNetworks = [
               decimals: 18,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/rb-share.webp",
+            },
+            {
+              symbol: "GG",
+              coingeckoId: "reboot",
+              contractAddress: "0x000000000026839b3f4181f2cf69336af6153b99",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/reboot.webp",
             },
             {
               symbol: "REKT",
@@ -4556,6 +4464,14 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/sanctum-coin.webp",
             },
             {
+              symbol: "SAT",
+              coingeckoId: "sathosi-airlines-token",
+              contractAddress: "0x17eb7c08c4057b6c270dc0549745adbc874eb15b",
+              decimals: 8,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/sathosi-airlines-token.webp",
+            },
+            {
               symbol: "svBTC",
               coingeckoId: "savvy-btc",
               contractAddress: "0xeee18334c414a47fb886a7317e1885b2bfb8c2a6",
@@ -4652,6 +4568,14 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/silo-finance.webp",
             },
             {
+              symbol: "SIZE",
+              coingeckoId: "size-2",
+              contractAddress: "0x939727d85d99d0ac339bf1b76dfe30ca27c19067",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/size-2.webp",
+            },
+            {
               symbol: "SDEX",
               coingeckoId: "smardex",
               contractAddress: "0xabd587f2607542723b17f14d00d99b987c29b074",
@@ -4666,6 +4590,14 @@ export const evmNetworks = [
               decimals: 18,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/smart-aliens.webp",
+            },
+            {
+              symbol: "SMOL",
+              coingeckoId: "smolcoin",
+              contractAddress: "0x9e64d3b9e8ec387a9a58ced80b71ed815f8d82b5",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/smolcoin.webp",
             },
             {
               symbol: "SLIZ",
@@ -4778,14 +4710,6 @@ export const evmNetworks = [
               decimals: 18,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/stacktical.webp",
-            },
-            {
-              symbol: "stACME",
-              coingeckoId: "staked-acme",
-              contractAddress: "0x7ac168c81f4f3820fa3f22603ce5864d6ab3c547",
-              decimals: 8,
-              isDefault: false,
-              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/staked-acme.webp",
             },
             {
               symbol: "stEUR",
@@ -5180,6 +5104,14 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/uniswap.webp",
             },
             {
+              symbol: "ULS",
+              coingeckoId: "units-limited-supply",
+              contractAddress: "0x0cdbbc7fe1c8da0cc41ba96d7edb4cce5982f23f",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/units-limited-supply.webp",
+            },
+            {
               symbol: "UTS",
               coingeckoId: "unitus-2",
               contractAddress: "0x3b6564b5da73a41d3a66e6558a98fd0e9e1e77ad",
@@ -5270,7 +5202,7 @@ export const evmNetworks = [
             {
               symbol: "USDEX+",
               coingeckoId: "usdex-8136b88a-eceb-4eaf-b910-9578cbc70136",
-              contractAddress: "0x2c093f7d7db41057a2ddd3cb1ad8b4e9c3dffbec",
+              contractAddress: "0x4117ec0a779448872d3820f37ba2060ae0b7c34b",
               decimals: 18,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/usdex-8136b88a-eceb-4eaf-b910-9578cbc70136.webp",
@@ -5332,6 +5264,14 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/vesta-stable.webp",
             },
             {
+              symbol: "Vim",
+              coingeckoId: "vimverse",
+              contractAddress: "0xac6e188a5a1ba58c0b3e54767f407502366f5426",
+              decimals: 9,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/vimverse.webp",
+            },
+            {
               symbol: "Volta",
               coingeckoId: "volta-club",
               contractAddress: "0x9b06f3c5de42d4623d7a2bd940ec735103c68a76",
@@ -5354,6 +5294,14 @@ export const evmNetworks = [
               decimals: 18,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/wagmi-2.webp",
+            },
+            {
+              symbol: "GBL",
+              coingeckoId: "waweswaps-global-token",
+              contractAddress: "0xc14a7747cfec02cfea62e72bb93538de6b2078e6",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/waweswaps-global-token.webp",
             },
             {
               symbol: "W3N",
@@ -5402,6 +5350,14 @@ export const evmNetworks = [
               decimals: 18,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/white-lotus.webp",
+            },
+            {
+              symbol: "WNT",
+              coingeckoId: "wicrypt",
+              contractAddress: "0xad4b9c1fbf4923061814dd9d5732eb703faa53d4",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/wicrypt.webp",
             },
             {
               symbol: "WINR",
@@ -5484,6 +5440,14 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/wrapped-usdr.webp",
             },
             {
+              symbol: "XAI",
+              coingeckoId: "xai-blockchain",
+              contractAddress: "0x4cb9a7ae498cedcbb5eae9f25736ae7d428c9d66",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/xai-blockchain.webp",
+            },
+            {
               symbol: "XB",
               coingeckoId: "xblue-finance",
               contractAddress: "0x50aa7a13b28eea97dc6c3f5e8aaa7fe512e7306d",
@@ -5530,6 +5494,14 @@ export const evmNetworks = [
               decimals: 18,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/xpet-tech.webp",
+            },
+            {
+              symbol: "BPET",
+              coingeckoId: "xpet-tech-bpet",
+              contractAddress: "0x6daf586b7370b14163171544fca24abcc0862ac5",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/xpet-tech-bpet.webp",
             },
             {
               symbol: "XRAI",
@@ -5618,6 +5590,14 @@ export const evmNetworks = [
               decimals: 18,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/yieldification.webp",
+            },
+            {
+              symbol: "YAK",
+              coingeckoId: "yield-yak",
+              contractAddress: "0x7f4db37d7beb31f445307782bc3da0f18df13696",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/yield-yak.webp",
             },
             {
               symbol: "YOU",
@@ -5725,7 +5705,7 @@ export const evmNetworks = [
   {
     id: "421614",
     isTestnet: false,
-    sortIndex: 38,
+    sortIndex: 37,
     name: "Arbitrum Sepolia",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -5754,7 +5734,7 @@ export const evmNetworks = [
   {
     id: "1243",
     isTestnet: false,
-    sortIndex: 39,
+    sortIndex: 38,
     name: "ARC Mainnet",
     themeColor: "#fde3a0",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/arc.webp",
@@ -5783,7 +5763,7 @@ export const evmNetworks = [
   {
     id: "463",
     isTestnet: false,
-    sortIndex: 40,
+    sortIndex: 39,
     name: "Areon Network Mainnet",
     themeColor: "#ffffff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/areon.webp",
@@ -5812,7 +5792,7 @@ export const evmNetworks = [
   {
     id: "160",
     isTestnet: false,
-    sortIndex: 42,
+    sortIndex: 41,
     name: "Armonia Eva Chain Mainnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -5830,6 +5810,35 @@ export const evmNetworks = [
         moduleType: "evm-native",
         moduleConfig: {
           symbol: "AMAX",
+          decimals: 18,
+          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/unknown.svg",
+        },
+      },
+    ],
+    balancesMetadata: [],
+    isDefault: false,
+  },
+  {
+    id: "10242",
+    isTestnet: false,
+    sortIndex: 42,
+    name: "Arthera Mainnet",
+    themeColor: "#5171e1",
+    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/arthera.webp",
+    nativeToken: null,
+    tokens: [],
+    explorerUrl: "https://explorer.arthera.net",
+    rpcs: [
+      {
+        url: "https://rpc.arthera.net",
+      },
+    ],
+    substrateChain: null,
+    balancesConfig: [
+      {
+        moduleType: "evm-native",
+        moduleConfig: {
+          symbol: "AA",
           decimals: 18,
           logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/unknown.svg",
         },
@@ -6053,41 +6062,9 @@ export const evmNetworks = [
     isDefault: true,
   },
   {
-    id: "11110",
-    isTestnet: false,
-    sortIndex: 47,
-    name: "Astra",
-    themeColor: "#ff434c",
-    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/astra.webp",
-    nativeToken: null,
-    tokens: [],
-    explorerUrl: "https://explorer.astranaut.io",
-    rpcs: [
-      {
-        url: "https://rpc.astranaut.io",
-      },
-      {
-        url: "https://rpc1.astranaut.io",
-      },
-    ],
-    substrateChain: null,
-    balancesConfig: [
-      {
-        moduleType: "evm-native",
-        moduleConfig: {
-          symbol: "ASA",
-          decimals: 18,
-          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/unknown.svg",
-        },
-      },
-    ],
-    balancesMetadata: [],
-    isDefault: false,
-  },
-  {
     id: "1971",
     isTestnet: false,
-    sortIndex: 48,
+    sortIndex: 47,
     name: "Atelier",
     themeColor: "#f23e65",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/atlr.webp",
@@ -6114,38 +6091,9 @@ export const evmNetworks = [
     isDefault: false,
   },
   {
-    id: "1620",
-    isTestnet: false,
-    sortIndex: 49,
-    name: "Atheios",
-    themeColor: "#505050",
-    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
-    nativeToken: null,
-    tokens: [],
-    explorerUrl: null,
-    rpcs: [
-      {
-        url: "https://rpc.atheios.org/",
-      },
-    ],
-    substrateChain: null,
-    balancesConfig: [
-      {
-        moduleType: "evm-native",
-        moduleConfig: {
-          symbol: "ATH",
-          decimals: 18,
-          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/unknown.svg",
-        },
-      },
-    ],
-    balancesMetadata: [],
-    isDefault: false,
-  },
-  {
     id: "1313161554",
     isTestnet: false,
-    sortIndex: 50,
+    sortIndex: 49,
     name: "Aurora Mainnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -6227,14 +6175,6 @@ export const evmNetworks = [
               decimals: 18,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/baked-token.webp",
-            },
-            {
-              symbol: "BBT",
-              coingeckoId: "bluebit",
-              contractAddress: "0x4148d2ce7816f0ae378d98b40eb3a7211e1fcf0d",
-              decimals: 18,
-              isDefault: false,
-              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/bluebit.webp",
             },
             {
               symbol: "BRL",
@@ -6492,69 +6432,9 @@ export const evmNetworks = [
     isDefault: false,
   },
   {
-    id: "45000",
-    isTestnet: false,
-    sortIndex: 51,
-    name: "Autobahn Network",
-    themeColor: "#5b6aeb",
-    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/autobahn.webp",
-    nativeToken: null,
-    tokens: [],
-    explorerUrl: "https://explorer.autobahn.network",
-    rpcs: [
-      {
-        url: "https://rpc.autobahn.network",
-      },
-    ],
-    substrateChain: null,
-    balancesConfig: [
-      {
-        moduleType: "evm-native",
-        moduleConfig: {
-          symbol: "TXL",
-          decimals: 18,
-          coingeckoId: "autobahn-network",
-          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/autobahn-network.webp",
-        },
-      },
-    ],
-    balancesMetadata: [],
-    isDefault: false,
-  },
-  {
-    id: "28945486",
-    isTestnet: false,
-    sortIndex: 53,
-    name: "Auxilium Network Mainnet",
-    themeColor: "#505050",
-    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
-    nativeToken: null,
-    tokens: [],
-    explorerUrl: null,
-    rpcs: [
-      {
-        url: "https://rpc.auxilium.global",
-      },
-    ],
-    substrateChain: null,
-    balancesConfig: [
-      {
-        moduleType: "evm-native",
-        moduleConfig: {
-          symbol: "AUX",
-          decimals: 18,
-          coingeckoId: "auxilium",
-          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/auxilium.webp",
-        },
-      },
-    ],
-    balancesMetadata: [],
-    isDefault: false,
-  },
-  {
     id: "43114",
     isTestnet: false,
-    sortIndex: 54,
+    sortIndex: 51,
     name: "Avalanche C-Chain",
     themeColor: "#e84143",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/avax.webp",
@@ -6721,14 +6601,6 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/aave-v3-weth.webp",
             },
             {
-              symbol: "aBASED",
-              coingeckoId: "abased",
-              contractAddress: "0x1c1cdf8928824dac36d84b3486d598b9799ba6c0",
-              decimals: 18,
-              isDefault: false,
-              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/abased.webp",
-            },
-            {
               symbol: "ACS",
               coingeckoId: "acryptos-2",
               contractAddress: "0x8888888888f004100c0353d657be6300587a6ccd",
@@ -6825,12 +6697,12 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/ankreth.webp",
             },
             {
-              symbol: "ankrAVAX",
-              coingeckoId: "ankr-staked-avax",
-              contractAddress: "0xc3344870d52688874b06d844e0c36cc39fc727f6",
+              symbol: "AI",
+              coingeckoId: "any-inu",
+              contractAddress: "0x2598c30330d5771ae9f983979209486ae26de875",
               decimals: 18,
               isDefault: false,
-              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/ankr-staked-avax.webp",
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/any-inu.webp",
             },
             {
               symbol: "ANY",
@@ -6905,12 +6777,28 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/avata-network.webp",
             },
             {
+              symbol: "NOCHILL",
+              coingeckoId: "avax-has-no-chill",
+              contractAddress: "0xacfb898cff266e53278cc0124fc2c7c94c8cb9a5",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/avax-has-no-chill.webp",
+            },
+            {
               symbol: "AVXT",
               coingeckoId: "avaxtars",
               contractAddress: "0x397bbd6a0e41bdf4c3f971731e180db8ad06ebc1",
               decimals: 6,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/avaxtars.webp",
+            },
+            {
+              symbol: "AVBOT",
+              coingeckoId: "avbot",
+              contractAddress: "0xb9fc547057b7623a86ccc112c675ddcc4d78de76",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/avbot.webp",
             },
             {
               symbol: "AVME",
@@ -6943,6 +6831,14 @@ export const evmNetworks = [
               decimals: 6,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/axlusdc.webp",
+            },
+            {
+              symbol: "BabyCoq",
+              coingeckoId: "baby-coq-inu",
+              contractAddress: "0x22897cf0da31e1f118649d9f6ad1809cabd84948",
+              decimals: 9,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/baby-coq-inu.webp",
             },
             {
               symbol: "bCOIN",
@@ -7017,6 +6913,14 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/balancer.webp",
             },
             {
+              symbol: "BARK",
+              coingeckoId: "bark-ai",
+              contractAddress: "0x70ba1a777b3f639c58fd5bc6a5c8780ddcef533b",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/bark-ai.webp",
+            },
+            {
               symbol: "BAT.e",
               coingeckoId: "basic-attention-token",
               contractAddress: "0x98443b96ea4b0858fdf3219cd13e98c7a4690588",
@@ -7033,12 +6937,28 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/battle-for-giostone.webp",
             },
             {
+              symbol: "BAWLS",
+              coingeckoId: "bawls-onu",
+              contractAddress: "0x2da8312e2c08b79104c6b18ba26bc7065abec704",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/bawls-onu.webp",
+            },
+            {
               symbol: "BAY",
               coingeckoId: "baymax-finance",
               contractAddress: "0x18706c65b12595edb43643214eacdb4f618dd166",
               decimals: 18,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/baymax-finance.webp",
+            },
+            {
+              symbol: "BEAR",
+              coingeckoId: "bear-2",
+              contractAddress: "0x19c79f282d151995d91f6dbdda2739701f9c47aa",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/bear-2.webp",
             },
             {
               symbol: "QI",
@@ -7105,6 +7025,14 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/binance-peg-busd.webp",
             },
             {
+              symbol: "BINGO",
+              coingeckoId: "bingo-3",
+              contractAddress: "0xb262a485d98d8e19175818d47453e7812ca255a8",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/bingo-3.webp",
+            },
+            {
               symbol: "BioFi",
               coingeckoId: "biometric-financial",
               contractAddress: "0x9366d30feba284e62900f6295bc28c9906f33172",
@@ -7151,6 +7079,14 @@ export const evmNetworks = [
               decimals: 18,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/bobcoin.webp",
+            },
+            {
+              symbol: "BOBS",
+              coingeckoId: "bobs",
+              contractAddress: "0xf5f3216e9fed36f8ccf08d310fec6fbf7f06200f",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/bobs.webp",
             },
             {
               symbol: "BOG",
@@ -7297,6 +7233,14 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/chronicum.webp",
             },
             {
+              symbol: "GRAB",
+              coingeckoId: "coingrab",
+              contractAddress: "0x1785d6f5b076d93efae079744d0c86f2ac77621f",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/coingrab.webp",
+            },
+            {
               symbol: "CLY",
               coingeckoId: "colony",
               contractAddress: "0xec3492a2508ddf4fdc0cd76f31f340b30d1793e6",
@@ -7385,6 +7329,14 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/dai.webp",
             },
             {
+              symbol: "TOOTHLESS",
+              coingeckoId: "dancing-toothless",
+              contractAddress: "0x45506b5fbf81aa128bc5029fac6e30574656214a",
+              decimals: 9,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/dancing-toothless.webp",
+            },
+            {
               symbol: "DEP",
               coingeckoId: "deapcoin",
               contractAddress: "0xd4d026322c88c2d49942a75dff920fcfbc5614c1",
@@ -7465,12 +7417,28 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/dextf.webp",
             },
             {
+              symbol: "DOGCOQ",
+              coingeckoId: "dog-coq",
+              contractAddress: "0x420420d590afc2873d80f1ad4d11b54b44803f69",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/dog-coq.webp",
+            },
+            {
               symbol: "DON",
               coingeckoId: "dogeon",
               contractAddress: "0x1db749847c4abb991d8b6032102383e6bfd9b1c7",
               decimals: 18,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/dogeon.webp",
+            },
+            {
+              symbol: "DWC",
+              coingeckoId: "dogwifcrocs",
+              contractAddress: "0xc06e17bdc3f008f4ce08d27d364416079289e729",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/dogwifcrocs.webp",
             },
             {
               symbol: "DOMI",
@@ -7657,6 +7625,14 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/gamer-arena.webp",
             },
             {
+              symbol: "GEC",
+              coingeckoId: "gecko-inu",
+              contractAddress: "0xe8385cecb013561b69beb63ff59f4d10734881f3",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/gecko-inu.webp",
+            },
+            {
               symbol: "GENI",
               coingeckoId: "genius",
               contractAddress: "0x444444444444c1a66f394025ac839a535246fcc8",
@@ -7671,6 +7647,14 @@ export const evmNetworks = [
               decimals: 8,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/gm.svg",
+            },
+            {
+              symbol: "GTRYC",
+              coingeckoId: "give-tr-your-coq",
+              contractAddress: "0xa12dd2e5bcd0611a9245518902effa73e788b142",
+              decimals: 4,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/give-tr-your-coq.webp",
             },
             {
               symbol: "GLCR",
@@ -7721,6 +7705,30 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/governance-ohm.webp",
             },
             {
+              symbol: "xALGO",
+              coingeckoId: "governance-xalgo",
+              contractAddress: "0xc3fb03e75cf916973d430d63635f3f6154d01dc9",
+              decimals: 6,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/governance-xalgo.webp",
+            },
+            {
+              symbol: "GRAMG",
+              coingeckoId: "gram-gold",
+              contractAddress: "0xae55ab6a966863cb4c774ba8e6c0a37cfbea01f9",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/gram-gold.webp",
+            },
+            {
+              symbol: "GRAMP",
+              coingeckoId: "gram-platinum",
+              contractAddress: "0xe229b734251dd48dda27bb908d90329f229c3531",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/gram-platinum.webp",
+            },
+            {
               symbol: "GRAIN",
               coingeckoId: "granary",
               contractAddress: "0x9df4ac62f9e435dbcd85e06c990a7f0ea32739a9",
@@ -7753,12 +7761,28 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/grelf.webp",
             },
             {
+              symbol: "GURS",
+              coingeckoId: "gursonavax",
+              contractAddress: "0x223a368ad0e7396165fc629976d77596a51f155c",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/gursonavax.webp",
+            },
+            {
               symbol: "HAKU",
               coingeckoId: "hakuswap",
               contractAddress: "0x695fa794d59106cebd40ab5f5ca19f458c723829",
               decimals: 18,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/hakuswap.webp",
+            },
+            {
+              symbol: "NICK",
+              coingeckoId: "hard-frog-nick",
+              contractAddress: "0xad17cd0a550ef4ecbb73789626dec1326520b96d",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/hard-frog-nick.webp",
             },
             {
               symbol: "HATCHY",
@@ -7913,6 +7937,14 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/insure.webp",
             },
             {
+              symbol: "ITP",
+              coingeckoId: "interport-token",
+              contractAddress: "0x2b1d36f5b61addaf7da7ebbd11b35fd8cfb0de31",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/interport-token.webp",
+            },
+            {
               symbol: "ISA",
               coingeckoId: "islander",
               contractAddress: "0x3eefb18003d033661f84e48360ebecd181a84709",
@@ -7985,6 +8017,14 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/kassandra.webp",
             },
             {
+              symbol: "KIMBO",
+              coingeckoId: "kimbo",
+              contractAddress: "0x184ff13b3ebcb25be44e860163a5d8391dd568c1",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/kimbo.webp",
+            },
+            {
               symbol: "KGC",
               coingeckoId: "kingdom-quest",
               contractAddress: "0x54a77f27d2346c3a8f5b43a501434f0f21f33e3c",
@@ -8049,6 +8089,14 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/lode-token.webp",
             },
             {
+              symbol: "LOONG",
+              coingeckoId: "loong-2024",
+              contractAddress: "0x5a2c298902f5ba4c3d8b88f9f7cf8f5be72303b9",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/loong-2024.webp",
+            },
+            {
               symbol: "LOST",
               coingeckoId: "lost-world",
               contractAddress: "0x449674b82f05d498e126dd6615a1057a9c088f2c",
@@ -8081,6 +8129,14 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/lydia-finance.webp",
             },
             {
+              symbol: "MAD",
+              coingeckoId: "mad",
+              contractAddress: "0xaadba29443178a5ba5c79492f6e0e13901fdb2a0",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/mad.webp",
+            },
+            {
               symbol: "MIM",
               coingeckoId: "magic-internet-money",
               contractAddress: "0x130966628846bfd36ff31a822705796e8cb8c18d",
@@ -8095,6 +8151,14 @@ export const evmNetworks = [
               decimals: 18,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/maker.webp",
+            },
+            {
+              symbol: "MAN",
+              coingeckoId: "man-man-man",
+              contractAddress: "0xbed472c62a5aa4dd734b6bf5eba1413d86aaba6b",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/man-man-man.webp",
             },
             {
               symbol: "MFI",
@@ -8167,6 +8231,14 @@ export const evmNetworks = [
               decimals: 18,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/metaderby-hoof.webp",
+            },
+            {
+              symbol: "MICRO",
+              coingeckoId: "micro-coq",
+              contractAddress: "0xefd6aa06eb95e0ab23de9ac0977d870888b89a71",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/micro-coq.webp",
             },
             {
               symbol: "miMatic",
@@ -8393,12 +8465,28 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/orca-avai.webp",
             },
             {
+              symbol: "OSAK",
+              coingeckoId: "osaka-protocol",
+              contractAddress: "0x96e1056a8814de39c8c3cd0176042d6cecd807d7",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/osaka-protocol.webp",
+            },
+            {
               symbol: "OWL",
               coingeckoId: "owloper",
               contractAddress: "0xab547a8dc764408ce9dea41bdf689aeeb349da12",
               decimals: 18,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/owloper.webp",
+            },
+            {
+              symbol: "Panda",
+              coingeckoId: "pandao",
+              contractAddress: "0xabeab64bcd203548d2dcbd1ed623398bf0b8055b",
+              decimals: 9,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/pandao.webp",
             },
             {
               symbol: "PNG",
@@ -8529,6 +8617,14 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/rai.webp",
             },
             {
+              symbol: "RST",
+              coingeckoId: "raini-studios-token",
+              contractAddress: "0x23675ba5d0a8075da5ba18756554e7633cea2c85",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/raini-studios-token.webp",
+            },
+            {
               symbol: "RBX",
               coingeckoId: "rbx-token",
               contractAddress: "0x94960952876e3ed6a7760b198354fcc5319a406a",
@@ -8545,12 +8641,36 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/realfevr.webp",
             },
             {
+              symbol: "RPEPE",
+              coingeckoId: "red-pepe-2",
+              contractAddress: "0xb36faf341c7817d681f23bcedbd3d85467e5ad9f",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/red-pepe-2.webp",
+            },
+            {
+              symbol: "RPG",
+              coingeckoId: "red-ponzi-gud",
+              contractAddress: "0xf7b084572bd638d8282f4933143a8eac94482f28",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/red-ponzi-gud.webp",
+            },
+            {
               symbol: "RELAY",
               coingeckoId: "relay-token",
               contractAddress: "0x78c42324016cd91d1827924711563fb66e33a83a",
               decimals: 18,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/relay-token.webp",
+            },
+            {
+              symbol: "NOTE",
+              coingeckoId: "republic-note",
+              contractAddress: "0x7c6a937943f135283a2561938de2200994a8f7a7",
+              decimals: 8,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/republic-note.webp",
             },
             {
               symbol: "REUNI",
@@ -8567,6 +8687,14 @@ export const evmNetworks = [
               decimals: 18,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/ride_finance.webp",
+            },
+            {
+              symbol: "RIZZ",
+              coingeckoId: "rizz-coin",
+              contractAddress: "0xf1d76e562c726ed6ee269beedca5e67d45e05a37",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/rizz-coin.webp",
             },
             {
               symbol: "ROCO",
@@ -8641,14 +8769,6 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/shrapnel-2.webp",
             },
             {
-              symbol: "Sifu",
-              coingeckoId: "sifu-vision",
-              contractAddress: "0xb168085d608d7ba4931a503d3424bc44ddb6b30d",
-              decimals: 18,
-              isDefault: false,
-              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/sifu-vision.webp",
-            },
-            {
               symbol: "SING",
               coingeckoId: "sing-token-avalanche",
               contractAddress: "0xf9a075c9647e91410bf6c402bdf166e1540f67f0",
@@ -8703,6 +8823,14 @@ export const evmNetworks = [
               decimals: 18,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/snow-bot.webp",
+            },
+            {
+              symbol: "SNOW",
+              coingeckoId: "snow-inu",
+              contractAddress: "0x982c2715ca041f2f1b85b5c81fc8981ba48fe62c",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/snow-inu.webp",
             },
             {
               symbol: "STOMB",
@@ -8879,6 +9007,14 @@ export const evmNetworks = [
               decimals: 18,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/swapsicle-pops.webp",
+            },
+            {
+              symbol: "SWIFT",
+              coingeckoId: "swift-bot",
+              contractAddress: "0x636e5a965c7b1917663aa4b879b294401ec90d48",
+              decimals: 8,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/swift-bot.webp",
             },
             {
               symbol: "SYN",
@@ -9201,14 +9337,6 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/walrus.webp",
             },
             {
-              symbol: "WSDQ",
-              coingeckoId: "wasdaq-finance",
-              contractAddress: "0xafc4d521df3c0566d61931f81f02f1a525bad04d",
-              decimals: 9,
-              isDefault: false,
-              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/wasdaq-finance.webp",
-            },
-            {
               symbol: "WTF",
               coingeckoId: "waterfall-governance-token",
               contractAddress: "0x873801ae2ff12d816db9a7b082f5796bec64c82c",
@@ -9311,6 +9439,14 @@ export const evmNetworks = [
               decimals: 18,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/xana.webp",
+            },
+            {
+              symbol: "XAV",
+              coingeckoId: "xave-token",
+              contractAddress: "0x913c61ec3573e5e4ee6488552535fb1be84ff2ac",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/xave-token.webp",
             },
             {
               symbol: "aXEN",
@@ -9448,6 +9584,14 @@ export const evmNetworks = [
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/zookeeper.webp",
             },
+            {
+              symbol: "ZUM",
+              coingeckoId: "zum-token",
+              contractAddress: "0x63dc3ca01ff09e714c8108ffd6f8a3e0b8cd13e4",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/zum-token.webp",
+            },
           ],
         },
       },
@@ -9458,7 +9602,7 @@ export const evmNetworks = [
   {
     id: "33333",
     isTestnet: false,
-    sortIndex: 56,
+    sortIndex: 53,
     name: "Aves Mainnet",
     themeColor: "#ffffff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/aves.webp",
@@ -9487,7 +9631,7 @@ export const evmNetworks = [
   {
     id: "634",
     isTestnet: false,
-    sortIndex: 57,
+    sortIndex: 54,
     name: "Avocado",
     themeColor: "#15a34a",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/avocado.webp",
@@ -9514,38 +9658,9 @@ export const evmNetworks = [
     isDefault: false,
   },
   {
-    id: "61800",
-    isTestnet: false,
-    sortIndex: 58,
-    name: "AxelChain Dev-Net",
-    themeColor: "#878d04",
-    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/axelium.svg",
-    nativeToken: null,
-    tokens: [],
-    explorerUrl: "https://devexplorer2.viacube.com",
-    rpcs: [
-      {
-        url: "https://aium-rpc-dev.viacube.com",
-      },
-    ],
-    substrateChain: null,
-    balancesConfig: [
-      {
-        moduleType: "evm-native",
-        moduleConfig: {
-          symbol: "AIUM",
-          decimals: 18,
-          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/unknown.svg",
-        },
-      },
-    ],
-    balancesMetadata: [],
-    isDefault: false,
-  },
-  {
     id: "5165",
     isTestnet: false,
-    sortIndex: 59,
+    sortIndex: 56,
     name: "Bahamut",
     themeColor: "#ff008c",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/bahamut.webp",
@@ -9580,7 +9695,7 @@ export const evmNetworks = [
   {
     id: "876",
     isTestnet: false,
-    sortIndex: 61,
+    sortIndex: 58,
     name: "Bandai Namco Research Verse Mainnet",
     themeColor: "#ffffff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/bnken.webp",
@@ -9609,7 +9724,7 @@ export const evmNetworks = [
   {
     id: "8453",
     isTestnet: false,
-    sortIndex: 62,
+    sortIndex: 59,
     name: "Base",
     themeColor: "#0051fe",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/base.webp",
@@ -9621,13 +9736,13 @@ export const evmNetworks = [
         url: "https://mainnet.base.org/",
       },
       {
-        url: "https://developer-access-mainnet.base.org/",
-      },
-      {
         url: "https://base.gateway.tenderly.co",
       },
       {
         url: "https://base.publicnode.com",
+      },
+      {
+        url: "https://developer-access-mainnet.base.org/",
       },
     ],
     substrateChain: null,
@@ -9635,9 +9750,9 @@ export const evmNetworks = [
       {
         moduleType: "evm-native",
         moduleConfig: {
+          coingeckoId: "ethereum",
           symbol: "ETH",
           decimals: 18,
-          coingeckoId: "ethereum",
           logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/eth.svg",
         },
       },
@@ -9645,6 +9760,30 @@ export const evmNetworks = [
         moduleType: "evm-erc20",
         moduleConfig: {
           tokens: [
+            {
+              symbol: "USDbC",
+              coingeckoId: "bridged-usd-coin-base",
+              contractAddress: "0xd9aaec86b65d86f6a7b5b1b0c42ffa531710b6ca",
+              isDefault: true,
+              decimals: 6,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/bridged-usd-coin-base.webp",
+            },
+            {
+              symbol: "DAI",
+              coingeckoId: "dai",
+              contractAddress: "0x50c5725949a6f0c72e6c4a641f24049a917db0cb",
+              isDefault: true,
+              decimals: 18,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/dai.webp",
+            },
+            {
+              symbol: "USDC",
+              coingeckoId: "usd-coin",
+              contractAddress: "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+              isDefault: true,
+              decimals: 6,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/usd-coin.webp",
+            },
             {
               symbol: "aBascbETH",
               coingeckoId: "aave-v3-cbeth",
@@ -9700,6 +9839,14 @@ export const evmNetworks = [
               decimals: 18,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/alienbase.webp",
+            },
+            {
+              symbol: "AI",
+              coingeckoId: "any-inu",
+              contractAddress: "0x2598c30330d5771ae9f983979209486ae26de875",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/any-inu.webp",
             },
             {
               symbol: "AXL",
@@ -9886,6 +10033,14 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/baseyield.webp",
             },
             {
+              symbol: "DOG",
+              coingeckoId: "basic-dog-meme",
+              contractAddress: "0x9e53e88dcff56d3062510a745952dec4cefdff9e",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/unknown.svg",
+            },
+            {
               symbol: "BASIN",
               coingeckoId: "basin-finance",
               contractAddress: "0x4788de271f50ea6f5d5d2a5072b8d3c61d650326",
@@ -9926,12 +10081,12 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/bmx.webp",
             },
             {
-              symbol: "USDbC",
-              coingeckoId: "bridged-usd-coin-base",
-              contractAddress: "0xd9aaec86b65d86f6a7b5b1b0c42ffa531710b6ca",
-              decimals: 6,
+              symbol: "BOO",
+              coingeckoId: "boo-2",
+              contractAddress: "0xec1df7edfcdc2e2042c63252c1cef480f64f9189",
+              decimals: 18,
               isDefault: false,
-              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/bridged-usd-coin-base.webp",
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/boo-2.webp",
             },
             {
               symbol: "CAROL",
@@ -10012,14 +10167,6 @@ export const evmNetworks = [
               decimals: 18,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/dackieswap.webp",
-            },
-            {
-              symbol: "DAI",
-              coingeckoId: "dai",
-              contractAddress: "0x50c5725949a6f0c72e6c4a641f24049a917db0cb",
-              decimals: 18,
-              isDefault: false,
-              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/dai.webp",
             },
             {
               symbol: "DERP",
@@ -10222,6 +10369,14 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/ink-2.webp",
             },
             {
+              symbol: "ITP",
+              coingeckoId: "interport-token",
+              contractAddress: "0x2b1d36f5b61addaf7da7ebbd11b35fd8cfb0de31",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/interport-token.webp",
+            },
+            {
               symbol: "JD",
               coingeckoId: "jdinsights",
               contractAddress: "0x2d4349b17978c76910d865ebdb4888c7b50fe533",
@@ -10294,6 +10449,14 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/mark-friend-tech.webp",
             },
             {
+              symbol: "MST",
+              coingeckoId: "meridian-mst",
+              contractAddress: "0x2f3b1a07e3efb1fcc64bd09b86bd0fa885d93552",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/meridian-mst.webp",
+            },
+            {
               symbol: "MAI",
               coingeckoId: "mimatic",
               contractAddress: "0xbf1aea8670d2528e08334083616dd9c5f3b087ae",
@@ -10364,6 +10527,22 @@ export const evmNetworks = [
               decimals: 18,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/nftearth.webp",
+            },
+            {
+              symbol: "NPC",
+              coingeckoId: "non-playable-coin",
+              contractAddress: "0xb166e8b140d35d9d8226e40c09f757bac5a4d87d",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/non-playable-coin.webp",
+            },
+            {
+              symbol: "OMNI",
+              coingeckoId: "omnicat",
+              contractAddress: "0xc48e605c7b722a57277e087a6170b9e227e5ac0a",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/omnicat.webp",
             },
             {
               symbol: "DAI+",
@@ -10460,6 +10639,14 @@ export const evmNetworks = [
               decimals: 18,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/rai-finance.webp",
+            },
+            {
+              symbol: "RATS",
+              coingeckoId: "ratsbase",
+              contractAddress: "0x06c4c7f8011fbfb6a9654ee4142532f9bb3c52b8",
+              decimals: 9,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/ratsbase.webp",
             },
             {
               symbol: "Rebase",
@@ -10654,6 +10841,14 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/throne-2.webp",
             },
             {
+              symbol: "TOCHI",
+              coingeckoId: "tochi-base",
+              contractAddress: "0x295243647f3efe3bea315d548dcc3d25864ba265",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/tochi-base.webp",
+            },
+            {
               symbol: "TOSHI",
               coingeckoId: "toshi",
               contractAddress: "0xac1bd2486aaf3b5c0fc3fd868558b082a531b2b4",
@@ -10702,20 +10897,20 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/usd.webp",
             },
             {
-              symbol: "USDC",
-              coingeckoId: "usd-coin",
-              contractAddress: "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
-              decimals: 6,
-              isDefault: false,
-              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/usd-coin.webp",
-            },
-            {
               symbol: "USDEBT",
               coingeckoId: "usdebt",
               contractAddress: "0xa23dd9379f2e12d9ce76ec738b9f5e520d1d861c",
               decimals: 18,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/usdebt.webp",
+            },
+            {
+              symbol: "TOSHE",
+              coingeckoId: "valentine-floki",
+              contractAddress: "0x00e57ec29ef2ba7df07ad10573011647b2366f6d",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/valentine-floki.webp",
             },
             {
               symbol: "VELA",
@@ -10732,6 +10927,14 @@ export const evmNetworks = [
               decimals: 18,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/vicicoin.webp",
+            },
+            {
+              symbol: "WASSIE",
+              coingeckoId: "wassie",
+              contractAddress: "0xa067436db77ab18b1a315095e4b816791609897c",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/wassie.webp",
             },
             {
               symbol: "WETH",
@@ -10805,17 +11008,25 @@ export const evmNetworks = [
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/youcoin-2.webp",
             },
+            {
+              symbol: "ZOOMER",
+              coingeckoId: "zoomer",
+              contractAddress: "0xd1db4851bcf5b41442caa32025ce0afe6b8eabc2",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/zoomer.webp",
+            },
           ],
         },
       },
     ],
     balancesMetadata: [],
-    isDefault: false,
+    isDefault: true,
   },
   {
     id: "535037",
     isTestnet: false,
-    sortIndex: 64,
+    sortIndex: 61,
     name: "BeanEco SmartChain",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -10844,7 +11055,7 @@ export const evmNetworks = [
   {
     id: "641230",
     isTestnet: false,
-    sortIndex: 65,
+    sortIndex: 62,
     name: "Bear Network Chain Mainnet",
     themeColor: "#ffc437",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/brnkc.webp",
@@ -10874,53 +11085,9 @@ export const evmNetworks = [
     isDefault: false,
   },
   {
-    id: "818",
-    isTestnet: false,
-    sortIndex: 66,
-    name: "BeOne Chain Mainnet",
-    themeColor: "#f37621",
-    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/beonechain.webp",
-    nativeToken: null,
-    tokens: [],
-    explorerUrl: "https://beonescan.com",
-    rpcs: [
-      {
-        url: "https://dataseed1.beonechain.com",
-      },
-      {
-        url: "https://dataseed2.beonechain.com",
-      },
-      {
-        url: "https://dataseed-us1.beonechain.com",
-      },
-      {
-        url: "https://dataseed-us2.beonechain.com",
-      },
-      {
-        url: "https://dataseed-uk1.beonechain.com",
-      },
-      {
-        url: "https://dataseed-uk2.beonechain.com",
-      },
-    ],
-    substrateChain: null,
-    balancesConfig: [
-      {
-        moduleType: "evm-native",
-        moduleConfig: {
-          symbol: "BOC",
-          decimals: 18,
-          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/unknown.svg",
-        },
-      },
-    ],
-    balancesMetadata: [],
-    isDefault: false,
-  },
-  {
     id: "1501",
     isTestnet: false,
-    sortIndex: 67,
+    sortIndex: 64,
     name: "BEVM",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -10952,7 +11119,7 @@ export const evmNetworks = [
   {
     id: "3068",
     isTestnet: false,
-    sortIndex: 69,
+    sortIndex: 66,
     name: "Bifrost Mainnet",
     themeColor: "#ff484c",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/bifrost.webp",
@@ -10982,38 +11149,9 @@ export const evmNetworks = [
     isDefault: false,
   },
   {
-    id: "2137",
-    isTestnet: false,
-    sortIndex: 71,
-    name: "BigShortBets",
-    themeColor: "#505050",
-    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
-    nativeToken: null,
-    tokens: [],
-    explorerUrl: null,
-    rpcs: [
-      {
-        url: "https://market.bigsb.io",
-      },
-    ],
-    substrateChain: null,
-    balancesConfig: [
-      {
-        moduleType: "evm-native",
-        moduleConfig: {
-          symbol: "USDC",
-          decimals: 18,
-          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/unknown.svg",
-        },
-      },
-    ],
-    balancesMetadata: [],
-    isDefault: false,
-  },
-  {
     id: "56",
     isTestnet: false,
-    sortIndex: 72,
+    sortIndex: 68,
     name: "Binance Smart Chain",
     themeColor: "#f3ba2f",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/56.svg",
@@ -11051,6 +11189,14 @@ export const evmNetworks = [
         moduleConfig: {
           tokens: [
             {
+              symbol: "ZEROVM",
+              coingeckoId: "0vm",
+              contractAddress: "0x1a8e64b7d6c34d46671f817c0ffa041cd9cee87d",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/0vm.webp",
+            },
+            {
               symbol: "CAFE",
               coingeckoId: "0xdefcafe",
               contractAddress: "0xdefcafe7eac90d31bbba841038df365de3c4e207",
@@ -11083,6 +11229,14 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/1inch.webp",
             },
             {
+              symbol: "1LONG",
+              coingeckoId: "1long",
+              contractAddress: "0x3ea535758b9e728a303e0cc7fecb91e505de5abb",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/1long.webp",
+            },
+            {
               symbol: "1MT",
               coingeckoId: "1move token",
               contractAddress: "0x7c56d81ecb5e1d287a1e22b89b01348f07be3541",
@@ -11113,6 +11267,14 @@ export const evmNetworks = [
               decimals: 18,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/2049.webp",
+            },
+            {
+              symbol: "21M",
+              coingeckoId: "21million",
+              contractAddress: "0x0d07873cacd5f40f47fb19b2c1115b7e1a9db4bf",
+              decimals: 8,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/21million.webp",
             },
             {
               symbol: "2GCC",
@@ -11195,6 +11357,14 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/a4-finance.webp",
             },
             {
+              symbol: "ARMA",
+              coingeckoId: "aarma",
+              contractAddress: "0xf1f0fa0287c47804636ffef14e2c241f2587903e",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/aarma.webp",
+            },
+            {
               symbol: "AAVE",
               coingeckoId: "aave",
               contractAddress: "0xfb6115445bff7b52feb98650c87f44907e58f802",
@@ -11217,6 +11387,14 @@ export const evmNetworks = [
               decimals: 18,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/aboat-token-2.webp",
+            },
+            {
+              symbol: "ABOND",
+              coingeckoId: "abond",
+              contractAddress: "0x34294afabcbaffc616ac6614f6d2e17260b78bed",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/abond.webp",
             },
             {
               symbol: "AST",
@@ -11251,12 +11429,28 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/acknoledger.webp",
             },
             {
+              symbol: "ACM",
+              coingeckoId: "acmfinance",
+              contractAddress: "0x1bd9abf284e893705104e64b564b414620b722f1",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/acmfinance.webp",
+            },
+            {
               symbol: "ACRIA",
               coingeckoId: "acria",
               contractAddress: "0x44f5909e97e1cbf5fbbdf0fc92fd83cde5d5c58a",
               decimals: 18,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/acria.webp",
+            },
+            {
+              symbol: "AIMARKET",
+              coingeckoId: "acria-ai-aimarket",
+              contractAddress: "0xcb191ac518e7dee0f6e34c6b59ffbef47580e092",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/acria-ai-aimarket.webp",
             },
             {
               symbol: "ACS",
@@ -11307,6 +11501,14 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/adapad.webp",
             },
             {
+              symbol: "ADD",
+              coingeckoId: "add-finance",
+              contractAddress: "0xc30c95205c7bc70d81da8e852255cc89b90480f7",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/add-finance.webp",
+            },
+            {
               symbol: "ADX",
               coingeckoId: "adex",
               contractAddress: "0x6bff4fb161347ad7de4a625ae5aa3a1ca7077819",
@@ -11353,6 +11555,14 @@ export const evmNetworks = [
               decimals: 9,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/aerdrop.webp",
+            },
+            {
+              symbol: "AET",
+              coingeckoId: "aet",
+              contractAddress: "0x2aa7e601a67d9c57bada24e186632539663b4945",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/aet.webp",
             },
             {
               symbol: "AFEN",
@@ -11499,6 +11709,14 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/a-i-genesis.webp",
             },
             {
+              symbol: "AIH",
+              coingeckoId: "aihub",
+              contractAddress: "0xbf70a52aef7822047076749b9ba63c4597d4626f",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/aihub.webp",
+            },
+            {
               symbol: "ALY",
               coingeckoId: "ailayer",
               contractAddress: "0xc1ab96aa2f623279bbe31cd0315746bd44a4560f",
@@ -11603,12 +11821,12 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/aleph.webp",
             },
             {
-              symbol: "ALGOBLK",
-              coingeckoId: "algoblocks",
-              contractAddress: "0xfecca80ff6deb2b492e93df3b67f0c523cfd3a48",
-              decimals: 18,
+              symbol: "A4M",
+              coingeckoId: "alienform",
+              contractAddress: "0xf92d62ed69242d655e685c96b98f32f1409c3262",
+              decimals: 9,
               isDefault: false,
-              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/algoblocks.webp",
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/alienform.webp",
             },
             {
               symbol: "TLM",
@@ -11641,6 +11859,14 @@ export const evmNetworks = [
               decimals: 18,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/alita.webp",
+            },
+            {
+              symbol: "Alita",
+              coingeckoId: "alitaai",
+              contractAddress: "0x33679898ceb9dc930024de84e7339d403191d8f6",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/alitaai.webp",
             },
             {
               symbol: "ALT",
@@ -11851,20 +12077,20 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/ammyi-coin.webp",
             },
             {
+              symbol: "AMPERE",
+              coingeckoId: "amperechain",
+              contractAddress: "0xb0abd9e24769dae9eee658498eabb35edf3f57e9",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/amperechain.webp",
+            },
+            {
               symbol: "AMPL",
               coingeckoId: "ampleforth",
               contractAddress: "0xdb021b1b247fe2f1fa57e0a87c748cc1e321f07f",
               decimals: 9,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/ampleforth.webp",
-            },
-            {
-              symbol: "AMPLE",
-              coingeckoId: "ampleswap",
-              contractAddress: "0x19857937848c02afbde8b526610f0f2f89e9960d",
-              decimals: 18,
-              isDefault: false,
-              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/ampleswap.webp",
             },
             {
               symbol: "AHA",
@@ -11971,6 +12197,14 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/anrkey-x.webp",
             },
             {
+              symbol: "$AGW",
+              coingeckoId: "anti-global-warming-token",
+              contractAddress: "0x83cb621a6816ec64a779cfe15fb3770f6435506f",
+              decimals: 9,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/anti-global-warming-token.webp",
+            },
+            {
               symbol: "ANTX",
               coingeckoId: "antnetworx",
               contractAddress: "0x9186359f82c3c0cc005a0b3563dc4ccd2627d82a",
@@ -11993,6 +12227,14 @@ export const evmNetworks = [
               decimals: 18,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/anubit.webp",
+            },
+            {
+              symbol: "AI",
+              coingeckoId: "any-inu",
+              contractAddress: "0x2598c30330d5771ae9f983979209486ae26de875",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/any-inu.webp",
             },
             {
               symbol: "APAD",
@@ -12057,14 +12299,6 @@ export const evmNetworks = [
               decimals: 18,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/apollox-2.webp",
-            },
-            {
-              symbol: "AP",
-              coingeckoId: "appleswap-ai",
-              contractAddress: "0x0c59d2dc24798ff6869de428aa931a862c4e9994",
-              decimals: 9,
-              isDefault: false,
-              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/appleswap-ai.webp",
             },
             {
               symbol: "APRIL",
@@ -12267,14 +12501,6 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/armour-wallet.webp",
             },
             {
-              symbol: "AROR",
-              coingeckoId: "arora",
-              contractAddress: "0x305bbd18f9a3b55047740843889521722dab1fde",
-              decimals: 9,
-              isDefault: false,
-              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/arora.webp",
-            },
-            {
               symbol: "ARPA",
               coingeckoId: "arpa",
               contractAddress: "0x6f769e65c14ebd1f68817f5f1dcdb61cfa2d6f7e",
@@ -12321,6 +12547,14 @@ export const evmNetworks = [
               decimals: 9,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/artrade.webp",
+            },
+            {
+              symbol: "ARTY",
+              coingeckoId: "artyfact",
+              contractAddress: "0x617cab4aaae1f8dfb3ee138698330776a1e1b324",
+              decimals: 6,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/artyfact.webp",
             },
             {
               symbol: "eGBP",
@@ -12389,7 +12623,7 @@ export const evmNetworks = [
             {
               symbol: "ASSA",
               coingeckoId: "assaplay",
-              contractAddress: "0xa25d074d5300f9f997a76994840a3266a72f77e4",
+              contractAddress: "0x7d29e5fffd1b207158aa5dbfa6d039e8bffc6a79",
               decimals: 18,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/assaplay.webp",
@@ -12417,6 +12651,14 @@ export const evmNetworks = [
               decimals: 18,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/astro-babies.webp",
+            },
+            {
+              symbol: "ASTRB",
+              coingeckoId: "astrobits",
+              contractAddress: "0xca8dd6d8e4b015d9acdc8e06f5a3d5479d88f53f",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/astrobits.webp",
             },
             {
               symbol: "ASTRO",
@@ -12483,14 +12725,6 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/athenas.webp",
             },
             {
-              symbol: "ATLAS",
-              coingeckoId: "atlantis",
-              contractAddress: "0xcf87ccf958d728f50d8ae5e4f15bc4ca5733cdf5",
-              decimals: 9,
-              isDefault: false,
-              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/atlantis.webp",
-            },
-            {
               symbol: "ATL",
               coingeckoId: "atlantis-loans",
               contractAddress: "0x1fd991fb6c3102873ba68a4e6e6a87b3a5c10271",
@@ -12529,6 +12763,14 @@ export const evmNetworks = [
               decimals: 18,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/aureo.webp",
+            },
+            {
+              symbol: "ARK",
+              coingeckoId: "aurinko-network",
+              contractAddress: "0x0fcc512b1bec40dc50df797a159bf8ff0db09a7c",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/aurinko-network.webp",
             },
             {
               symbol: "Aurora",
@@ -12723,14 +12965,6 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/baby-alvey.webp",
             },
             {
-              symbol: "BAMA",
-              coingeckoId: "babyama",
-              contractAddress: "0x8b025f2dad998c2983cc1bf23d5ebe65124f0fe1",
-              decimals: 18,
-              isDefault: false,
-              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/babyama.webp",
-            },
-            {
               symbol: "bAptos",
               coingeckoId: "baby-aptos",
               contractAddress: "0x31b79e34b32239f0c3604db4a451ce9256b92919",
@@ -12753,6 +12987,14 @@ export const evmNetworks = [
               decimals: 9,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/babybnbtiger.webp",
+            },
+            {
+              symbol: "BabyBonk",
+              coingeckoId: "babybonk",
+              contractAddress: "0xbb2826ab03b6321e170f0558804f2b6488c98775",
+              decimals: 9,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/babybonk.webp",
             },
             {
               symbol: "Babydoge2.0",
@@ -12811,12 +13053,20 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/baby-doge-inu.webp",
             },
             {
-              symbol: "bDOT",
-              coingeckoId: "babydot",
-              contractAddress: "0x08bd7f9849f8eec12fd78c9fed6ba4e47269e3d5",
-              decimals: 18,
+              symbol: "BabyDragon",
+              coingeckoId: "baby-dragon",
+              contractAddress: "0xd7935bf3a576e997021789f895f0e898fc1aadd6",
+              decimals: 9,
               isDefault: false,
-              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/babydot.webp",
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/baby-dragon.webp",
+            },
+            {
+              symbol: "BabyElon",
+              coingeckoId: "baby-elon",
+              contractAddress: "0x258903a8e68d5248de85cf8a0a173d9e046edd98",
+              decimals: 9,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/baby-elon.webp",
             },
             {
               symbol: "BabyFloki",
@@ -12843,12 +13093,28 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/baby-floki-inu.webp",
             },
             {
+              symbol: "BABYGEMINI",
+              coingeckoId: "baby-gemini",
+              contractAddress: "0x33525ce0884cf6a5c554888106a8381659f3b904",
+              decimals: 9,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/baby-gemini.webp",
+            },
+            {
               symbol: "BabyGrok",
               coingeckoId: "baby-grok",
               contractAddress: "0x88da9901b3a02fe24e498e1ed683d2310383e295",
               decimals: 9,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/baby-grok.webp",
+            },
+            {
+              symbol: "BabyGrok X",
+              coingeckoId: "babygrok-x",
+              contractAddress: "0x0e4197e42ba77bc2a84627087c1006ab1254fae8",
+              decimals: 9,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/babygrok-x.webp",
             },
             {
               symbol: "BabyKitty",
@@ -13107,12 +13373,12 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/bananace.webp",
             },
             {
-              symbol: "Bandex",
-              coingeckoId: "banana-index",
-              contractAddress: "0xa67b8e40111a0edd30c3210b77aadb86ad234c43",
-              decimals: 9,
+              symbol: "BANKBTC",
+              coingeckoId: "bank-btc-2",
+              contractAddress: "0xf4c6b739ceae8d84d28a19401bcd1289c2e6beb4",
+              decimals: 18,
               isDefault: false,
-              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/banana-index.webp",
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/bank-btc-2.webp",
             },
             {
               symbol: "BANK$",
@@ -13129,6 +13395,14 @@ export const evmNetworks = [
               decimals: 8,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/banksocial.webp",
+            },
+            {
+              symbol: "CBU",
+              coingeckoId: "banque-universal",
+              contractAddress: "0x912ef48f4da0c68d6c7c6d0b35d4e62e71771f33",
+              decimals: 4,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/banque-universal.webp",
             },
             {
               symbol: "BANUS",
@@ -13209,6 +13483,14 @@ export const evmNetworks = [
               decimals: 9,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/battle-infinity.webp",
+            },
+            {
+              symbol: "BGS",
+              coingeckoId: "battle-of-guardians-share",
+              contractAddress: "0xf339e8c294046e6e7ef6ad4f6fa9e202b59b556b",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/battle-of-guardians-share.webp",
             },
             {
               symbol: "BTL",
@@ -13491,6 +13773,14 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/bfk-warzone.webp",
             },
             {
+              symbol: "bHBD",
+              coingeckoId: "bhbd",
+              contractAddress: "0x874966221020d6ac1aed0e2cfad9cbfee0ba713b",
+              decimals: 3,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/bhbd.webp",
+            },
+            {
               symbol: "BNB Smart Chain Hive",
               coingeckoId: "bhive",
               contractAddress: "0x9faf07d1fbc130d698e227e50d1fb72657c0a342",
@@ -13563,6 +13853,14 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/big-panda.webp",
             },
             {
+              symbol: "BIGROO",
+              coingeckoId: "big-roo",
+              contractAddress: "0x428d0a41a442f7a69e7f6bdc0cc96866af348c43",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/big-roo.webp",
+            },
+            {
               symbol: "BRT",
               coingeckoId: "bikerush",
               contractAddress: "0xfc9f81b107f51f2383fce56650fedb59c5fd59bd",
@@ -13585,6 +13883,14 @@ export const evmNetworks = [
               decimals: 18,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/billiard-crypto.webp",
+            },
+            {
+              symbol: "BCAT",
+              coingeckoId: "billicat",
+              contractAddress: "0x47a9b109cfb8f89d16e8b34036150ee112572435",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/billicat.webp",
             },
             {
               symbol: "BPC",
@@ -13902,7 +14208,7 @@ export const evmNetworks = [
             {
               symbol: "BTTY",
               coingeckoId: "bitcointry-token",
-              contractAddress: "0x9cc83d580180f0d37d00e5d86ce868f73b6e3d0a",
+              contractAddress: "0x2024b9be6b03f2a57d3533ae33c7e1d0b0b4be47",
               decimals: 18,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/bitcointry-token.webp",
@@ -13938,6 +14244,14 @@ export const evmNetworks = [
               decimals: 18,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/bit-game-verse-token.webp",
+            },
+            {
+              symbol: "BTH",
+              coingeckoId: "bit-hotel",
+              contractAddress: "0x57bc18f6177cdaffb34ace048745bc913a1b1b54",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/bit-hotel.webp",
             },
             {
               symbol: "BNI",
@@ -14356,12 +14670,28 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/bnb-diamond.webp",
             },
             {
+              symbol: "BEE",
+              coingeckoId: "bnbee",
+              contractAddress: "0x735c522c20305d868f2c14654b878950f820dc50",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/bnbee.webp",
+            },
+            {
               symbol: "BNBKING",
               coingeckoId: "bnbking",
               contractAddress: "0x061e64f1293bc49402a867cc6411987148bcdb1b",
               decimals: 9,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/bnbking.webp",
+            },
+            {
+              symbol: "PETS",
+              coingeckoId: "bnb-pets",
+              contractAddress: "0xe21502db7b9c6a78ed9400e30c8521be84f2ca4f",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/bnb-pets.webp",
             },
             {
               symbol: "BNBTiger",
@@ -14516,6 +14846,14 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/bonk.webp",
             },
             {
+              symbol: "Bonkinu",
+              coingeckoId: "bonkinu",
+              contractAddress: "0xbc37a097dc156e3bef4f8d5e0f66292f7d015782",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/bonkinu.webp",
+            },
+            {
               symbol: "BNYTA",
               coingeckoId: "bonyta",
               contractAddress: "0x6957272a211beb1829d4f4cb483741386b881b18",
@@ -14620,6 +14958,22 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/brandpad-finance.webp",
             },
             {
+              symbol: "BRCT",
+              coingeckoId: "brc-app",
+              contractAddress: "0x455ad1bc4e18fd4e369234b6e11d88acbc416758",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/brc-app.webp",
+            },
+            {
+              symbol: "BEX",
+              coingeckoId: "brcexchange",
+              contractAddress: "0x5d1480652b7de79c76c6a29c8476ab3c5123dafb",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/brcexchange.webp",
+            },
+            {
               symbol: "BREWLABS",
               coingeckoId: "brewlabs",
               contractAddress: "0x6aac56305825f712fd44599e59f2ede51d42c3e7",
@@ -14646,7 +15000,7 @@ export const evmNetworks = [
             {
               symbol: "BRICS",
               coingeckoId: "brics-chain",
-              contractAddress: "0xfafd608a60dffc5b948737cd750102b66df2bd8b",
+              contractAddress: "0xec9742f992acc615c4252060d896c845ca8fc086",
               decimals: 18,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/brics-chain.webp",
@@ -14658,6 +15012,14 @@ export const evmNetworks = [
               decimals: 18,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/bridged-trueusd.webp",
+            },
+            {
+              symbol: "WAGORA",
+              coingeckoId: "bridged-wrapped-agora-genesis-bridge",
+              contractAddress: "0xdd19a94d9e283c896aabfc72ec7a76d51d9be058",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/bridged-wrapped-agora-genesis-bridge.webp",
             },
             {
               symbol: "BRG",
@@ -14836,6 +15198,14 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/bull-game.webp",
             },
             {
+              symbol: "BUL",
+              coingeckoId: "bulllauncher",
+              contractAddress: "0xe89236a3b4d6ec6016c3f44942134f4aa4236f50",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/bulllauncher.webp",
+            },
+            {
               symbol: "BLP",
               coingeckoId: "bullperks",
               contractAddress: "0xfe1d7f7a8f0bda6e415593a2e4f82c64b446d404",
@@ -14908,6 +15278,14 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/burger-swap.webp",
             },
             {
+              symbol: "burn",
+              coingeckoId: "burnedfi",
+              contractAddress: "0x19c018e13cff682e729cc7b5fb68c8a641bf98a4",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/burnedfi.webp",
+            },
+            {
               symbol: "BUSDX",
               coingeckoId: "busdx",
               contractAddress: "0xf729f4d13a9c9556875d20bacf9ebd0bf891464c",
@@ -14956,6 +15334,14 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/cacom.webp",
             },
             {
+              symbol: "ABRA",
+              coingeckoId: "cadabra-finance",
+              contractAddress: "0xca1c644704febf4ab81f85daca488d1623c28e63",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/cadabra-finance.webp",
+            },
+            {
               symbol: "CBANK",
               coingeckoId: "cairo-finance-cairo-bank",
               contractAddress: "0x6e8ce91124d57c37556672f8889cb89af52a6746",
@@ -14986,6 +15372,14 @@ export const evmNetworks = [
               decimals: 18,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/cake-monster.webp",
+            },
+            {
+              symbol: "CKP",
+              coingeckoId: "cakepie-xyz",
+              contractAddress: "0x2b5d9adea07b590b638ffc165792b2c610eda649",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/cakepie-xyz.webp",
             },
             {
               symbol: "CAKESWAP",
@@ -15180,6 +15574,14 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/catcoin-bsc.webp",
             },
             {
+              symbol: "CAT",
+              coingeckoId: "catcoin-cash",
+              contractAddress: "0x59f4f336bf3d0c49dbfba4a74ebd2a6ace40539a",
+              decimals: 9,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/catcoin-cash.webp",
+            },
+            {
               symbol: "CATS",
               coingeckoId: "catcoin-token",
               contractAddress: "0x2f0c6e147974bfbf7da557b88643d74c324053a2",
@@ -15276,6 +15678,14 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/ccgds.webp",
             },
             {
+              symbol: "CC",
+              coingeckoId: "ccqkl",
+              contractAddress: "0xddb341e88bb2dd7cb56e3c62991c5ad3911518cc",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/ccqkl.webp",
+            },
+            {
               symbol: "CSPT",
               coingeckoId: "ceasports",
               contractAddress: "0x4819c2e71ebdd5e3c91d8b735ccea8fd37f89be5",
@@ -15324,6 +15734,14 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/centaurify.webp",
             },
             {
+              symbol: "CBIT",
+              coingeckoId: "centbit",
+              contractAddress: "0x31913aa5de81ff679c603053c3554ab90d5dbaf8",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/centbit.webp",
+            },
+            {
               symbol: "CENX",
               coingeckoId: "centcex",
               contractAddress: "0x739e81bcd49854d7bdf526302989f14a2e7994b2",
@@ -15356,12 +15774,12 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/ceo.webp",
             },
             {
-              symbol: "CEXD",
-              coingeckoId: "cex-trade",
-              contractAddress: "0xd0c4bc4520854bafe7bfd699089d648726ab349b",
-              decimals: 18,
+              symbol: "CERT",
+              coingeckoId: "certicos",
+              contractAddress: "0x194a3e48796305c148c5c8e82fbebfead26f32fe",
+              decimals: 8,
               isDefault: false,
-              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/cex-trade.webp",
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/certicos.webp",
             },
             {
               symbol: "CFL365",
@@ -15628,6 +16046,14 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/christmas-floki.webp",
             },
             {
+              symbol: "CHRISTMAS",
+              coingeckoId: "christmaspump",
+              contractAddress: "0x4be54e484b306ebfcb9c04f33f3d5fd05be967a4",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/christmaspump.webp",
+            },
+            {
               symbol: "XSHIB",
               coingeckoId: "christmas-shiba",
               contractAddress: "0xe916ead212ccbd0df36d0328891300adc9096021",
@@ -15796,20 +16222,20 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/clucoin.webp",
             },
             {
-              symbol: "CMCC",
-              coingeckoId: "cmc-coin",
-              contractAddress: "0xfa134985a4d9d10dbf2d7dcf811055aa25d0807c",
-              decimals: 18,
-              isDefault: false,
-              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/cmc-coin.webp",
-            },
-            {
               symbol: "CO2",
               coingeckoId: "co2dao",
               contractAddress: "0x9029d86aa59b4680b40f4f42505d5f8f880d2ac5",
               decimals: 18,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/co2dao.webp",
+            },
+            {
+              symbol: "COBRA",
+              coingeckoId: "cobra-swap",
+              contractAddress: "0xdd63e7fda4aad4132d7bf38de04ecc61c6c4b368",
+              decimals: 9,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/cobra-swap.webp",
             },
             {
               symbol: "CPOO",
@@ -15822,8 +16248,8 @@ export const evmNetworks = [
             {
               symbol: "ROACHCOIN",
               coingeckoId: "cockroach-coin",
-              contractAddress: "0xf69aed1ed51224d798547ca4735d981bd8515a28",
-              decimals: 18,
+              contractAddress: "0x74937c8f8d68f30515a4b6ffa3b6b8fc29e583d5",
+              decimals: 9,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/cockroach-coin.webp",
             },
@@ -15842,14 +16268,6 @@ export const evmNetworks = [
               decimals: 18,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/codai.webp",
-            },
-            {
-              symbol: "CF",
-              coingeckoId: "coffeeswap",
-              contractAddress: "0xd2a685ed5c93f149ee876958a278f981625f28da",
-              decimals: 18,
-              isDefault: false,
-              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/coffeeswap.webp",
             },
             {
               symbol: "CGV",
@@ -15876,20 +16294,28 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/coin98-dollar.webp",
             },
             {
-              symbol: "ALP",
-              coingeckoId: "coinalpha",
-              contractAddress: "0x6775729fad1438116b2e3b4fb2878539795297a7",
-              decimals: 9,
-              isDefault: false,
-              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/coinalpha.webp",
-            },
-            {
               symbol: "CYT",
               coingeckoId: "coinary-token",
               contractAddress: "0xd9025e25bb6cf39f8c926a704039d2dd51088063",
               decimals: 18,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/coinary-token.webp",
+            },
+            {
+              symbol: "CBE",
+              coingeckoId: "coinbidex",
+              contractAddress: "0xd16cb89f621820bc19dae1c29c9db6d22813b01d",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/coinbidex.webp",
+            },
+            {
+              symbol: "BUCK",
+              coingeckoId: "coinbuck",
+              contractAddress: "0x9851feb263dd6e559c2b934f2873401cfb09ecb5",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/coinbuck.webp",
             },
             {
               symbol: "CAPS",
@@ -15922,6 +16348,14 @@ export const evmNetworks = [
               decimals: 18,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/coinmarketprime.webp",
+            },
+            {
+              symbol: "CEX",
+              coingeckoId: "coinmart-finance",
+              contractAddress: "0x8daa7c321f7a7fe921f51d0457ec7f149e8be926",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/coinmart-finance.webp",
             },
             {
               symbol: "CMAI",
@@ -16074,6 +16508,14 @@ export const evmNetworks = [
               decimals: 8,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/colossuscoinxt.webp",
+            },
+            {
+              symbol: "CTI",
+              coingeckoId: "community-inu",
+              contractAddress: "0x6b4b961391fe2b1b2b5b7ae6da87bc95831448e0",
+              decimals: 9,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/community-inu.webp",
             },
             {
               symbol: "COMP",
@@ -16230,7 +16672,7 @@ export const evmNetworks = [
             {
               symbol: "COSA",
               coingeckoId: "cosanta",
-              contractAddress: "0x499954f9c977b74a48d4bb14ba9904bea6cb7b01",
+              contractAddress: "0x5f980533b994c93631a639deda7892fc49995839",
               decimals: 8,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/cosanta.webp",
@@ -16508,6 +16950,14 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/cryptobank.webp",
             },
             {
+              symbol: "XCB",
+              coingeckoId: "crypto-birds",
+              contractAddress: "0x9dcd6ab0511b2e72af3d088538d678bae9bbf552",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/crypto-birds.webp",
+            },
+            {
               symbol: "SKILL",
               coingeckoId: "cryptoblades",
               contractAddress: "0x154a9f9cbd3449ad22fdae23044319d6ef2a1fab",
@@ -16554,6 +17004,14 @@ export const evmNetworks = [
               decimals: 2,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/cryptoclicker-supper-token.webp",
+            },
+            {
+              symbol: "CC",
+              coingeckoId: "crypto-clubs-app",
+              contractAddress: "0xd4e9e6e5a91bf44e23d53985e65f8d7df43cdd20",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/crypto-clubs-app.webp",
             },
             {
               symbol: "CDS",
@@ -16908,6 +17366,14 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/dai.webp",
             },
             {
+              symbol: "DLY",
+              coingeckoId: "daily-finance",
+              contractAddress: "0x4d829d37460d2490446255b15d52c81df3093290",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/daily-finance.webp",
+            },
+            {
               symbol: "DALMA",
               coingeckoId: "dalma-inu",
               contractAddress: "0x2c7df6aa715f77a8ebe2e14c10fabf72d0063015",
@@ -17012,6 +17478,14 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/dashsports.webp",
             },
             {
+              symbol: "DAN",
+              coingeckoId: "dastra-network",
+              contractAddress: "0x09531ece451453d68f8c6399120f67f19fee4489",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/dastra-network.webp",
+            },
+            {
               symbol: "DC",
               coingeckoId: "davidcoin",
               contractAddress: "0x94df6e5bc05b6eb9eb65c918902f6f4b8edd8833",
@@ -17058,6 +17532,14 @@ export const evmNetworks = [
               decimals: 18,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/day-of-defeat-mini-100x.webp",
+            },
+            {
+              symbol: "DBK",
+              coingeckoId: "dbk",
+              contractAddress: "0x6d0185068d960404223d456a57a3b6f6bb62ddec",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/dbk.webp",
             },
             {
               symbol: "DCNX",
@@ -17364,14 +17846,6 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/dekbox.webp",
             },
             {
-              symbol: "DELOT",
-              coingeckoId: "delot-io",
-              contractAddress: "0x3e24bbb2c9a0f2faecfdbdca20bba6f35b73c4cb",
-              decimals: 18,
-              isDefault: false,
-              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/delot-io.webp",
-            },
-            {
               symbol: "DLTA",
               coingeckoId: "delta-theta",
               contractAddress: "0x3a06212763caf64bf101daa4b0cebb0cd393fa1a",
@@ -17644,14 +18118,6 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/digitalbay.webp",
             },
             {
-              symbol: "DIFI",
-              coingeckoId: "digital-files",
-              contractAddress: "0x0938a5d325a8496c186cf122946e9dd22f8a625b",
-              decimals: 18,
-              isDefault: false,
-              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/digital-files.webp",
-            },
-            {
               symbol: "DIFX",
               coingeckoId: "digital-financial-exchange",
               contractAddress: "0x697bd938e7e572e787ecd7bc74a31f1814c21264",
@@ -17876,6 +18342,14 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/dogegayson.webp",
             },
             {
+              symbol: "DogeGrok",
+              coingeckoId: "doge-grok",
+              contractAddress: "0x1a2662f7195d4a4636bf56868055d529937f8e10",
+              decimals: 9,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/doge-grok.webp",
+            },
+            {
               symbol: "DGR",
               coingeckoId: "dogegrow",
               contractAddress: "0x68de53b47be0dc566bf4673c748d58bbbad3deb1",
@@ -17940,6 +18414,14 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/dogepad-finance.webp",
             },
             {
+              symbol: "ZILLA",
+              coingeckoId: "dogezilla-2",
+              contractAddress: "0x4ace5cdb2aa47d1b2b8e4c4ca01bf6850a4b87b5",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/dogezilla-2.webp",
+            },
+            {
               symbol: "DAI",
               coingeckoId: "dogezilla-ai",
               contractAddress: "0x43bee29430a2dda4bc053dd5669a56efd6e0556a",
@@ -17962,6 +18444,14 @@ export const evmNetworks = [
               decimals: 9,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/dogs-rock.webp",
+            },
+            {
+              symbol: "WIF",
+              coingeckoId: "dogwifhat-bsc",
+              contractAddress: "0x09ab61bd94d05b8ac5fac95743b59417df936f5c",
+              decimals: 9,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/dogwifhat-bsc.webp",
             },
             {
               symbol: "DOR",
@@ -18018,6 +18508,22 @@ export const evmNetworks = [
               decimals: 18,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/domi.webp",
+            },
+            {
+              symbol: "DONA",
+              coingeckoId: "donaswap",
+              contractAddress: "0x229c32460c6beac113e720ac4a7495b57f53f7cf",
+              decimals: 9,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/donaswap.webp",
+            },
+            {
+              symbol: "DONK",
+              coingeckoId: "donkey",
+              contractAddress: "0x8f9f2c61730932c99fae229a7265851aaaf9d59e",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/donkey.webp",
             },
             {
               symbol: "DON",
@@ -18118,7 +18624,7 @@ export const evmNetworks = [
             {
               symbol: "Dragon",
               coingeckoId: "dragon-2",
-              contractAddress: "0x333761e0cdc40156169ce494bd5e13b33b576679",
+              contractAddress: "0x30b63938b072e0fc341ae48ebcb1cf7b8f8caa34",
               decimals: 18,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/dragon-2.webp",
@@ -18260,6 +18766,14 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/duckie-land-multi-metaverse.webp",
             },
             {
+              symbol: "DUEL",
+              coingeckoId: "duel",
+              contractAddress: "0x60a8b010e2d7e536f576d15cfb8ffae99227df61",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/duel.webp",
+            },
+            {
               symbol: "DUET",
               coingeckoId: "duet-protocol",
               contractAddress: "0x95ee03e1e2c5c4877f9a298f1c0d6c98698fab7b",
@@ -18364,14 +18878,6 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/dyzilla.webp",
             },
             {
-              symbol: "EarnX",
-              coingeckoId: "earnx-v2",
-              contractAddress: "0x0f76142d83ddef359753cca33647cc4dcee1c6d1",
-              decimals: 18,
-              isDefault: false,
-              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/earnx-v2.webp",
-            },
-            {
               symbol: "eByt",
               coingeckoId: "earthbyt",
               contractAddress: "0x0d1afece252ff513c5d210aeae88f6c7d37e6ab2",
@@ -18394,6 +18900,14 @@ export const evmNetworks = [
               decimals: 18,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/ebox.webp",
+            },
+            {
+              symbol: "EOTH",
+              coingeckoId: "echo-of-the-horizon",
+              contractAddress: "0x2d35c695be9080d27ef5c6efe80beefcfaab8573",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/echo-of-the-horizon.webp",
             },
             {
               symbol: "ELT",
@@ -18430,10 +18944,18 @@ export const evmNetworks = [
             {
               symbol: "EDG",
               coingeckoId: "edgeware",
-              contractAddress: "0xad1898d4d222ccb2ae8e36585c7bf2a59984a736",
+              contractAddress: "0x4e0da40b9063dc48364c1c0ffb4ae9d091fc2270",
               decimals: 18,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/edgeware.webp",
+            },
+            {
+              symbol: "EDT",
+              coingeckoId: "edrivetoken",
+              contractAddress: "0x936dcfc3ff6a8da20a945d867bdfea09988ffa0c",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/edrivetoken.webp",
             },
             {
               symbol: "EDU",
@@ -18540,6 +19062,14 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/electric-vehicle-direct-currency.webp",
             },
             {
+              symbol: "PGT",
+              coingeckoId: "elemental-story",
+              contractAddress: "0x2d230f311f1f663eb5d0aafd58800cf6f2097c85",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/elemental-story.webp",
+            },
+            {
               symbol: "ELEPHANT",
               coingeckoId: "elephant-money",
               contractAddress: "0xe283d0e3b8c102badf5e8166b73e02d96d92f688",
@@ -18636,6 +19166,14 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/elon-musk-ceo.webp",
             },
             {
+              symbol: "ELONX",
+              coingeckoId: "elonx",
+              contractAddress: "0x1137717955398869e41402c6abbd63a50a9abc9c",
+              decimals: 9,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/elonx.webp",
+            },
+            {
               symbol: "BITCOIN",
               coingeckoId: "elonxaidogemessi69pepeinu",
               contractAddress: "0x5afa2959c98b030716f7c0a4d85e0b0e35f3791b",
@@ -18722,6 +19260,14 @@ export const evmNetworks = [
               decimals: 18,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/endless-battlefield.webp",
+            },
+            {
+              symbol: "ACE",
+              coingeckoId: "endurance",
+              contractAddress: "0xc27a719105a987b4c34116223cae8bd8f4b5def4",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/endurance.webp",
             },
             {
               symbol: "EVR",
@@ -18932,14 +19478,6 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/ether-1.webp",
             },
             {
-              symbol: "ECC",
-              coingeckoId: "etherconnect",
-              contractAddress: "0x8d047f4f57a190c96c8b9704b39a1379e999d82b",
-              decimals: 8,
-              isDefault: false,
-              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/etherconnect.webp",
-            },
-            {
               symbol: "ETHM",
               coingeckoId: "ethereum-meta",
               contractAddress: "0x0b33542240d6fa323c796749f6d6869fdb7f13ca",
@@ -19036,6 +19574,14 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/evai-2.webp",
             },
             {
+              symbol: "EVEX",
+              coingeckoId: "eventsx",
+              contractAddress: "0xde8e7da502c15edf9e6b7d092105a260cafc021e",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/eventsx.webp",
+            },
+            {
               symbol: "DOME",
               coingeckoId: "everdome",
               contractAddress: "0x475bfaa1848591ae0e6ab69600f48d828f61a80e",
@@ -19092,12 +19638,28 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/everrise.webp",
             },
             {
+              symbol: "EVA",
+              coingeckoId: "evolva",
+              contractAddress: "0x6c2c232ead0d384c4dcb1f5d3ee80ffe5ba32ec9",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/evolva.webp",
+            },
+            {
               symbol: "EVU",
               coingeckoId: "evulus",
               contractAddress: "0x18b5f22266343ccd180c6285a66cc9a23dc262e9",
               decimals: 9,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/evulus.webp",
+            },
+            {
+              symbol: "EXT",
+              coingeckoId: "exatech",
+              contractAddress: "0x623be4fde518a00ac49a870bd439cfd5c35e08ed",
+              decimals: 9,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/exatech.webp",
             },
             {
               symbol: "XED",
@@ -19260,6 +19822,14 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/fathom.webp",
             },
             {
+              symbol: "FAYD",
+              coingeckoId: "fayda-games",
+              contractAddress: "0x696b2518190211879d6ea281664b690ef327b717",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/fayda-games.webp",
+            },
+            {
               symbol: "fBOMB",
               coingeckoId: "fbomb",
               contractAddress: "0x74ccbe53f77b08632ce0cb91d3a545bf6b8e0979",
@@ -19348,6 +19918,14 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/ferrum-network.webp",
             },
             {
+              symbol: "FR",
+              coingeckoId: "ferscoin",
+              contractAddress: "0xe9beea8f4448267a151f744572c57a3cc309fa92",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/ferscoin.webp",
+            },
+            {
               symbol: "FET",
               coingeckoId: "fetch-ai",
               contractAddress: "0x031b41e504677879370e9dbcf937283a8691fa7f",
@@ -19378,6 +19956,14 @@ export const evmNetworks = [
               decimals: 9,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/fidelis.webp",
+            },
+            {
+              symbol: "FI",
+              coingeckoId: "fideum",
+              contractAddress: "0x1294f4183763743c7c9519bec51773fb3acd78fd",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/fideum.webp",
             },
             {
               symbol: "FIFI",
@@ -19452,12 +20038,28 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/finance-vote.webp",
             },
             {
+              symbol: "FINC",
+              coingeckoId: "finceptor-token",
+              contractAddress: "0xa856098dcbc1b2b3a9c96c35c32bc4f71e49aed2",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/finceptor-token.webp",
+            },
+            {
               symbol: "FINE",
               coingeckoId: "fine-bsc",
               contractAddress: "0x859ebc6dda4c5470fabf63fe96dd6c795e1dac6e",
               decimals: 18,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/fine-bsc.webp",
+            },
+            {
+              symbol: "FINK",
+              coingeckoId: "fink",
+              contractAddress: "0xfe8c24b6b63e5327bf3192c8deb8d87102443de3",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/fink.webp",
             },
             {
               symbol: "FMT",
@@ -19546,6 +20148,22 @@ export const evmNetworks = [
               decimals: 18,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/fitzen.webp",
+            },
+            {
+              symbol: "FKUINU",
+              coingeckoId: "fkuinu",
+              contractAddress: "0x981121b88f839236d384daeeb68282c0bc58fa07",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/fkuinu.webp",
+            },
+            {
+              symbol: "BEET",
+              coingeckoId: "flappybee",
+              contractAddress: "0x684eafeb7e5be043842d892980695c68e15152b7",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/flappybee.webp",
             },
             {
               symbol: "FTT",
@@ -19676,14 +20294,6 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/florachain-yield-token.webp",
             },
             {
-              symbol: "Floshido",
-              coingeckoId: "floshido-inu",
-              contractAddress: "0x87e04a05499cb8d352c2e367870d4cf0ead460f0",
-              decimals: 9,
-              isDefault: false,
-              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/floshido-inu.webp",
-            },
-            {
               symbol: "AI",
               coingeckoId: "flourishing-ai-token",
               contractAddress: "0xa9b038285f43cd6fe9e16b4c80b4b9bccd3c161b",
@@ -19730,6 +20340,14 @@ export const evmNetworks = [
               decimals: 8,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/foho-coin.webp",
+            },
+            {
+              symbol: "FOMO",
+              coingeckoId: "fomofi",
+              contractAddress: "0x296d1836658344e4257ec4c9d3c0fcb8312de87c",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/fomofi.webp",
             },
             {
               symbol: "Food",
@@ -19826,6 +20444,14 @@ export const evmNetworks = [
               decimals: 18,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/forus.webp",
+            },
+            {
+              symbol: "FXN",
+              coingeckoId: "foxfunnies",
+              contractAddress: "0x62dca6a44d226359cc6d24d23f26ebf1da9794c1",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/foxfunnies.webp",
             },
             {
               symbol: "FOXGIRL",
@@ -19970,6 +20596,14 @@ export const evmNetworks = [
               decimals: 18,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/french-connection-finance.webp",
+            },
+            {
+              symbol: "FRGX",
+              coingeckoId: "frgx-finance",
+              contractAddress: "0xc703da39ae3b9db67c207c7bad8100e1afdc0f9c",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/frgx-finance.webp",
             },
             {
               symbol: "FREN",
@@ -20122,14 +20756,6 @@ export const evmNetworks = [
               decimals: 18,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/fuse-network-token.webp",
-            },
-            {
-              symbol: "Future-AI",
-              coingeckoId: "future-ai",
-              contractAddress: "0x0ff534801e98a4976246d1f418e441783fc9aa15",
-              decimals: 18,
-              isDefault: false,
-              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/future-ai.webp",
             },
             {
               symbol: "FUTURE",
@@ -20468,6 +21094,14 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/genie-protocol.webp",
             },
             {
+              symbol: "GNT",
+              coingeckoId: "genit-chain",
+              contractAddress: "0x70d0a15410a1ab343551da57946a23e5d3ee8381",
+              decimals: 9,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/genit-chain.webp",
+            },
+            {
               symbol: "GENI",
               coingeckoId: "genius",
               contractAddress: "0x444444444444c1a66f394025ac839a535246fcc8",
@@ -20508,6 +21142,14 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/geoleaf.webp",
             },
             {
+              symbol: "GLT",
+              coingeckoId: "geoleaf-2",
+              contractAddress: "0x7fdf0d77f9f906addc7f3b75a73df941ae65d7d6",
+              decimals: 9,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/geoleaf-2.webp",
+            },
+            {
               symbol: "GETA",
               coingeckoId: "getaverse",
               contractAddress: "0xb2192a2829a5220bafd5b0a67f3328e209887bee",
@@ -20546,6 +21188,14 @@ export const evmNetworks = [
               decimals: 18,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/ggtkn.webp",
+            },
+            {
+              symbol: "GHACOIN",
+              coingeckoId: "ghacoin",
+              contractAddress: "0x1196f907c8ff87c068d07fbbd440fc5f68e96c1f",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/ghacoin.webp",
             },
             {
               symbol: "GM",
@@ -20626,6 +21276,14 @@ export const evmNetworks = [
               decimals: 18,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/gm.svg",
+            },
+            {
+              symbol: "GTC",
+              coingeckoId: "global-trust-coin",
+              contractAddress: "0x6cd871fb811224aa23b6bf1646177cdfe5106416",
+              decimals: 4,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/global-trust-coin.webp",
             },
             {
               symbol: "GVC",
@@ -20876,6 +21534,14 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/govworld.webp",
             },
             {
+              symbol: "GWGW",
+              coingeckoId: "gowrap",
+              contractAddress: "0x9bae1a6bd435cd0deb62e7517ea948b5eb6eb497",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/gowrap.webp",
+            },
+            {
               symbol: "GoYoo",
               coingeckoId: "goyoo",
               contractAddress: "0xabc4d9bdc72b1879c0a82f1592f5d88f70999999",
@@ -20890,14 +21556,6 @@ export const evmNetworks = [
               decimals: 9,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/gpt-ai.webp",
-            },
-            {
-              symbol: "GPTG",
-              coingeckoId: "gpt-guru",
-              contractAddress: "0x7dc6dc21ce07e6499fdcc30dcdb943a8ee4db802",
-              decimals: 18,
-              isDefault: false,
-              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/gpt-guru.webp",
             },
             {
               symbol: "GRAIN",
@@ -20988,6 +21646,14 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/greenheart-cbd.webp",
             },
             {
+              symbol: "GLE",
+              coingeckoId: "green-life-energy",
+              contractAddress: "0x405ef490862ad5fb2d80995b35459594290a7aa9",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/green-life-energy.webp",
+            },
+            {
               symbol: "GAMMA",
               coingeckoId: "green-planet",
               contractAddress: "0xb3cb6d2f8f2fde203a022201c81a96c167607f15",
@@ -21076,6 +21742,30 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/grok-4.webp",
             },
             {
+              symbol: "GrokBank",
+              coingeckoId: "grok-bank",
+              contractAddress: "0xc1a8f8bb27958c92ca1ed00340a50297cd4ccdd8",
+              decimals: 9,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/grok-bank.webp",
+            },
+            {
+              symbol: "GrokBoy",
+              coingeckoId: "grokboy",
+              contractAddress: "0xaf27e0c18d1c63884ec73cee8838a2aa49c58517",
+              decimals: 1,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/grokboy.webp",
+            },
+            {
+              symbol: "GrokBull",
+              coingeckoId: "grok-bull",
+              contractAddress: "0xe4b3ada498ef476fbfd4ac30c41ff5d63dd3d1e2",
+              decimals: 9,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/grok-bull.webp",
+            },
+            {
               symbol: "GROK",
               coingeckoId: "grok-codes",
               contractAddress: "0x2e53414853f058a9bc14e052431008483bd85b4c",
@@ -21092,6 +21782,14 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/grok-community.webp",
             },
             {
+              symbol: "GrokDoge",
+              coingeckoId: "grokdoge",
+              contractAddress: "0x176054ae3e2755140e2ecacf7fb29e2ee9d899c2",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/grokdoge.webp",
+            },
+            {
               symbol: "GELO",
               coingeckoId: "grok-elo",
               contractAddress: "0xded8893858419bad2fa43970ab29776d6c171455",
@@ -21100,12 +21798,68 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/grok-elo.webp",
             },
             {
+              symbol: "GrokGirl",
+              coingeckoId: "grok-girl",
+              contractAddress: "0x6d57f5c286e04850c2c085350f2e60aaa7b7c15b",
+              decimals: 9,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/grok-girl.webp",
+            },
+            {
+              symbol: "GROKheroes",
+              coingeckoId: "grok-heroes",
+              contractAddress: "0xbd566c45e13023b94ad0f07f2a93d1ed74801f90",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/grok-heroes.webp",
+            },
+            {
+              symbol: "GROKINU",
+              coingeckoId: "grok-inu",
+              contractAddress: "0xd08b9e557d1f64c8dd50a168453ea302a83e47fc",
+              decimals: 9,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/grok-inu.webp",
+            },
+            {
+              symbol: "GrokKing",
+              coingeckoId: "grokking",
+              contractAddress: "0x010b0293d810cde17a4d31d027b1c1797fabeed0",
+              decimals: 9,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/grokking.webp",
+            },
+            {
               symbol: "GROKKY",
               coingeckoId: "grokky",
               contractAddress: "0xaddc5ce5cb80ea434e85c71589159716ab00b53c",
               decimals: 9,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/grokky.webp",
+            },
+            {
+              symbol: "GrokMoon",
+              coingeckoId: "grok-moon",
+              contractAddress: "0x6f3468588a57d5a631198532c6a3c693cf512c5c",
+              decimals: 9,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/grok-moon.webp",
+            },
+            {
+              symbol: "GrokQueen",
+              coingeckoId: "grok-queen",
+              contractAddress: "0xbc5e9b2b222130115788139b495af4e1c6a70912",
+              decimals: 9,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/unknown.svg",
+            },
+            {
+              symbol: "$GROKTETHER",
+              coingeckoId: "groktether",
+              contractAddress: "0x3d2c6366226e044374c5f72ff9fbd470c395e6e8",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/groktether.webp",
             },
             {
               symbol: "Grok X",
@@ -21250,14 +22004,6 @@ export const evmNetworks = [
               decimals: 18,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/halisworld.webp",
-            },
-            {
-              symbol: "FLOH",
-              coingeckoId: "halloween-floki",
-              contractAddress: "0x2c0e76dade015bc390a13c1b80cc1bafd9edd326",
-              decimals: 18,
-              isDefault: false,
-              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/halloween-floki.webp",
             },
             {
               symbol: "HALO",
@@ -21538,6 +22284,14 @@ export const evmNetworks = [
               decimals: 18,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/heroes-empires.webp",
+            },
+            {
+              symbol: "HTD",
+              coingeckoId: "heroes-td",
+              contractAddress: "0x5e2689412fae5c29bd575fbe1d5c1cd1e0622a8f",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/heroes-td.webp",
             },
             {
               symbol: "CGC",
@@ -22045,6 +22799,14 @@ export const evmNetworks = [
             },
             {
               symbol: "ICE",
+              coingeckoId: "ice-net",
+              contractAddress: "0xdc7da87115d4464e8aac99920a533d401bf72a50",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/ice-net.webp",
+            },
+            {
+              symbol: "ICE",
               coingeckoId: "ice-token",
               contractAddress: "0xf16e81dce15b08f326220742020379b855b87df9",
               decimals: 18,
@@ -22284,6 +23046,14 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/infinity-box.webp",
             },
             {
+              symbol: "IN",
+              coingeckoId: "infinity-network",
+              contractAddress: "0xb06548161907872733cbe2b677a18b18fd59e97f",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/infinity-network.webp",
+            },
+            {
               symbol: "IPAD",
               coingeckoId: "infinity-pad-2",
               contractAddress: "0xa7266989b0df675cc8257d53b6bc1358faf6626a",
@@ -22386,6 +23156,14 @@ export const evmNetworks = [
               decimals: 18,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/internet-money-bsc.webp",
+            },
+            {
+              symbol: "ITP",
+              coingeckoId: "interport-token",
+              contractAddress: "0x2b1d36f5b61addaf7da7ebbd11b35fd8cfb0de31",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/interport-token.webp",
             },
             {
               symbol: "IDO",
@@ -22526,7 +23304,7 @@ export const evmNetworks = [
             {
               symbol: "IVPAY",
               coingeckoId: "ivendpay",
-              contractAddress: "0xb58f1a9784af1d37b2e049e56f7449774ed97321",
+              contractAddress: "0xde5bdcbd4d7dfa86e527fef9971bd6ca6a76eefb",
               decimals: 18,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/unknown.svg",
@@ -22610,14 +23388,6 @@ export const evmNetworks = [
               decimals: 18,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/jarvis-synthetic-swiss-franc.webp",
-            },
-            {
-              symbol: "JW",
-              coingeckoId: "jasan-wellness",
-              contractAddress: "0xab785054251db0fc44538f5deebe7507b748b692",
-              decimals: 8,
-              isDefault: false,
-              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/jasan-wellness.webp",
             },
             {
               symbol: "WJXN",
@@ -22842,14 +23612,6 @@ export const evmNetworks = [
               decimals: 18,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/kaka-nft-world.webp",
-            },
-            {
-              symbol: "KLKS",
-              coingeckoId: "kalkulus",
-              contractAddress: "0xbe80ffaab00fc3a6d590959c551bb670bc50c717",
-              decimals: 18,
-              isDefault: false,
-              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/kalkulus.webp",
             },
             {
               symbol: "KALM",
@@ -23124,6 +23886,14 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/king-forever.webp",
             },
             {
+              symbol: "KingGrok",
+              coingeckoId: "king-grok",
+              contractAddress: "0x2df3774f46049da1efeb2b0c393efd7234b6ad56",
+              decimals: 9,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/king-grok.webp",
+            },
+            {
               symbol: "KOL",
               coingeckoId: "king-of-legends-2",
               contractAddress: "0xd9eade302456aff8bf8d87ff0ef77dab1fb9230f",
@@ -23300,14 +24070,6 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/koubek.webp",
             },
             {
-              symbol: "Knb",
-              coingeckoId: "kronobit",
-              contractAddress: "0x197dc4bfc82ad08e3fbaa930a869485236e6a792",
-              decimals: 8,
-              isDefault: false,
-              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/kronobit.webp",
-            },
-            {
               symbol: "KRW",
               coingeckoId: "krown",
               contractAddress: "0x1446f3cedf4d86a9399e49f7937766e6de2a3aab",
@@ -23370,6 +24132,14 @@ export const evmNetworks = [
               decimals: 18,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/kubic.webp",
+            },
+            {
+              symbol: "KUJI",
+              coingeckoId: "kujira",
+              contractAddress: "0x073690e6ce25be816e68f32dca3e11067c9fb5cc",
+              decimals: 6,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/kujira.webp",
             },
             {
               symbol: "KUMAMON",
@@ -23474,6 +24244,14 @@ export const evmNetworks = [
               decimals: 18,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/labs-group.webp",
+            },
+            {
+              symbol: "LCSN",
+              coingeckoId: "lacostoken",
+              contractAddress: "0xc47b0443f8608943c596168504bb6d4a062e0edc",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/lacostoken.webp",
             },
             {
               symbol: "LAIKA",
@@ -23586,14 +24364,6 @@ export const evmNetworks = [
               decimals: 8,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/lazio-fan-token.webp",
-            },
-            {
-              symbol: "LBVV",
-              coingeckoId: "lbvivi",
-              contractAddress: "0x0ba45f3aa9aca408dcbacebd21096602498b7b10",
-              decimals: 18,
-              isDefault: false,
-              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/lbvivi.webp",
             },
             {
               symbol: "LEAD",
@@ -23804,6 +24574,14 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/life-crypto.webp",
             },
             {
+              symbol: "EFIL",
+              coingeckoId: "liferestart",
+              contractAddress: "0x03cde8c2f3b53add0ca0e34983c86c047985b2be",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/liferestart.webp",
+            },
+            {
               symbol: "LTNv2",
               coingeckoId: "life-token-v2",
               contractAddress: "0x167e5455e4c978883b414e7f02c0147eec9a18e9",
@@ -23846,7 +24624,7 @@ export const evmNetworks = [
             {
               symbol: "LMCSWAP",
               coingeckoId: "limocoin-swap",
-              contractAddress: "0xa1a6d574728c0125b730cad5092b7d855f0bd920",
+              contractAddress: "0x383094a91ef2767eed2b063ea40465670bf1c83f",
               decimals: 18,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/limocoin-swap.webp",
@@ -23892,14 +24670,6 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/lionceo.webp",
             },
             {
-              symbol: "LionF",
-              coingeckoId: "lion-fai",
-              contractAddress: "0x142cdfb01002bbc9b58b387ffdb215642160e081",
-              decimals: 18,
-              isDefault: false,
-              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/lion-fai.webp",
-            },
-            {
               symbol: "LION",
               coingeckoId: "lion-token",
               contractAddress: "0x7969dc3c6e925bccbea9f7fc466a63c74f0115b8",
@@ -23914,6 +24684,14 @@ export const evmNetworks = [
               decimals: 18,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/liquid-collectibles.webp",
+            },
+            {
+              symbol: "LQDX",
+              coingeckoId: "liquid-crypto",
+              contractAddress: "0x872952d3c1caf944852c5adda65633f1ef218a26",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/liquid-crypto.webp",
             },
             {
               symbol: "axlLqdr",
@@ -24132,14 +24910,6 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/loot.webp",
             },
             {
-              symbol: "LORT",
-              coingeckoId: "lord-of-dragons-reward-token",
-              contractAddress: "0xd24616870ca41bc01074446988faeb0085a71190",
-              decimals: 18,
-              isDefault: false,
-              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/lord-of-dragons-reward-token.webp",
-            },
-            {
               symbol: "lowb",
               coingeckoId: "loser-coin",
               contractAddress: "0x843d4a358471547f51534e3e51fae91cb4dc3f28",
@@ -24178,14 +24948,6 @@ export const evmNetworks = [
               decimals: 8,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/lovely-inu-finance.webp",
-            },
-            {
-              symbol: "LST",
-              coingeckoId: "lovely-swap-token",
-              contractAddress: "0x019992270e95b800671d3bc1d763e07e489687b2",
-              decimals: 8,
-              isDefault: false,
-              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/lovely-swap-token.webp",
             },
             {
               symbol: "LSC",
@@ -24250,14 +25012,6 @@ export const evmNetworks = [
               decimals: 8,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/luckycoin-2.webp",
-            },
-            {
-              symbol: "ROO",
-              coingeckoId: "lucky-roo",
-              contractAddress: "0x9d7107c8e30617cadc11f9692a19c82ae8bba938",
-              decimals: 18,
-              isDefault: false,
-              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/lucky-roo.webp",
             },
             {
               symbol: "LUC",
@@ -24354,6 +25108,14 @@ export const evmNetworks = [
               decimals: 18,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/luna-rush.webp",
+            },
+            {
+              symbol: "LunaT",
+              coingeckoId: "lunatics",
+              contractAddress: "0x2a48ece377b87ce941406657b9278b4459595e06",
+              decimals: 9,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/lunatics.webp",
             },
             {
               symbol: "LUNA",
@@ -24988,6 +25750,14 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/meme-lordz.webp",
             },
             {
+              symbol: "MEMEMINT",
+              coingeckoId: "meme-mint",
+              contractAddress: "0xabcad2648fd27538e44bbd91109835aadaf981bc",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/meme-mint.webp",
+            },
+            {
               symbol: "MEPAD",
               coingeckoId: "memepad",
               contractAddress: "0x9d70a3ee3079a6fa2bb16591414678b7ad91f0b5",
@@ -25002,6 +25772,14 @@ export const evmNetworks = [
               decimals: 9,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/memeshub.webp",
+            },
+            {
+              symbol: "MVU",
+              coingeckoId: "memes-vs-undead",
+              contractAddress: "0xf8bacadc39f2bfe86df4c48a1e87c9aa89d7d018",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/memes-vs-undead.webp",
             },
             {
               symbol: "MEME",
@@ -25636,6 +26414,14 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/miggy.webp",
             },
             {
+              symbol: "Mike",
+              coingeckoId: "mikeneko",
+              contractAddress: "0xf941fed95a8e0167fb4c14ce8f3343afcfb1fece",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/mikeneko.webp",
+            },
+            {
               symbol: "milkAI",
               coingeckoId: "milkai",
               contractAddress: "0x1d8e589379cf74a276952b56856033ad0d489fb3",
@@ -25764,6 +26550,14 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/miner-arena.webp",
             },
             {
+              symbol: "MGT",
+              coingeckoId: "minergatetoken",
+              contractAddress: "0xa0bcc6a1a39304327e3563ccdaa4a1c9f33dc73a",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/minergatetoken.webp",
+            },
+            {
               symbol: "SEE",
               coingeckoId: "minesee",
               contractAddress: "0xc3dad9394cb5bdad8a1d3343996d0b9553dfd652",
@@ -25786,6 +26580,14 @@ export const evmNetworks = [
               decimals: 18,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/unknown.svg",
+            },
+            {
+              symbol: "Mini GROK",
+              coingeckoId: "mini-grok-2",
+              contractAddress: "0xf78c5f11ed20d93c0e204251b1464d76aa365ebb",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/mini-grok-2.webp",
             },
             {
               symbol: "MINT",
@@ -25858,14 +26660,6 @@ export const evmNetworks = [
               decimals: 18,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/mm72.webp",
-            },
-            {
-              symbol: "MMG",
-              coingeckoId: "mmg-token",
-              contractAddress: "0xf018aea0a08a5d88674f0837bdac27ab89824dee",
-              decimals: 18,
-              isDefault: false,
-              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/mmg-token.webp",
             },
             {
               symbol: "MMO",
@@ -26316,6 +27110,14 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/multi-ai.webp",
             },
             {
+              symbol: "MUBI",
+              coingeckoId: "multibit",
+              contractAddress: "0x38e382f74dfb84608f3c1f10187f6bef5951de93",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/multibit.webp",
+            },
+            {
               symbol: "multiBTC",
               coingeckoId: "multibtc",
               contractAddress: "0xd9907fcda91ac644f70477b8fc1607ad15b2d7a8",
@@ -26506,6 +27308,14 @@ export const evmNetworks = [
               decimals: 18,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/nafter.webp",
+            },
+            {
+              symbol: "NGY",
+              coingeckoId: "nagaya",
+              contractAddress: "0x48c9473e28d0d76e9691149c9c0816e6b030ac62",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/nagaya.webp",
             },
             {
               symbol: "NBT",
@@ -26724,6 +27534,14 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/neural-ai.webp",
             },
             {
+              symbol: "NEI",
+              coingeckoId: "neurashi",
+              contractAddress: "0x6cda2862fd4b88ccfa522ffed66bc4277e7d9cc9",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/neurashi.webp",
+            },
+            {
               symbol: "NEUTR",
               coingeckoId: "neutrinos",
               contractAddress: "0x1b0805f1b20d3b147d515e9b9d3c9c689b390870",
@@ -26818,6 +27636,14 @@ export const evmNetworks = [
               decimals: 18,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/nexuspad.webp",
+            },
+            {
+              symbol: "NFP",
+              coingeckoId: "nfprompt-token",
+              contractAddress: "0x75e8ddb518bb757b4282cd5b83bb70d4101d12fb",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/nfprompt-token.webp",
             },
             {
               symbol: "NFT11",
@@ -27276,6 +28102,14 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/occamfi.webp",
             },
             {
+              symbol: "OCF",
+              coingeckoId: "oceanfi",
+              contractAddress: "0x1475ff9356a8f8099a675ca81a5a4de481c15994",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/oceanfi.webp",
+            },
+            {
               symbol: "OLAND",
               coingeckoId: "oceanland",
               contractAddress: "0xb0461d7e8212d311b842a58e9989ede849ac6816",
@@ -27418,6 +28252,14 @@ export const evmNetworks = [
               decimals: 18,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/omamori.webp",
+            },
+            {
+              symbol: "OMNI",
+              coingeckoId: "omnicat",
+              contractAddress: "0x9e20461bc2c4c980f62f1b279d71734207a6a356",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/omnicat.webp",
             },
             {
               symbol: "OCP",
@@ -27612,12 +28454,28 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/optimus-al-bsc.webp",
             },
             {
+              symbol: "Optimus Elon AI",
+              coingeckoId: "optimuselonai",
+              contractAddress: "0xecd042fe089473194dce264a4686298003fc173e",
+              decimals: 9,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/optimuselonai.webp",
+            },
+            {
               symbol: "OPINU",
               coingeckoId: "optimus-inu",
               contractAddress: "0x674aa28ac436834051fff3fc7b6e59d6f9c57a1c",
               decimals: 18,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/optimus-inu.webp",
+            },
+            {
+              symbol: "OPX",
+              coingeckoId: "optimus-x",
+              contractAddress: "0x6ec9a568881755c9698384cc6b5b13bf4064e12b",
+              decimals: 9,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/optimus-x.webp",
             },
             {
               symbol: "OPA",
@@ -27650,14 +28508,6 @@ export const evmNetworks = [
               decimals: 4,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/oracle-meta-technologies.webp",
-            },
-            {
-              symbol: "Orgn",
-              coingeckoId: "oragonx",
-              contractAddress: "0x88c676fc777c225b69869aeef5d10535de1e4f5d",
-              decimals: 9,
-              isDefault: false,
-              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/oragonx.webp",
             },
             {
               symbol: "ORAI",
@@ -27772,6 +28622,14 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/osean.webp",
             },
             {
+              symbol: "OTF",
+              coingeckoId: "otflow",
+              contractAddress: "0xd9c2c209337bd5e5cfce19a87b81ed525cf0bf34",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/otflow.webp",
+            },
+            {
               symbol: "OGS",
               coingeckoId: "ouro-governance-share",
               contractAddress: "0x416947e6fc78f158fd9b775fa846b72d768879c2",
@@ -27810,14 +28668,6 @@ export const evmNetworks = [
               decimals: 18,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/ovr.webp",
-            },
-            {
-              symbol: "OWN",
-              coingeckoId: "ownly",
-              contractAddress: "0x7665cb7b0d01df1c9f9b9cc66019f00abd6959ba",
-              decimals: 18,
-              isDefault: false,
-              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/ownly.webp",
             },
             {
               symbol: "OXAI",
@@ -28204,20 +29054,20 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/pendle.webp",
             },
             {
+              symbol: "WAK",
+              coingeckoId: "penguinwak",
+              contractAddress: "0x9b31636898d933c21dfc82538035c2964716453d",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/penguinwak.webp",
+            },
+            {
               symbol: "PNP",
               coingeckoId: "penpie",
               contractAddress: "0x5012c90f14d190607662ca8344120812aaa2639d",
               decimals: 18,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/penpie.webp",
-            },
-            {
-              symbol: "LEZ",
-              coingeckoId: "peoplez",
-              contractAddress: "0xc23be03f64a834b3fa6ae62c97ac8b40f3eec6a9",
-              decimals: 18,
-              isDefault: false,
-              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/peoplez.webp",
             },
             {
               symbol: "PEPA",
@@ -28590,7 +29440,7 @@ export const evmNetworks = [
             {
               symbol: "PIRATE",
               coingeckoId: "piratecash",
-              contractAddress: "0x35f3ffffcb622bc9f64fa561d74e983fd488d90c",
+              contractAddress: "0xafcc12e4040615e7afe9fb4330eb3d9120acac05",
               decimals: 8,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/piratecash.webp",
@@ -28634,6 +29484,14 @@ export const evmNetworks = [
               decimals: 18,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/pixelverse.webp",
+            },
+            {
+              symbol: "PXT",
+              coingeckoId: "pixer-eternity",
+              contractAddress: "0xeb79c85c6d633ae81c97be71e1691ee7dc6e132d",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/pixer-eternity.webp",
             },
             {
               symbol: "PLACE",
@@ -28692,9 +29550,9 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/planet-token.webp",
             },
             {
-              symbol: "PLQ",
+              symbol: "WPLQ",
               coingeckoId: "planq",
-              contractAddress: "0x9c08951397bc02cd66f69eadbb8d491f8bb08c5e",
+              contractAddress: "0x13ef69f64de07d14517b667728db8b9f23856a38",
               decimals: 18,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/planq.webp",
@@ -29100,14 +29958,6 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/port3-network.webp",
             },
             {
-              symbol: "KIAN",
-              coingeckoId: "porta",
-              contractAddress: "0x5ece3f1542c4e1a06767457e4d8286bea772fc41",
-              decimals: 18,
-              isDefault: false,
-              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/porta.webp",
-            },
-            {
               symbol: "PRT",
               coingeckoId: "portion",
               contractAddress: "0xaf00aac2431b04ef6afd904d19b08d5146e3a9a0",
@@ -29202,14 +30052,6 @@ export const evmNetworks = [
               decimals: 18,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/prime-numbers.webp",
-            },
-            {
-              symbol: "PRIMO",
-              coingeckoId: "primo-dao",
-              contractAddress: "0xa7deade7bbba2bf0af1572a25b47e477749ef383",
-              decimals: 18,
-              isDefault: false,
-              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/primo-dao.webp",
             },
             {
               symbol: "PRVC",
@@ -29516,14 +30358,6 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/purr.webp",
             },
             {
-              symbol: "Push",
-              coingeckoId: "pushswap",
-              contractAddress: "0x241c9ef7602f031bef4f14458c3083dcd37b9be5",
-              decimals: 18,
-              isDefault: false,
-              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/pushswap.webp",
-            },
-            {
               symbol: "PUSSY",
               coingeckoId: "pussy-financial",
               contractAddress: "0xd9e8d20bde081600fac0d94b88eafaddce55aa43",
@@ -29596,20 +30430,20 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/quantum-x.webp",
             },
             {
-              symbol: "QUA",
-              coingeckoId: "quarashi",
-              contractAddress: "0xfd0fd32a20532ad690731c2685d77c351015ebba",
-              decimals: 18,
-              isDefault: false,
-              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/quarashi.webp",
-            },
-            {
               symbol: "QBT",
               coingeckoId: "qubit",
               contractAddress: "0x17b7163cf1dbd286e262ddc68b553d899b93f526",
               decimals: 18,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/qubit.webp",
+            },
+            {
+              symbol: "QUBE",
+              coingeckoId: "queenbee-2",
+              contractAddress: "0xf4d834a2b5f9fd7b37c5388255a21691406b87fb",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/queenbee-2.webp",
             },
             {
               symbol: "QTCC",
@@ -29740,6 +30574,14 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/radioshack.webp",
             },
             {
+              symbol: "RDP",
+              coingeckoId: "radpie",
+              contractAddress: "0x27c073e8427aa493a90b8dc8b73a89e670fd77bb",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/radpie.webp",
+            },
+            {
               symbol: "RAGE",
               coingeckoId: "rage-fan",
               contractAddress: "0xd38c1b7b95d359978996e01b8a85286f65b3c011",
@@ -29852,6 +30694,14 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/rare-fnd.webp",
             },
             {
+              symbol: "RASP",
+              coingeckoId: "rasper-ai",
+              contractAddress: "0x6f8a4f26ebfd2b85e0f59abe5f734fb244d1c14a",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/rasper-ai.webp",
+            },
+            {
               symbol: "RAVEN",
               coingeckoId: "raven-protocol",
               contractAddress: "0xcd7c5025753a49f1881b31c48caa7c517bb46308",
@@ -29954,6 +30804,14 @@ export const evmNetworks = [
               decimals: 9,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/real-world-assets.webp",
+            },
+            {
+              symbol: "RWX",
+              coingeckoId: "realworldx",
+              contractAddress: "0xb0a1c87b890fe171371f81a59f7ed4636e82595d",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/realworldx.webp",
             },
             {
               symbol: "Base",
@@ -30090,6 +30948,14 @@ export const evmNetworks = [
               decimals: 18,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/refinable.webp",
+            },
+            {
+              symbol: "RTO",
+              coingeckoId: "reflecto",
+              contractAddress: "0x5a341dcf49e161cc73591f02e5f8cde8a29733fb",
+              decimals: 9,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/reflecto.webp",
             },
             {
               symbol: "RFX",
@@ -30484,6 +31350,14 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/rogue-mav.webp",
             },
             {
+              symbol: "Rong",
+              coingeckoId: "rong",
+              contractAddress: "0xb6dea09415611c6f0425f3437c43de966aa7a1e9",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/rong.webp",
+            },
+            {
               symbol: "ROOBEE",
               coingeckoId: "roobee",
               contractAddress: "0xf77351d8f4ee853135961a936bb8d2e4ffa75f9d",
@@ -30812,22 +31686,6 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/safeward-ai.webp",
             },
             {
-              symbol: "SAFEZONE",
-              coingeckoId: "safezone-2",
-              contractAddress: "0x33714356e2a3e216d055440eb24d0e23458b1b85",
-              decimals: 18,
-              isDefault: false,
-              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/safezone-2.webp",
-            },
-            {
-              symbol: "SAFUCZ",
-              coingeckoId: "safu-crypto-cz",
-              contractAddress: "0xe4d6acefb047a45e3b3352d1b2b06f5787a2a1be",
-              decimals: 18,
-              isDefault: false,
-              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/safu-crypto-cz.webp",
-            },
-            {
               symbol: "SAFUYIELD",
               coingeckoId: "safu-protocol",
               contractAddress: "0xc74cd0042c837ce59210857504ebb0859e06aa22",
@@ -30842,6 +31700,14 @@ export const evmNetworks = [
               decimals: 5,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/safuu.webp",
+            },
+            {
+              symbol: "STC",
+              coingeckoId: "saitachain-coin-2",
+              contractAddress: "0x19ae49b9f38dd836317363839a5f6bfbfa7e319a",
+              decimals: 9,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/saitachain-coin-2.webp",
             },
             {
               symbol: "SAITO",
@@ -31068,6 +31934,14 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/scratch-meme-coin.webp",
             },
             {
+              symbol: "SCPT",
+              coingeckoId: "script-network",
+              contractAddress: "0x0669538fcdef9a73cd37938eba8c79e652bb93aa",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/script-network.webp",
+            },
+            {
               symbol: "SCROOGE",
               coingeckoId: "scrooge",
               contractAddress: "0xfa1ba18067ac6884fb26e329e60273488a247fc3",
@@ -31164,14 +32038,6 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/seek-tiger.webp",
             },
             {
-              symbol: "SKUY",
-              coingeckoId: "sekuya",
-              contractAddress: "0x71d03a620646f8b572282ef39228d36add67ee20",
-              decimals: 9,
-              isDefault: false,
-              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/sekuya.webp",
-            },
-            {
               symbol: "SELF",
               coingeckoId: "selfcrypto",
               contractAddress: "0x50c34995a273075a80c23625f69f40d56ce414de",
@@ -31220,12 +32086,28 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/separly.webp",
             },
             {
+              symbol: "SERSH",
+              coingeckoId: "serenity-shield",
+              contractAddress: "0xa6d3d8698056cbb01785343b9cceb205c7065f5f",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/serenity-shield.webp",
+            },
+            {
               symbol: "SHACK",
               coingeckoId: "shack",
               contractAddress: "0xe79a1163a95734ccfbd006cbaaba954f3e846beb",
               decimals: 18,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/shack.webp",
+            },
+            {
+              symbol: "SHACK",
+              coingeckoId: "shackleford",
+              contractAddress: "0x1f6c1516bdeba1a01643b792eb12d68cec8658ba",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/shackleford.webp",
             },
             {
               symbol: "SDF",
@@ -31604,14 +32486,6 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/shree.webp",
             },
             {
-              symbol: "SK",
-              coingeckoId: "sidekick-token",
-              contractAddress: "0x5755e18d86c8a6d7a6e25296782cb84661e6c106",
-              decimals: 18,
-              isDefault: false,
-              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/sidekick-token.webp",
-            },
-            {
               symbol: "SATA",
               coingeckoId: "signata",
               contractAddress: "0x6b1c8765c7eff0b60706b0ae489eb9bb9667465a",
@@ -31636,6 +32510,14 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/silverstonks.webp",
             },
             {
+              symbol: "SIMBA",
+              coingeckoId: "simba-coin",
+              contractAddress: "0x8f4e64d92adc4681093aeacb3d60d862a0536b0f",
+              decimals: 9,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/simba-coin.webp",
+            },
+            {
               symbol: "SIMPLI",
               coingeckoId: "simpli-finance",
               contractAddress: "0x71f69afed8825d6d9300ba4d74103e1dcc263b93",
@@ -31658,6 +32540,14 @@ export const evmNetworks = [
               decimals: 18,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/sincronix.webp",
+            },
+            {
+              symbol: "SINDI",
+              coingeckoId: "sindi",
+              contractAddress: "0x8ae8663cd26d58bf51ccd78cd95cca3fda1690de",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/sindi.webp",
             },
             {
               symbol: "SGLY",
@@ -31692,12 +32582,28 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/slam-token.webp",
             },
             {
+              symbol: "SlaFac",
+              coingeckoId: "slap-face",
+              contractAddress: "0xfba8d4af65c6d54612ba962bb3de3fc06b05f20a",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/slap-face.webp",
+            },
+            {
               symbol: "SLEEPEE",
               coingeckoId: "sleepfuture",
               contractAddress: "0x80cd73badb406ea36b9a7cdeb8df06aefa7e12d9",
               decimals: 18,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/sleepfuture.webp",
+            },
+            {
+              symbol: "AI",
+              coingeckoId: "sleepless-ai",
+              contractAddress: "0xbda011d7f8ec00f66c1923b049b94c67d148d8b2",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/sleepless-ai.webp",
             },
             {
               symbol: "SLM",
@@ -31836,6 +32742,14 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/snowcrash-token.webp",
             },
             {
+              symbol: "IRBIS",
+              coingeckoId: "snow-leopard-irbis",
+              contractAddress: "0xbfc83596b4da935a0d89b6ff49f46b3ef563fafd",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/snow-leopard-irbis.webp",
+            },
+            {
               symbol: "SOT",
               coingeckoId: "soccer-crypto",
               contractAddress: "0xde1a0f6c7078c5da0a6236eeb04261f4699905c5",
@@ -31940,14 +32854,6 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/sombra-network.webp",
             },
             {
-              symbol: "PING",
-              coingeckoId: "sonar",
-              contractAddress: "0x5546600f77eda1dcf2e8817ef4d617382e7f71f5",
-              decimals: 9,
-              isDefault: false,
-              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/sonar.webp",
-            },
-            {
               symbol: "SONIC",
               coingeckoId: "sonic-inu",
               contractAddress: "0x066cda0cca84e9c6ed0a4ecb92aa036a9582544b",
@@ -32002,14 +32908,6 @@ export const evmNetworks = [
               decimals: 18,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/soroosh-smart-ecosystem.webp",
-            },
-            {
-              symbol: "SOSF",
-              coingeckoId: "sosf",
-              contractAddress: "0x0bd669a4ce836f70c3814b22a142116851d2c04a",
-              decimals: 18,
-              isDefault: false,
-              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/sosf.webp",
             },
             {
               symbol: "$SOULB",
@@ -32188,14 +33086,6 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/spellfire.webp",
             },
             {
-              symbol: "SPX",
-              coingeckoId: "spexy",
-              contractAddress: "0x119555f26df9386982fa9f0245d643840fbe8a49",
-              decimals: 18,
-              isDefault: false,
-              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/spexy.webp",
-            },
-            {
               symbol: "SPHRI",
               coingeckoId: "spherium",
               contractAddress: "0x8ea93d00cc6252e2bd02a34782487eed65738152",
@@ -32218,14 +33108,6 @@ export const evmNetworks = [
               decimals: 18,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/spiceusd.webp",
-            },
-            {
-              symbol: "Spider",
-              coingeckoId: "spider-man",
-              contractAddress: "0xa79b1dea0d35d39003630ba3e10e5ba2d7318082",
-              decimals: 9,
-              isDefault: false,
-              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/spider-man.webp",
             },
             {
               symbol: "SPIN",
@@ -32362,14 +33244,6 @@ export const evmNetworks = [
               decimals: 18,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/stabledoc-token.webp",
-            },
-            {
-              symbol: "STAX",
-              coingeckoId: "stablexswap",
-              contractAddress: "0x0da6ed8b13214ff28e9ca979dd37439e8a88f6c4",
-              decimals: 18,
-              isDefault: false,
-              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/stablexswap.webp",
             },
             {
               symbol: "STACKS",
@@ -32516,6 +33390,22 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/starship.webp",
             },
             {
+              symbol: "Starship",
+              coingeckoId: "starship-2",
+              contractAddress: "0x9731b59a10833ef635b2d0fb6f87716876a2d5e1",
+              decimals: 9,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/starship-2.webp",
+            },
+            {
+              symbol: "SSP",
+              coingeckoId: "starship-3",
+              contractAddress: "0x0ed6b1233cbb8765b6be066b952c9456200f5096",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/starship-3.webp",
+            },
+            {
               symbol: "SPAI",
               coingeckoId: "starship-ai",
               contractAddress: "0x43933924ac01bc7bf19fe9fe5dc53b27124eaf34",
@@ -32562,6 +33452,14 @@ export const evmNetworks = [
               decimals: 9,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/staysafu.webp",
+            },
+            {
+              symbol: "SDX",
+              coingeckoId: "steakd",
+              contractAddress: "0x510aeb87665d3fce5395a62045c5b7ae8990bf35",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/steakd.webp",
             },
             {
               symbol: "SteamX",
@@ -32828,14 +33726,6 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/sustainable-energy-token.webp",
             },
             {
-              symbol: "SWP",
-              coingeckoId: "s-wallet-protocol",
-              contractAddress: "0x9f8a75436e7e808f3fb348182e0ea42d2dd467cd",
-              decimals: 6,
-              isDefault: false,
-              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/s-wallet-protocol.webp",
-            },
-            {
               symbol: "SDXb",
               coingeckoId: "swapdex",
               contractAddress: "0xa4d92138537bb0bbeaeab095381be422d785e7c4",
@@ -32882,6 +33772,22 @@ export const evmNetworks = [
               decimals: 18,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/swftcoin.webp",
+            },
+            {
+              symbol: "wSWIFT",
+              coingeckoId: "swiftcash",
+              contractAddress: "0x99945f484ebc48f5307cc00cf8dcf8d6d3d4b017",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/swiftcash.webp",
+            },
+            {
+              symbol: "SWIFT",
+              coingeckoId: "swiftpad",
+              contractAddress: "0xc5d3455dfc04f04a5c1889c5486bf48551990256",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/swiftpad.webp",
             },
             {
               symbol: "SWS",
@@ -33212,14 +34118,6 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/tdoge.webp",
             },
             {
-              symbol: "TEDDY",
-              coingeckoId: "teddy-doge",
-              contractAddress: "0x10f6f2b97f3ab29583d9d38babf2994df7220c21",
-              decimals: 18,
-              isDefault: false,
-              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/teddy-doge.webp",
-            },
-            {
               symbol: "TINU",
               coingeckoId: "telegram-inu",
               contractAddress: "0x4aa22532e3e8b051eae48e60c58426c8553d5df5",
@@ -33412,6 +34310,22 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/the-goat-cz.webp",
             },
             {
+              symbol: "GRAPE",
+              coingeckoId: "the-grapes-grape-coin",
+              contractAddress: "0x555296de6a86e72752e5c5dc091fe49713aa145c",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/the-grapes-grape-coin.webp",
+            },
+            {
+              symbol: "Void",
+              coingeckoId: "the-great-void-token",
+              contractAddress: "0x2f03d0b2f702884fa43aee8e092e83650c5670e9",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/the-great-void-token.webp",
+            },
+            {
               symbol: "HUSL",
               coingeckoId: "the-husl",
               contractAddress: "0x284ac5af363bde6ef5296036af8fb0e9cc347b41",
@@ -33508,6 +34422,14 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/the-winkyverse.webp",
             },
             {
+              symbol: "TWD",
+              coingeckoId: "the-word",
+              contractAddress: "0xf00cd9366a13e725ab6764ee6fc8bd21da22786e",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/the-word.webp",
+            },
+            {
               symbol: "THING",
               coingeckoId: "thing",
               contractAddress: "0xdc8c498cfc915dba55f0524fa9f5e57288110ab9",
@@ -33578,6 +34500,14 @@ export const evmNetworks = [
               decimals: 9,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/timeseries-ai.webp",
+            },
+            {
+              symbol: "Tip",
+              coingeckoId: "tiperian",
+              contractAddress: "0xe981ed1c382eea4424fbaa889852149b964400be",
+              decimals: 9,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/tiperian.webp",
             },
             {
               symbol: "$tipsy",
@@ -33956,14 +34886,6 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/travel-care-2.webp",
             },
             {
-              symbol: "TRZ",
-              coingeckoId: "trazable",
-              contractAddress: "0x52fe7b439753092f584917e3efea86a1cfd210f9",
-              decimals: 18,
-              isDefault: false,
-              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/trazable.webp",
-            },
-            {
               symbol: "Treat",
               coingeckoId: "treatdao-v2",
               contractAddress: "0x01bd7acb6ff3b6dd5aefa05cf085f2104f3fc53f",
@@ -34188,6 +35110,14 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/truthgpt-bsc.webp",
             },
             {
+              symbol: "TRP",
+              coingeckoId: "truth-pay",
+              contractAddress: "0x9fd83625b3a70f95557a117dbbfb67a0d3406d3e",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/truth-pay.webp",
+            },
+            {
               symbol: "TRUTH",
               coingeckoId: "truth-seekers",
               contractAddress: "0x55a633b3fce52144222e468a326105aa617cc1cc",
@@ -34268,6 +35198,14 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/twitter-ceo-floki.webp",
             },
             {
+              symbol: "TXT",
+              coingeckoId: "txswap",
+              contractAddress: "0xbabbeba2a02cbfafaae4eb119ed1813c6b1254ab",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/txswap.webp",
+            },
+            {
               symbol: "Type",
               coingeckoId: "typeit",
               contractAddress: "0xd9a44c40584288505931880c9915c6a5eb5f2fb1",
@@ -34338,6 +35276,14 @@ export const evmNetworks = [
               decimals: 18,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/ultron-vault.webp",
+            },
+            {
+              symbol: "UMAREUM",
+              coingeckoId: "umareum",
+              contractAddress: "0x13a08a0d90b84a099a7914012aa8628da696769a",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/umareum.webp",
             },
             {
               symbol: "UMB",
@@ -34482,6 +35428,14 @@ export const evmNetworks = [
               decimals: 18,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/unityventures.webp",
+            },
+            {
+              symbol: "CWF",
+              coingeckoId: "universal-contact",
+              contractAddress: "0x07869c388a4decf49bdc61ec1ed2b3af8a27f116",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/universal-contact.webp",
             },
             {
               symbol: "UNW",
@@ -34732,14 +35686,6 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/valas-finance.webp",
             },
             {
-              symbol: "FLOV",
-              coingeckoId: "valentine-floki",
-              contractAddress: "0xca1e6f584e0d7eec74f553e9a7b64a4ded8a4b61",
-              decimals: 18,
-              isDefault: false,
-              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/valentine-floki.webp",
-            },
-            {
               symbol: "VNLA",
               coingeckoId: "vanilla-network",
               contractAddress: "0x22517fa2a5341453f1f9ebd5ecb8620a90dc8e4b",
@@ -34754,6 +35700,14 @@ export const evmNetworks = [
               decimals: 9,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/vanity.webp",
+            },
+            {
+              symbol: "VPR",
+              coingeckoId: "vapor-wallet",
+              contractAddress: "0xb96d0f29a0ac9af4a32835e90ec6531389765089",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/vapor-wallet.webp",
             },
             {
               symbol: "VAULT",
@@ -35028,14 +35982,6 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/vera.webp",
             },
             {
-              symbol: "wVBK",
-              coingeckoId: "veriblock",
-              contractAddress: "0xd347deffbb2e750c752b2d4aa5c26fd57ab90d64",
-              decimals: 18,
-              isDefault: false,
-              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/veriblock.webp",
-            },
-            {
               symbol: "USDV",
               coingeckoId: "verified-usd-foundation-usdv",
               contractAddress: "0x323665443cef804a3b5206103304bd4872ea4253",
@@ -35066,6 +36012,14 @@ export const evmNetworks = [
               decimals: 9,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/vetter-token.webp",
+            },
+            {
+              symbol: "VEVE",
+              coingeckoId: "veve",
+              contractAddress: "0x73cb8ea6d2331eb9892583e6f7a6ac733b932550",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/veve.webp",
             },
             {
               symbol: "VFOX",
@@ -35188,6 +36142,14 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/virtue-poker.webp",
             },
             {
+              symbol: "VISION",
+              coingeckoId: "visiongame",
+              contractAddress: "0x332e78c687c3fcd91494c6b13f0fc685b2a57434",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/visiongame.webp",
+            },
+            {
               symbol: "VS",
               coingeckoId: "vision-metaverse",
               contractAddress: "0xcd76bc49a69bcdc5222d81c18d4a04dc8a387297",
@@ -35282,6 +36244,14 @@ export const evmNetworks = [
               decimals: 18,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/voice-street.webp",
+            },
+            {
+              symbol: "voy",
+              coingeckoId: "volley",
+              contractAddress: "0x7f7158c1f5898523bb6869910847e83b84a7c8d2",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/volley.webp",
             },
             {
               symbol: "VOLT",
@@ -35468,14 +36438,6 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/warrior-empires.webp",
             },
             {
-              symbol: "WSDQ",
-              coingeckoId: "wasdaq-finance",
-              contractAddress: "0xafc4d521df3c0566d61931f81f02f1a525bad04d",
-              decimals: 9,
-              isDefault: false,
-              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/wasdaq-finance.webp",
-            },
-            {
               symbol: "Watch DO",
               coingeckoId: "watchdo",
               contractAddress: "0xfe8e0e9a7a5ae744aaebeac38e3b9b1da7b17af3",
@@ -35508,6 +36470,14 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/waterfall-governance-token.webp",
             },
             {
+              symbol: "WAR",
+              coingeckoId: "water-rabbit",
+              contractAddress: "0x57bfe2af99aeb7a3de3bc0c42c22353742bfd20d",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/water-rabbit.webp",
+            },
+            {
               symbol: "WEX",
               coingeckoId: "waultswap",
               contractAddress: "0xa9c41a46a6b3531d28d5c32f6633dd2ff05dfb90",
@@ -35522,6 +36492,14 @@ export const evmNetworks = [
               decimals: 18,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/waves-ducks.webp",
+            },
+            {
+              symbol: "GBL",
+              coingeckoId: "waweswaps-global-token",
+              contractAddress: "0xc14a7747cfec02cfea62e72bb93538de6b2078e6",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/waweswaps-global-token.webp",
             },
             {
               symbol: "WRX",
@@ -35940,6 +36918,14 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/world-of-defish.webp",
             },
             {
+              symbol: "WOL",
+              coingeckoId: "world-of-legends",
+              contractAddress: "0x5eeb28b5aef44b6664b342d23b1aadce84196386",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/world-of-legends.webp",
+            },
+            {
               symbol: "WPAY",
               coingeckoId: "world-pay-token",
               contractAddress: "0x1c2e57525cec4a791fedd360475d921f1911f104",
@@ -36244,6 +37230,14 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/xido-finance.webp",
             },
             {
+              symbol: "XMAS",
+              coingeckoId: "xmas2023",
+              contractAddress: "0x8c04cc75566537a8062e0869421730a6bec87f75",
+              decimals: 9,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/xmas2023.webp",
+            },
+            {
               symbol: "XMC",
               coingeckoId: "x-mask",
               contractAddress: "0xb0cb8dd3b2aa9558ba632a350e242f58d2e289b0",
@@ -36316,14 +37310,6 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/xp-network.webp",
             },
             {
-              symbol: "X-Token",
-              coingeckoId: "x-project",
-              contractAddress: "0x25ee36b6eb10da8225a40462d725b15ed259c51a",
-              decimals: 18,
-              isDefault: false,
-              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/x-project.webp",
-            },
-            {
               symbol: "XROW",
               coingeckoId: "xrow",
               contractAddress: "0x7cc1c126be3128c1f0441a893cd6220498b27650",
@@ -36380,6 +37366,14 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/xtblock-token.webp",
             },
             {
+              symbol: "XV",
+              coingeckoId: "xv",
+              contractAddress: "0x34dce75a3d1910cc9d188aa5a75fb9addcae0fcc",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/xv.webp",
+            },
+            {
               symbol: "XWIN",
               coingeckoId: "xwin-finance",
               contractAddress: "0xd88ca08d8eec1e9e09562213ae83a7853ebb5d28",
@@ -36410,6 +37404,14 @@ export const evmNetworks = [
               decimals: 18,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/yachtingverse.webp",
+            },
+            {
+              symbol: "YAYA",
+              coingeckoId: "yaya-coin",
+              contractAddress: "0x14ff6d20d6004f707cb347407f4ed8b3408c06b7",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/yaya-coin.webp",
             },
             {
               symbol: "YAY",
@@ -36732,14 +37734,6 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/zeebu.webp",
             },
             {
-              symbol: "opZEKND",
-              coingeckoId: "zeknd-superchain",
-              contractAddress: "0x1d27d2b52da2f93ae29aa69fbfe65e7087a2cbaa",
-              decimals: 18,
-              isDefault: false,
-              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/zeknd-superchain.webp",
-            },
-            {
               symbol: "ERW",
               coingeckoId: "zeloop-eco-reward",
               contractAddress: "0x77e5cce02139814e7eff377244cac8b802cddab8",
@@ -36852,6 +37846,14 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/zibu.webp",
             },
             {
+              symbol: "ZIG",
+              coingeckoId: "zignaly",
+              contractAddress: "0x8c907e0a72c3d55627e853f4ec6a96b0c8771145",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/zignaly.webp",
+            },
+            {
               symbol: "ZAX",
               coingeckoId: "zillion-aakar-xo",
               contractAddress: "0x9a2478c4036548864d96a97fbf93f6a3341fedac",
@@ -36884,12 +37886,28 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/ziontopia.webp",
             },
             {
+              symbol: "ZKE",
+              coingeckoId: "zkera-finance",
+              contractAddress: "0x747c8de898c595bdd74a9be3c28d5ac90acd1092",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/zkera-finance.webp",
+            },
+            {
               symbol: "zkEVM",
               coingeckoId: "zkevmchain-bsc",
               contractAddress: "0x5587b8e1cfc8ed45a68aeaddcae001251a880cd0",
               decimals: 18,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/zkevmchain-bsc.webp",
+            },
+            {
+              symbol: "ZKB",
+              coingeckoId: "zkfarmer-io-zkbud",
+              contractAddress: "0x0ed70ec5377b12b80506c8d49241abf3e56f0652",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/zkfarmer-io-zkbud.webp",
             },
             {
               symbol: "ZKGAP",
@@ -36996,20 +38014,20 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/zoo-crypto-world.webp",
             },
             {
+              symbol: "xZOOMER",
+              coingeckoId: "zoomer",
+              contractAddress: "0xb962150760f9a3bb00e3e9cf48297ee20ada4a33",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/zoomer.webp",
+            },
+            {
               symbol: "ZOOT",
               coingeckoId: "zoo-token",
               contractAddress: "0xb3d691125514db7a5be3326af86a72ecdc2cde16",
               decimals: 9,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/zoo-token.webp",
-            },
-            {
-              symbol: "ZUM",
-              coingeckoId: "zum-token",
-              contractAddress: "0x54c2c07b3af037567269ad6a168d5bd527867b58",
-              decimals: 9,
-              isDefault: false,
-              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/zum-token.webp",
             },
             {
               symbol: "ZUZUAI",
@@ -37045,7 +38063,7 @@ export const evmNetworks = [
   {
     id: "198",
     isTestnet: false,
-    sortIndex: 73,
+    sortIndex: 69,
     name: "Bitchain Mainnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -37074,7 +38092,7 @@ export const evmNetworks = [
   {
     id: "1907",
     isTestnet: false,
-    sortIndex: 74,
+    sortIndex: 70,
     name: "Bitcichain Mainnet",
     themeColor: "#ea5615",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/bitci.svg",
@@ -37102,9 +38120,38 @@ export const evmNetworks = [
     isDefault: false,
   },
   {
+    id: "8086",
+    isTestnet: false,
+    sortIndex: 71,
+    name: "Bitcoin Chain",
+    themeColor: "#505050",
+    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
+    nativeToken: null,
+    tokens: [],
+    explorerUrl: null,
+    rpcs: [
+      {
+        url: "https://rpc.biteth.org",
+      },
+    ],
+    substrateChain: null,
+    balancesConfig: [
+      {
+        moduleType: "evm-native",
+        moduleConfig: {
+          symbol: "BTC",
+          decimals: 18,
+          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/unknown.svg",
+        },
+      },
+    ],
+    balancesMetadata: [],
+    isDefault: false,
+  },
+  {
     id: "2203",
     isTestnet: false,
-    sortIndex: 75,
+    sortIndex: 72,
     name: "Bitcoin EVM",
     themeColor: "#f7951b",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/ebtc.webp",
@@ -37131,38 +38178,9 @@ export const evmNetworks = [
     isDefault: false,
   },
   {
-    id: "8086",
-    isTestnet: false,
-    sortIndex: 76,
-    name: "BitEth",
-    themeColor: "#505050",
-    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
-    nativeToken: null,
-    tokens: [],
-    explorerUrl: null,
-    rpcs: [
-      {
-        url: "https://rpc.biteth.org",
-      },
-    ],
-    substrateChain: null,
-    balancesConfig: [
-      {
-        moduleType: "evm-native",
-        moduleConfig: {
-          symbol: "BTE",
-          decimals: 18,
-          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/unknown.svg",
-        },
-      },
-    ],
-    balancesMetadata: [],
-    isDefault: false,
-  },
-  {
     id: "32520",
     isTestnet: false,
-    sortIndex: 77,
+    sortIndex: 73,
     name: "Bitgert Mainnet",
     themeColor: "#1fbbbf",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/brise.webp",
@@ -37201,7 +38219,7 @@ export const evmNetworks = [
   {
     id: "188710",
     isTestnet: false,
-    sortIndex: 79,
+    sortIndex: 75,
     name: "Bitica Chain Mainnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -37230,7 +38248,7 @@ export const evmNetworks = [
   {
     id: "96",
     isTestnet: false,
-    sortIndex: 80,
+    sortIndex: 76,
     name: "Bitkub Chain",
     themeColor: "#01d866",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/bkc.webp",
@@ -37291,7 +38309,7 @@ export const evmNetworks = [
   {
     id: "210",
     isTestnet: false,
-    sortIndex: 81,
+    sortIndex: 77,
     name: "Bitnet",
     themeColor: "#4772bc",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/bitnet.webp",
@@ -37324,7 +38342,7 @@ export const evmNetworks = [
   {
     id: "7171",
     isTestnet: false,
-    sortIndex: 82,
+    sortIndex: 78,
     name: "Bitrock Mainnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -37355,41 +38373,9 @@ export const evmNetworks = [
     isDefault: false,
   },
   {
-    id: "3690",
-    isTestnet: false,
-    sortIndex: 84,
-    name: "Bittex Mainnet",
-    themeColor: "#505050",
-    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
-    nativeToken: null,
-    tokens: [],
-    explorerUrl: "https://bittexscan.com",
-    rpcs: [
-      {
-        url: "https://rpc1.bittexscan.info",
-      },
-      {
-        url: "https://rpc2.bittexscan.info",
-      },
-    ],
-    substrateChain: null,
-    balancesConfig: [
-      {
-        moduleType: "evm-native",
-        moduleConfig: {
-          symbol: "BTX",
-          decimals: 18,
-          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/unknown.svg",
-        },
-      },
-    ],
-    balancesMetadata: [],
-    isDefault: false,
-  },
-  {
     id: "199",
     isTestnet: false,
-    sortIndex: 85,
+    sortIndex: 81,
     name: "BitTorrent Chain Mainnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -37522,7 +38508,7 @@ export const evmNetworks = [
   {
     id: "2999",
     isTestnet: false,
-    sortIndex: 86,
+    sortIndex: 82,
     name: "BitYuan Mainnet",
     themeColor: "#f1b16c",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/bty.webp",
@@ -37551,7 +38537,7 @@ export const evmNetworks = [
   {
     id: "4999",
     isTestnet: false,
-    sortIndex: 87,
+    sortIndex: 83,
     name: "BlackFort Exchange Network",
     themeColor: "#14b9f8",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/bxn.webp",
@@ -37587,9 +38573,38 @@ export const evmNetworks = [
     isDefault: false,
   },
   {
+    id: "238",
+    isTestnet: false,
+    sortIndex: 84,
+    name: "Blast Mainnet",
+    themeColor: "#505050",
+    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
+    nativeToken: null,
+    tokens: [],
+    explorerUrl: "https://scan.blastblockchain.com",
+    rpcs: [
+      {
+        url: "https://rpc.blastblockchain.com",
+      },
+    ],
+    substrateChain: null,
+    balancesConfig: [
+      {
+        moduleType: "evm-native",
+        moduleConfig: {
+          symbol: "ETH",
+          decimals: 18,
+          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/eth.svg",
+        },
+      },
+    ],
+    balancesMetadata: [],
+    isDefault: false,
+  },
+  {
     id: "10101",
     isTestnet: false,
-    sortIndex: 88,
+    sortIndex: 85,
     name: "Blockchain Genesis Mainnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -37622,18 +38637,18 @@ export const evmNetworks = [
     isDefault: false,
   },
   {
-    id: "707",
+    id: "879151",
     isTestnet: false,
-    sortIndex: 89,
-    name: "BlockChain Station Mainnet",
-    themeColor: "#505050",
-    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
+    sortIndex: 87,
+    name: "BlocX Mainnet",
+    themeColor: "#0096d7",
+    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/blx.webp",
     nativeToken: null,
     tokens: [],
-    explorerUrl: "https://explorer.bcsdev.io",
+    explorerUrl: "https://explorer.blxscan.com",
     rpcs: [
       {
-        url: "https://rpc-mainnet.bcsdev.io",
+        url: "https://mainnet-rpc.blxscan.com/",
       },
     ],
     substrateChain: null,
@@ -37641,7 +38656,7 @@ export const evmNetworks = [
       {
         moduleType: "evm-native",
         moduleConfig: {
-          symbol: "BCS",
+          symbol: "BLX",
           decimals: 18,
           logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/unknown.svg",
         },
@@ -37653,7 +38668,7 @@ export const evmNetworks = [
   {
     id: "727",
     isTestnet: false,
-    sortIndex: 90,
+    sortIndex: 88,
     name: "Blucrates",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -37682,7 +38697,7 @@ export const evmNetworks = [
   {
     id: "1108",
     isTestnet: false,
-    sortIndex: 91,
+    sortIndex: 89,
     name: "BLXq Mainnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -37711,7 +38726,7 @@ export const evmNetworks = [
   {
     id: "188",
     isTestnet: false,
-    sortIndex: 92,
+    sortIndex: 90,
     name: "BMC Mainnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -37739,41 +38754,9 @@ export const evmNetworks = [
     isDefault: false,
   },
   {
-    id: "43288",
-    isTestnet: false,
-    sortIndex: 93,
-    name: "Boba Avax",
-    themeColor: "#505050",
-    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
-    nativeToken: null,
-    tokens: [],
-    explorerUrl: "https://blockexplorer.avax.boba.network",
-    rpcs: [
-      {
-        url: "https://avax.boba.network",
-      },
-      {
-        url: "https://replica.avax.boba.network",
-      },
-    ],
-    substrateChain: null,
-    balancesConfig: [
-      {
-        moduleType: "evm-native",
-        moduleConfig: {
-          symbol: "BOBA",
-          decimals: 18,
-          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/unknown.svg",
-        },
-      },
-    ],
-    balancesMetadata: [],
-    isDefault: false,
-  },
-  {
     id: "56288",
     isTestnet: false,
-    sortIndex: 94,
+    sortIndex: 92,
     name: "Boba BNB Mainnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -37812,7 +38795,7 @@ export const evmNetworks = [
   {
     id: "288",
     isTestnet: false,
-    sortIndex: 95,
+    sortIndex: 93,
     name: "Boba Network",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -37936,104 +38919,9 @@ export const evmNetworks = [
     isDefault: false,
   },
   {
-    id: "1294",
-    isTestnet: false,
-    sortIndex: 96,
-    name: "Bobabeam",
-    themeColor: "#505050",
-    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
-    nativeToken: null,
-    tokens: [],
-    explorerUrl: "https://blockexplorer.bobabeam.boba.network",
-    rpcs: [
-      {
-        url: "https://bobabeam.boba.network",
-      },
-      {
-        url: "https://replica.bobabeam.boba.network",
-      },
-    ],
-    substrateChain: null,
-    balancesConfig: [
-      {
-        moduleType: "evm-native",
-        moduleConfig: {
-          symbol: "BOBA",
-          decimals: 18,
-          coingeckoId: "boba-network",
-          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/boba-network.webp",
-        },
-      },
-    ],
-    balancesMetadata: [],
-    isDefault: false,
-  },
-  {
-    id: "301",
-    isTestnet: false,
-    sortIndex: 97,
-    name: "Bobaopera",
-    themeColor: "#505050",
-    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
-    nativeToken: null,
-    tokens: [],
-    explorerUrl: "https://blockexplorer.bobaopera.boba.network",
-    rpcs: [
-      {
-        url: "https://bobaopera.boba.network",
-      },
-      {
-        url: "https://replica.bobaopera.boba.network",
-      },
-    ],
-    substrateChain: null,
-    balancesConfig: [
-      {
-        moduleType: "evm-native",
-        moduleConfig: {
-          symbol: "BOBA",
-          decimals: 18,
-          coingeckoId: "boba-network",
-          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/boba-network.webp",
-        },
-      },
-    ],
-    balancesMetadata: [],
-    isDefault: false,
-  },
-  {
-    id: "2300",
-    isTestnet: false,
-    sortIndex: 98,
-    name: "BOMB Chain",
-    themeColor: "#ffd800",
-    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/bomb.webp",
-    nativeToken: null,
-    tokens: [],
-    explorerUrl: "https://bombscan.com",
-    rpcs: [
-      {
-        url: "https://rpc.bombchain.com",
-      },
-    ],
-    substrateChain: null,
-    balancesConfig: [
-      {
-        moduleType: "evm-native",
-        moduleConfig: {
-          symbol: "BOMB",
-          decimals: 18,
-          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/unknown.svg",
-        },
-      },
-    ],
-    balancesMetadata: [],
-    isDefault: false,
-  },
-  {
     id: "2151",
     isTestnet: false,
-    sortIndex: 99,
+    sortIndex: 97,
     name: "BOSagora Mainnet",
     themeColor: "#004f9d",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/agora.webp",
@@ -38064,41 +38952,9 @@ export const evmNetworks = [
     isDefault: false,
   },
   {
-    id: "108801",
-    isTestnet: false,
-    sortIndex: 100,
-    name: "BROChain Mainnet",
-    themeColor: "#505050",
-    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
-    nativeToken: null,
-    tokens: [],
-    explorerUrl: "https://explorer.brochain.org",
-    rpcs: [
-      {
-        url: "https://rpc.brochain.org",
-      },
-      {
-        url: "https://rpc.brochain.org/mainnet",
-      },
-    ],
-    substrateChain: null,
-    balancesConfig: [
-      {
-        moduleType: "evm-native",
-        moduleConfig: {
-          symbol: "BRO",
-          decimals: 18,
-          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/unknown.svg",
-        },
-      },
-    ],
-    balancesMetadata: [],
-    isDefault: false,
-  },
-  {
     id: "1657",
     isTestnet: false,
-    sortIndex: 101,
+    sortIndex: 99,
     name: "Btachain",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -38127,7 +38983,7 @@ export const evmNetworks = [
   {
     id: "963",
     isTestnet: false,
-    sortIndex: 102,
+    sortIndex: 100,
     name: "BTC20 Smart Chain",
     themeColor: "#ffffff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/btc20.webp",
@@ -38154,38 +39010,9 @@ export const evmNetworks = [
     isDefault: false,
   },
   {
-    id: "19845",
-    isTestnet: false,
-    sortIndex: 103,
-    name: "BTCIX Network",
-    themeColor: "#505050",
-    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
-    nativeToken: null,
-    tokens: [],
-    explorerUrl: "https://btcixscan.com",
-    rpcs: [
-      {
-        url: "https://seed.btcix.org/rpc",
-      },
-    ],
-    substrateChain: null,
-    balancesConfig: [
-      {
-        moduleType: "evm-native",
-        moduleConfig: {
-          symbol: "BTCIX",
-          decimals: 18,
-          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/unknown.svg",
-        },
-      },
-    ],
-    balancesMetadata: [],
-    isDefault: false,
-  },
-  {
     id: "820",
     isTestnet: false,
-    sortIndex: 105,
+    sortIndex: 103,
     name: "Callisto Mainnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -38215,7 +39042,7 @@ export const evmNetworks = [
   {
     id: "20001",
     isTestnet: false,
-    sortIndex: 106,
+    sortIndex: 104,
     name: "Camelark Mainnet",
     themeColor: "#e8c55d",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/camelark.webp",
@@ -38244,7 +39071,7 @@ export const evmNetworks = [
   {
     id: "500",
     isTestnet: false,
-    sortIndex: 107,
+    sortIndex: 105,
     name: "Camino C-Chain",
     themeColor: "#f9fbfc",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/camino.webp",
@@ -38273,7 +39100,7 @@ export const evmNetworks = [
   {
     id: "534",
     isTestnet: false,
-    sortIndex: 108,
+    sortIndex: 106,
     name: "Candle",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -38282,10 +39109,10 @@ export const evmNetworks = [
     explorerUrl: "https://candleexplorer.com",
     rpcs: [
       {
-        url: "https://candle-rpc.com/",
+        url: "https://rpc.cndlchain.com",
       },
       {
-        url: "https://rpc.cndlchain.com",
+        url: "https://candle-rpc.com/",
       },
     ],
     substrateChain: null,
@@ -38305,7 +39132,7 @@ export const evmNetworks = [
   {
     id: "7700",
     isTestnet: false,
-    sortIndex: 109,
+    sortIndex: 107,
     name: "Canto",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -38317,22 +39144,16 @@ export const evmNetworks = [
         url: "https://canto.slingshot.finance",
       },
       {
-        url: "https://canto.neobase.one",
-      },
-      {
         url: "https://mainnode.plexnode.org:8545",
       },
       {
         url: "https://canto.gravitychain.io/",
       },
       {
-        url: "https://canto.evm.chandrastation.com/",
-      },
-      {
         url: "https://jsonrpc.canto.nodestake.top/",
       },
       {
-        url: "https://canto.dexvaults.com/",
+        url: "https://canto.neobase.one",
       },
     ],
     substrateChain: null,
@@ -38350,6 +39171,14 @@ export const evmNetworks = [
         moduleType: "evm-erc20",
         moduleConfig: {
           tokens: [
+            {
+              symbol: "CAD",
+              coingeckoId: "cadence-protocol",
+              contractAddress: "0x8f20150205165c31d9b29c55a7b01f4911396306",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/cadence-protocol.webp",
+            },
             {
               symbol: "WCANTO",
               coingeckoId: "canto",
@@ -38471,6 +39300,14 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/note.webp",
             },
             {
+              symbol: "OMNI",
+              coingeckoId: "omnicat",
+              contractAddress: "0x9e20461bc2c4c980f62f1b279d71734207a6a356",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/omnicat.webp",
+            },
+            {
               symbol: "SINO",
               coingeckoId: "sino",
               contractAddress: "0xf2399c47d8631703b8f001caac936325181f892d",
@@ -38528,7 +39365,7 @@ export const evmNetworks = [
   {
     id: "3003",
     isTestnet: false,
-    sortIndex: 110,
+    sortIndex: 108,
     name: "Canxium Mainnet",
     themeColor: "#4212ad",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/canxium.webp",
@@ -38558,7 +39395,7 @@ export const evmNetworks = [
   {
     id: "9790",
     isTestnet: false,
-    sortIndex: 111,
+    sortIndex: 109,
     name: "Carbon EVM",
     themeColor: "#4ebbbf",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/carbon.webp",
@@ -38586,38 +39423,9 @@ export const evmNetworks = [
     isDefault: false,
   },
   {
-    id: "1618",
-    isTestnet: false,
-    sortIndex: 112,
-    name: "Catecoin Chain Mainnet",
-    themeColor: "#505050",
-    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
-    nativeToken: null,
-    tokens: [],
-    explorerUrl: null,
-    rpcs: [
-      {
-        url: "https://send.catechain.com",
-      },
-    ],
-    substrateChain: null,
-    balancesConfig: [
-      {
-        moduleType: "evm-native",
-        moduleConfig: {
-          symbol: "CATE",
-          decimals: 18,
-          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/unknown.svg",
-        },
-      },
-    ],
-    balancesMetadata: [],
-    isDefault: false,
-  },
-  {
     id: "42220",
     isTestnet: false,
-    sortIndex: 113,
+    sortIndex: 111,
     name: "Celo Mainnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -38877,6 +39685,14 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/ubeswap.webp",
             },
             {
+              symbol: "USDC",
+              coingeckoId: "usd-coin-wormhole-from-ethereum",
+              contractAddress: "0x37f750b7cc259a2f741af45294f6a16572cf5cad",
+              decimals: 6,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/usd-coin-wormhole-from-ethereum.webp",
+            },
+            {
               symbol: "cETH",
               coingeckoId: "weth",
               contractAddress: "0x2def4285787d58a2f811af24755a8150622f4361",
@@ -38902,7 +39718,7 @@ export const evmNetworks = [
   {
     id: "21337",
     isTestnet: false,
-    sortIndex: 114,
+    sortIndex: 112,
     name: "CENNZnet Azalea",
     themeColor: "#ffffff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/cennz.svg",
@@ -38931,7 +39747,7 @@ export const evmNetworks = [
   {
     id: "5555",
     isTestnet: false,
-    sortIndex: 117,
+    sortIndex: 115,
     name: "Chain Verse Mainnet",
     themeColor: "#0cbad1",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/chain_verse.webp",
@@ -38958,38 +39774,9 @@ export const evmNetworks = [
     isDefault: false,
   },
   {
-    id: "777",
-    isTestnet: false,
-    sortIndex: 119,
-    name: "cheapETH",
-    themeColor: "#505050",
-    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
-    nativeToken: null,
-    tokens: [],
-    explorerUrl: null,
-    rpcs: [
-      {
-        url: "https://node.cheapeth.org/rpc",
-      },
-    ],
-    substrateChain: null,
-    balancesConfig: [
-      {
-        moduleType: "evm-native",
-        moduleConfig: {
-          symbol: "cTH",
-          decimals: 18,
-          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/unknown.svg",
-        },
-      },
-    ],
-    balancesMetadata: [],
-    isDefault: false,
-  },
-  {
     id: "1353",
     isTestnet: false,
-    sortIndex: 120,
+    sortIndex: 117,
     name: "CIC Chain Mainnet",
     themeColor: "#3cbdc4",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/cicchain.webp",
@@ -39019,7 +39806,7 @@ export const evmNetworks = [
   {
     id: "31223",
     isTestnet: false,
-    sortIndex: 121,
+    sortIndex: 118,
     name: "CloudTx Mainnet",
     themeColor: "#3f51ea",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/cloudtx.webp",
@@ -39048,7 +39835,7 @@ export const evmNetworks = [
   {
     id: "33210",
     isTestnet: false,
-    sortIndex: 122,
+    sortIndex: 119,
     name: "Cloudverse Subnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -39077,7 +39864,7 @@ export const evmNetworks = [
   {
     id: "1024",
     isTestnet: false,
-    sortIndex: 124,
+    sortIndex: 121,
     name: "CLV Parachain",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -39107,7 +39894,7 @@ export const evmNetworks = [
   {
     id: "256256",
     isTestnet: false,
-    sortIndex: 125,
+    sortIndex: 122,
     name: "CMP-Mainnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -39137,7 +39924,7 @@ export const evmNetworks = [
   {
     id: "9223",
     isTestnet: false,
-    sortIndex: 126,
+    sortIndex: 123,
     name: "Codefin Mainnet",
     themeColor: "#656567",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/codefin.webp",
@@ -39166,7 +39953,7 @@ export const evmNetworks = [
   {
     id: "112",
     isTestnet: false,
-    sortIndex: 127,
+    sortIndex: 124,
     name: "Coinbit Mainnet",
     themeColor: "#5d5fee",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/coinbit.webp",
@@ -39195,7 +39982,7 @@ export const evmNetworks = [
   {
     id: "52",
     isTestnet: false,
-    sortIndex: 128,
+    sortIndex: 125,
     name: "CoinEx Smart Chain Mainnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -39240,7 +40027,7 @@ export const evmNetworks = [
   {
     id: "501",
     isTestnet: false,
-    sortIndex: 130,
+    sortIndex: 127,
     name: "Columbus Test Network",
     themeColor: "#f9fbfc",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/camino.webp",
@@ -39258,6 +40045,67 @@ export const evmNetworks = [
         moduleType: "evm-native",
         moduleConfig: {
           symbol: "CAM",
+          decimals: 18,
+          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/unknown.svg",
+        },
+      },
+    ],
+    balancesMetadata: [],
+    isDefault: false,
+  },
+  {
+    id: "9980",
+    isTestnet: false,
+    sortIndex: 128,
+    name: "Combo Mainnet",
+    themeColor: "#505050",
+    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
+    nativeToken: null,
+    tokens: [],
+    explorerUrl: "https://combotrace.nodereal.io",
+    rpcs: [
+      {
+        url: "https://rpc.combonetwork.io",
+      },
+    ],
+    substrateChain: null,
+    balancesConfig: [
+      {
+        moduleType: "evm-native",
+        moduleConfig: {
+          symbol: "BNB",
+          decimals: 18,
+          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/unknown.svg",
+        },
+      },
+    ],
+    balancesMetadata: [],
+    isDefault: false,
+  },
+  {
+    id: "6779",
+    isTestnet: false,
+    sortIndex: 130,
+    name: "Compverse Mainnet",
+    themeColor: "#505050",
+    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
+    nativeToken: null,
+    tokens: [],
+    explorerUrl: "https://scan.compverse.io",
+    rpcs: [
+      {
+        url: "https://rpc.compverse.io/",
+      },
+      {
+        url: "https://rpc-useast1.compverse.io/",
+      },
+    ],
+    substrateChain: null,
+    balancesConfig: [
+      {
+        moduleType: "evm-native",
+        moduleConfig: {
+          symbol: "CPV",
           decimals: 18,
           logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/unknown.svg",
         },
@@ -39387,35 +40235,6 @@ export const evmNetworks = [
           symbol: "CRAB",
           decimals: 18,
           logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/crab.svg",
-        },
-      },
-    ],
-    balancesMetadata: [],
-    isDefault: false,
-  },
-  {
-    id: "13308",
-    isTestnet: false,
-    sortIndex: 136,
-    name: "Credit Smart Chain",
-    themeColor: "#3dafe3",
-    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/credit.webp",
-    nativeToken: null,
-    tokens: [],
-    explorerUrl: "https://scan.creditsmartchain.com",
-    rpcs: [
-      {
-        url: "https://rpc.creditsmartchain.com",
-      },
-    ],
-    substrateChain: null,
-    balancesConfig: [
-      {
-        moduleType: "evm-native",
-        moduleConfig: {
-          symbol: "CREDIT",
-          decimals: 18,
-          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/unknown.svg",
         },
       },
     ],
@@ -39635,14 +40454,6 @@ export const evmNetworks = [
               decimals: 18,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/cronos-id.webp",
-            },
-            {
-              symbol: "SPHERE",
-              coingeckoId: "cronosphere",
-              contractAddress: "0xc9fde867a14376829ab759f4c4871f67e2d3e441",
-              decimals: 18,
-              isDefault: false,
-              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/cronosphere.webp",
             },
             {
               symbol: "VRSE",
@@ -39933,14 +40744,6 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/paper-fantom.webp",
             },
             {
-              symbol: "PHNX",
-              coingeckoId: "phenix-finance-2",
-              contractAddress: "0x52438441073a33b6fcbc70fa3f3f334f2da19906",
-              decimals: 18,
-              isDefault: false,
-              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/phenix-finance-2.webp",
-            },
-            {
               symbol: "PHOTON",
               coingeckoId: "photonswap",
               contractAddress: "0xbdd4e5660839a088573191a9889a262c0efc0983",
@@ -40157,9 +40960,6 @@ export const evmNetworks = [
     explorerUrl: "https://scan.crystaleum.org",
     rpcs: [
       {
-        url: "https://evm.cryptocurrencydevs.org",
-      },
-      {
         url: "https://rpc.crystaleum.org",
       },
     ],
@@ -40190,12 +40990,6 @@ export const evmNetworks = [
     rpcs: [
       {
         url: "https://http-mainnet.cube.network",
-      },
-      {
-        url: "https://http-mainnet-sg.cube.network",
-      },
-      {
-        url: "https://http-mainnet-us.cube.network",
       },
     ],
     substrateChain: null,
@@ -40242,9 +41036,38 @@ export const evmNetworks = [
     isDefault: false,
   },
   {
-    id: "1951",
+    id: "6661",
     isTestnet: false,
     sortIndex: 148,
+    name: "Cybria Mainnet",
+    themeColor: "#ffffff",
+    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/cybria.svg",
+    nativeToken: null,
+    tokens: [],
+    explorerUrl: "https://cybascan.io",
+    rpcs: [
+      {
+        url: "https://rpc-mainnet.cybria.io",
+      },
+    ],
+    substrateChain: null,
+    balancesConfig: [
+      {
+        moduleType: "evm-native",
+        moduleConfig: {
+          symbol: "CYBA",
+          decimals: 18,
+          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/unknown.svg",
+        },
+      },
+    ],
+    balancesMetadata: [],
+    isDefault: false,
+  },
+  {
+    id: "1951",
+    isTestnet: false,
+    sortIndex: 149,
     name: "D-Chain Mainnet",
     themeColor: "#3f7bc0",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/dchain.webp",
@@ -40273,7 +41096,7 @@ export const evmNetworks = [
   {
     id: "46",
     isTestnet: false,
-    sortIndex: 151,
+    sortIndex: 152,
     name: "Darwinia",
     themeColor: "#db378a",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/darwinia.svg",
@@ -40297,122 +41120,6 @@ export const evmNetworks = [
           coingeckoId: "darwinia-network-native-token",
           mirrorOf: "darwinia-substrate-native-ring",
           logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/ring.svg",
-        },
-      },
-    ],
-    balancesMetadata: [],
-    isDefault: true,
-  },
-  {
-    id: "2021121117",
-    isTestnet: false,
-    sortIndex: 153,
-    name: "DataHopper",
-    themeColor: "#505050",
-    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
-    nativeToken: null,
-    tokens: [],
-    explorerUrl: null,
-    rpcs: [
-      {
-        url: "https://23.92.21.121:8545",
-      },
-    ],
-    substrateChain: null,
-    balancesConfig: [
-      {
-        moduleType: "evm-native",
-        moduleConfig: {
-          symbol: "HOP",
-          decimals: 18,
-          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/unknown.svg",
-        },
-      },
-    ],
-    balancesMetadata: [],
-    isDefault: false,
-  },
-  {
-    id: "142",
-    isTestnet: false,
-    sortIndex: 154,
-    name: "DAX CHAIN",
-    themeColor: "#505050",
-    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
-    nativeToken: null,
-    tokens: [],
-    explorerUrl: null,
-    rpcs: [
-      {
-        url: "https://rpc.prodax.io",
-      },
-    ],
-    substrateChain: null,
-    balancesConfig: [
-      {
-        moduleType: "evm-native",
-        moduleConfig: {
-          symbol: "DAX",
-          decimals: 18,
-          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/unknown.svg",
-        },
-      },
-    ],
-    balancesMetadata: [],
-    isDefault: false,
-  },
-  {
-    id: "136",
-    isTestnet: false,
-    sortIndex: 155,
-    name: "Deamchain Mainnet",
-    themeColor: "#6bbe66",
-    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/deam.svg",
-    nativeToken: null,
-    tokens: [],
-    explorerUrl: "https://scan.deamchain.com",
-    rpcs: [
-      {
-        url: "https://mainnet.deamchain.com",
-      },
-    ],
-    substrateChain: null,
-    balancesConfig: [
-      {
-        moduleType: "evm-native",
-        moduleConfig: {
-          symbol: "DEAM",
-          decimals: 18,
-          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/unknown.svg",
-        },
-      },
-    ],
-    balancesMetadata: [],
-    isDefault: false,
-  },
-  {
-    id: "124",
-    isTestnet: false,
-    sortIndex: 157,
-    name: "Decentralized Web Mainnet",
-    themeColor: "#505050",
-    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
-    nativeToken: null,
-    tokens: [],
-    explorerUrl: null,
-    rpcs: [
-      {
-        url: "https://decentralized-web.tech/dw_rpc.php",
-      },
-    ],
-    substrateChain: null,
-    balancesConfig: [
-      {
-        moduleType: "evm-native",
-        moduleConfig: {
-          symbol: "DWU",
-          decimals: 18,
-          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/unknown.svg",
         },
       },
     ],
@@ -40462,38 +41169,9 @@ export const evmNetworks = [
     isDefault: false,
   },
   {
-    id: "138",
-    isTestnet: false,
-    sortIndex: 159,
-    name: "Defi Oracle Meta Mainnet",
-    themeColor: "#5442f5",
-    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/defioraclemeta.webp",
-    nativeToken: null,
-    tokens: [],
-    explorerUrl: "https://public-0138.defi-oracle.io",
-    rpcs: [
-      {
-        url: "https://rpc.public-0138.defi-oracle.io",
-      },
-    ],
-    substrateChain: null,
-    balancesConfig: [
-      {
-        moduleType: "evm-native",
-        moduleConfig: {
-          symbol: "ETH",
-          decimals: 18,
-          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/eth.svg",
-        },
-      },
-    ],
-    balancesMetadata: [],
-    isDefault: false,
-  },
-  {
     id: "432204",
     isTestnet: false,
-    sortIndex: 160,
+    sortIndex: 159,
     name: "Dexalot Subnet",
     themeColor: "#e71772",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/dexalot.webp",
@@ -40523,7 +41201,7 @@ export const evmNetworks = [
   {
     id: "53935",
     isTestnet: false,
-    sortIndex: 161,
+    sortIndex: 160,
     name: "DFK Chain",
     themeColor: "#fdc524",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/dfk.webp",
@@ -40551,38 +41229,9 @@ export const evmNetworks = [
     isDefault: false,
   },
   {
-    id: "6363",
-    isTestnet: false,
-    sortIndex: 162,
-    name: "Digit Soul Smart Chain",
-    themeColor: "#d8b68b",
-    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/pnet.webp",
-    nativeToken: null,
-    tokens: [],
-    explorerUrl: null,
-    rpcs: [
-      {
-        url: "https://dsc-rpc.digitsoul.co.th",
-      },
-    ],
-    substrateChain: null,
-    balancesConfig: [
-      {
-        moduleType: "evm-native",
-        moduleConfig: {
-          symbol: "DGC",
-          decimals: 18,
-          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/unknown.svg",
-        },
-      },
-    ],
-    balancesMetadata: [],
-    isDefault: false,
-  },
-  {
     id: "363636",
     isTestnet: false,
-    sortIndex: 163,
+    sortIndex: 162,
     name: "Digit Soul Smart Chain 2",
     themeColor: "#d8b68b",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/pnet.webp",
@@ -40611,7 +41260,7 @@ export const evmNetworks = [
   {
     id: "15",
     isTestnet: false,
-    sortIndex: 164,
+    sortIndex: 163,
     name: "Diode Prenet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -40640,7 +41289,7 @@ export const evmNetworks = [
   {
     id: "68770",
     isTestnet: false,
-    sortIndex: 165,
+    sortIndex: 164,
     name: "DM2 Verse Mainnet",
     themeColor: "#ffffff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/dm2verse.webp",
@@ -40669,7 +41318,7 @@ export const evmNetworks = [
   {
     id: "855456",
     isTestnet: false,
-    sortIndex: 167,
+    sortIndex: 166,
     name: "Dodao",
     themeColor: "#f65c21",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/dodao.webp",
@@ -40699,7 +41348,7 @@ export const evmNetworks = [
   {
     id: "2000",
     isTestnet: false,
-    sortIndex: 168,
+    sortIndex: 167,
     name: "Dogechain Mainnet",
     themeColor: "#786dbc",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/dogechain.webp",
@@ -40712,9 +41361,6 @@ export const evmNetworks = [
       },
       {
         url: "https://rpc01-sg.dogechain.dog",
-      },
-      {
-        url: "https://rpc.ankr.com/dogechain",
       },
     ],
     substrateChain: null,
@@ -40732,9 +41378,67 @@ export const evmNetworks = [
     isDefault: false,
   },
   {
-    id: "61916",
+    id: "9888",
+    isTestnet: false,
+    sortIndex: 168,
+    name: "Dogelayer Mainnet",
+    themeColor: "#505050",
+    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
+    nativeToken: null,
+    tokens: [],
+    explorerUrl: "https://dl-explorer.dogelayer.org",
+    rpcs: [
+      {
+        url: "https://dl-rpc.dogelayer.org",
+      },
+    ],
+    substrateChain: null,
+    balancesConfig: [
+      {
+        moduleType: "evm-native",
+        moduleConfig: {
+          symbol: "DOGE",
+          decimals: 18,
+          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/unknown.svg",
+        },
+      },
+    ],
+    balancesMetadata: [],
+    isDefault: false,
+  },
+  {
+    id: "1248",
     isTestnet: false,
     sortIndex: 169,
+    name: "Dogether Mainnet",
+    themeColor: "#505050",
+    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
+    nativeToken: null,
+    tokens: [],
+    explorerUrl: "https://explorer.dogether.dog",
+    rpcs: [
+      {
+        url: "https://rpc.dogether.dog/",
+      },
+    ],
+    substrateChain: null,
+    balancesConfig: [
+      {
+        moduleType: "evm-native",
+        moduleConfig: {
+          symbol: "dogeth",
+          decimals: 18,
+          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/unknown.svg",
+        },
+      },
+    ],
+    balancesMetadata: [],
+    isDefault: false,
+  },
+  {
+    id: "61916",
+    isTestnet: false,
+    sortIndex: 170,
     name: "DoKEN Super Chain Mainnet",
     themeColor: "#eb666a",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/doken.webp",
@@ -40769,7 +41473,7 @@ export const evmNetworks = [
   {
     id: "7979",
     isTestnet: false,
-    sortIndex: 170,
+    sortIndex: 171,
     name: "DOS Chain",
     themeColor: "#ff2e2a",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/doschain.webp",
@@ -40796,67 +41500,9 @@ export const evmNetworks = [
     isDefault: false,
   },
   {
-    id: "1311",
-    isTestnet: false,
-    sortIndex: 171,
-    name: "Dos Fuji Subnet",
-    themeColor: "#505050",
-    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
-    nativeToken: null,
-    tokens: [],
-    explorerUrl: "https://test.doscan.io",
-    rpcs: [
-      {
-        url: "https://test.doschain.com/jsonrpc",
-      },
-    ],
-    substrateChain: null,
-    balancesConfig: [
-      {
-        moduleType: "evm-native",
-        moduleConfig: {
-          symbol: "DOS",
-          decimals: 18,
-          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/unknown.svg",
-        },
-      },
-    ],
-    balancesMetadata: [],
-    isDefault: false,
-  },
-  {
-    id: "3939",
-    isTestnet: false,
-    sortIndex: 172,
-    name: "DOS Tesnet",
-    themeColor: "#ff2e2a",
-    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/doschain.webp",
-    nativeToken: null,
-    tokens: [],
-    explorerUrl: "https://test.doscan.io",
-    rpcs: [
-      {
-        url: "https://test.doschain.com",
-      },
-    ],
-    substrateChain: null,
-    balancesConfig: [
-      {
-        moduleType: "evm-native",
-        moduleConfig: {
-          symbol: "DOS",
-          decimals: 18,
-          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/unknown.svg",
-        },
-      },
-    ],
-    balancesMetadata: [],
-    isDefault: false,
-  },
-  {
     id: "512",
     isTestnet: false,
-    sortIndex: 173,
+    sortIndex: 172,
     name: "Double-A Chain Mainnet",
     themeColor: "#fdcc04",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/aac.webp",
@@ -40886,7 +41532,7 @@ export const evmNetworks = [
   {
     id: "2611555",
     isTestnet: false,
-    sortIndex: 174,
+    sortIndex: 173,
     name: "DPU Chain",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -40915,7 +41561,7 @@ export const evmNetworks = [
   {
     id: "8387",
     isTestnet: false,
-    sortIndex: 175,
+    sortIndex: 174,
     name: "Dracones Financial Services",
     themeColor: "#cdb07f",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/dracones.webp",
@@ -40944,7 +41590,7 @@ export const evmNetworks = [
   {
     id: "78281",
     isTestnet: false,
-    sortIndex: 176,
+    sortIndex: 175,
     name: "Dragonfly Mainnet (Hexapod)",
     themeColor: "#5ca0e7",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/dragonfly.webp",
@@ -40982,7 +41628,7 @@ export const evmNetworks = [
   {
     id: "3269",
     isTestnet: false,
-    sortIndex: 177,
+    sortIndex: 176,
     name: "Dubxcoin network",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -41009,18 +41655,18 @@ export const evmNetworks = [
     isDefault: false,
   },
   {
-    id: "36",
+    id: "8087",
     isTestnet: false,
     sortIndex: 178,
-    name: "Dxchain Mainnet",
-    themeColor: "#fdaa22",
-    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/dx.webp",
+    name: "E-Dollar",
+    themeColor: "#505050",
+    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
     nativeToken: null,
     tokens: [],
-    explorerUrl: "https://dxscan.io",
+    explorerUrl: null,
     rpcs: [
       {
-        url: "https://mainnet.dxchain.com",
+        url: "https://rpc.e-dollar.org",
       },
     ],
     substrateChain: null,
@@ -41028,10 +41674,9 @@ export const evmNetworks = [
       {
         moduleType: "evm-native",
         moduleConfig: {
-          symbol: "DX",
+          symbol: "USD",
           decimals: 18,
-          coingeckoId: "dxchain",
-          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/dxchain.webp",
+          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/unknown.svg",
         },
       },
     ],
@@ -41197,7 +41842,7 @@ export const evmNetworks = [
       },
     ],
     balancesMetadata: [],
-    isDefault: true,
+    isDefault: false,
   },
   {
     id: "1994",
@@ -41260,38 +41905,9 @@ export const evmNetworks = [
     isDefault: false,
   },
   {
-    id: "52014",
-    isTestnet: false,
-    sortIndex: 187,
-    name: "Electroneum Mainnet",
-    themeColor: "#505050",
-    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
-    nativeToken: null,
-    tokens: [],
-    explorerUrl: "https://blockexplorer.electroneum.com",
-    rpcs: [
-      {
-        url: "https://api.electroneum.com",
-      },
-    ],
-    substrateChain: null,
-    balancesConfig: [
-      {
-        moduleType: "evm-native",
-        moduleConfig: {
-          symbol: "ETN",
-          decimals: 18,
-          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/unknown.svg",
-        },
-      },
-    ],
-    balancesMetadata: [],
-    isDefault: false,
-  },
-  {
     id: "7027",
     isTestnet: false,
-    sortIndex: 188,
+    sortIndex: 187,
     name: "Ella the heart",
     themeColor: "#fbf24b",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/ella.webp",
@@ -41318,38 +41934,9 @@ export const evmNetworks = [
     isDefault: false,
   },
   {
-    id: "64",
-    isTestnet: false,
-    sortIndex: 189,
-    name: "Ellaism",
-    themeColor: "#505050",
-    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
-    nativeToken: null,
-    tokens: [],
-    explorerUrl: null,
-    rpcs: [
-      {
-        url: "https://jsonrpc.ellaism.org",
-      },
-    ],
-    substrateChain: null,
-    balancesConfig: [
-      {
-        moduleType: "evm-native",
-        moduleConfig: {
-          symbol: "ELLA",
-          decimals: 18,
-          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/unknown.svg",
-        },
-      },
-    ],
-    balancesMetadata: [],
-    isDefault: false,
-  },
-  {
     id: "955305",
     isTestnet: false,
-    sortIndex: 190,
+    sortIndex: 189,
     name: "Eluvio Content Fabric",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -41357,9 +41944,6 @@ export const evmNetworks = [
     tokens: [],
     explorerUrl: "https://explorer.eluv.io",
     rpcs: [
-      {
-        url: "https://host-76-74-28-226.contentfabric.io/eth/",
-      },
       {
         url: "https://host-76-74-28-232.contentfabric.io/eth/",
       },
@@ -41370,22 +41954,25 @@ export const evmNetworks = [
         url: "https://host-76-74-29-8.contentfabric.io/eth/",
       },
       {
-        url: "https://host-76-74-29-34.contentfabric.io/eth/",
-      },
-      {
         url: "https://host-76-74-29-35.contentfabric.io/eth/",
-      },
-      {
-        url: "https://host-154-14-211-98.contentfabric.io/eth/",
       },
       {
         url: "https://host-154-14-192-66.contentfabric.io/eth/",
       },
       {
-        url: "https://host-60-240-133-202.contentfabric.io/eth/",
+        url: "https://host-64-235-250-98.contentfabric.io/eth/",
       },
       {
-        url: "https://host-64-235-250-98.contentfabric.io/eth/",
+        url: "https://host-76-74-28-226.contentfabric.io/eth/",
+      },
+      {
+        url: "https://host-76-74-29-34.contentfabric.io/eth/",
+      },
+      {
+        url: "https://host-154-14-211-98.contentfabric.io/eth/",
+      },
+      {
+        url: "https://host-60-240-133-202.contentfabric.io/eth/",
       },
     ],
     substrateChain: null,
@@ -41405,7 +41992,7 @@ export const evmNetworks = [
   {
     id: "1339",
     isTestnet: false,
-    sortIndex: 191,
+    sortIndex: 190,
     name: "Elysium Mainnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -41432,44 +42019,9 @@ export const evmNetworks = [
     isDefault: false,
   },
   {
-    id: "3693",
-    isTestnet: false,
-    sortIndex: 192,
-    name: "Empire Network",
-    themeColor: "#505050",
-    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
-    nativeToken: null,
-    tokens: [],
-    explorerUrl: "https://explorer.empirenetwork.io",
-    rpcs: [
-      {
-        url: "https://rpc.empirenetwork.io",
-      },
-    ],
-    substrateChain: null,
-    balancesConfig: [
-      {
-        moduleType: "evm-native",
-        moduleConfig: {
-          symbol: "EMPIRE",
-          decimals: 18,
-          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/unknown.svg",
-        },
-      },
-      {
-        moduleType: "evm-erc20",
-        moduleConfig: {
-          tokens: [],
-        },
-      },
-    ],
-    balancesMetadata: [],
-    isDefault: false,
-  },
-  {
     id: "648",
     isTestnet: false,
-    sortIndex: 194,
+    sortIndex: 192,
     name: "Endurance Smart Chain Mainnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -41498,7 +42050,7 @@ export const evmNetworks = [
   {
     id: "39797",
     isTestnet: false,
-    sortIndex: 195,
+    sortIndex: 193,
     name: "Energi Mainnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -41528,7 +42080,7 @@ export const evmNetworks = [
   {
     id: "246",
     isTestnet: false,
-    sortIndex: 196,
+    sortIndex: 194,
     name: "Energy Web Chain",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -41558,7 +42110,7 @@ export const evmNetworks = [
   {
     id: "48",
     isTestnet: false,
-    sortIndex: 199,
+    sortIndex: 198,
     name: "Ennothem Mainnet Proterozoic",
     themeColor: "#ffffff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/etmp.webp",
@@ -41587,7 +42139,7 @@ export const evmNetworks = [
   {
     id: "1214",
     isTestnet: false,
-    sortIndex: 200,
+    sortIndex: 199,
     name: "EnterChain Mainnet",
     themeColor: "#06e2e5",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/enter.webp",
@@ -41616,7 +42168,7 @@ export const evmNetworks = [
   {
     id: "119",
     isTestnet: false,
-    sortIndex: 201,
+    sortIndex: 200,
     name: "ENULS Mainnet",
     themeColor: "#01e385",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/enuls.svg",
@@ -41648,7 +42200,7 @@ export const evmNetworks = [
   {
     id: "17777",
     isTestnet: false,
-    sortIndex: 202,
+    sortIndex: 201,
     name: "EOS EVM Network",
     themeColor: "#ffffff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/eos.webp",
@@ -41717,7 +42269,7 @@ export const evmNetworks = [
   {
     id: "5197",
     isTestnet: false,
-    sortIndex: 204,
+    sortIndex: 203,
     name: "EraSwap Mainnet",
     themeColor: "#ffffff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/eraswap.webp",
@@ -41749,7 +42301,7 @@ export const evmNetworks = [
   {
     id: "61",
     isTestnet: false,
-    sortIndex: 205,
+    sortIndex: 204,
     name: "Ethereum Classic",
     themeColor: "#3ebb3e",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/ethereumclassic.webp",
@@ -41776,10 +42328,10 @@ export const evmNetworks = [
         url: "https://etc.etcdesktop.com",
       },
       {
-        url: "https://rpc.etcinscribe.com",
+        url: "https://etc.mytokenpocket.vip",
       },
       {
-        url: "https://etc.mytokenpocket.vip",
+        url: "https://rpc.etcinscribe.com",
       },
     ],
     substrateChain: null,
@@ -41800,7 +42352,7 @@ export const evmNetworks = [
   {
     id: "513100",
     isTestnet: false,
-    sortIndex: 206,
+    sortIndex: 205,
     name: "ethereum Fair",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -41830,7 +42382,7 @@ export const evmNetworks = [
   {
     id: "1",
     isTestnet: false,
-    sortIndex: 207,
+    sortIndex: 206,
     name: "Ethereum Mainnet",
     themeColor: "#62688f",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/1.svg",
@@ -42009,6 +42561,14 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/0xdefcafe.webp",
             },
             {
+              symbol: "ENGAGE",
+              coingeckoId: "0xengage",
+              contractAddress: "0x3632dc4d741bfa40dbf3b23b63dd3a25a3061de3",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/0xengage.webp",
+            },
+            {
               symbol: "0xFree",
               coingeckoId: "0xfreelance",
               contractAddress: "0x4c05f1e65069a8c0694470720be77e50d2b212d6",
@@ -42035,10 +42595,18 @@ export const evmNetworks = [
             {
               symbol: "$0xGas",
               coingeckoId: "0xgasless",
-              contractAddress: "0x5fc111f3fa4c6b32eaf65659cfebdeed57234069",
+              contractAddress: "0x994a258c7dec633b5b15376f850d5ea701179e79",
               decimals: 18,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/0xgasless.webp",
+            },
+            {
+              symbol: "$0xGas",
+              coingeckoId: "0xgasless-2",
+              contractAddress: "0x5fc111f3fa4c6b32eaf65659cfebdeed57234069",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/unknown.svg",
             },
             {
               symbol: "0XL",
@@ -42065,6 +42633,22 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/0xnude.webp",
             },
             {
+              symbol: "OxN",
+              coingeckoId: "0xnumber",
+              contractAddress: "0x9012744b7a564623b6c3e40b144fc196bdedf1a9",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/0xnumber.webp",
+            },
+            {
+              symbol: "0xOS",
+              coingeckoId: "0xos-ai",
+              contractAddress: "0x74588af8de14287e91d89758636d277d66f217b6",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/0xos-ai.webp",
+            },
+            {
               symbol: "$0xS",
               coingeckoId: "0xs",
               contractAddress: "0x456815812b3129a4389ea4d73e9706697cc91373",
@@ -42073,12 +42657,12 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/0xs.webp",
             },
             {
-              symbol: "0XS",
-              coingeckoId: "0xsniper",
-              contractAddress: "0x1e1fddcf2df356f05e0ff1842e60f47f4b573659",
+              symbol: "0xSPAi",
+              coingeckoId: "0xsnipeproai",
+              contractAddress: "0x0e4188bda0a92ff4fff62392211b076c0119198d",
               decimals: 18,
               isDefault: false,
-              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/0xsniper.webp",
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/0xsnipeproai.webp",
             },
             {
               symbol: "0xT",
@@ -42113,14 +42697,6 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/1art.webp",
             },
             {
-              symbol: "1ECO",
-              coingeckoId: "1eco",
-              contractAddress: "0x1af2eaeaf2b1d9dda800861268e6bbb3995a6c3b",
-              decimals: 18,
-              isDefault: false,
-              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/1eco.webp",
-            },
-            {
               symbol: "1INCH",
               coingeckoId: "1inch",
               contractAddress: "0x111111111117dc0aa78b770fa6a738034120c302",
@@ -42143,14 +42719,6 @@ export const evmNetworks = [
               decimals: 18,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/1million-nfts.webp",
-            },
-            {
-              symbol: "1PECO",
-              coingeckoId: "1peco",
-              contractAddress: "0x7169ba45cf03e0377b464462aacbccdf1f721125",
-              decimals: 18,
-              isDefault: false,
-              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/1peco.webp",
             },
             {
               symbol: "1SOL",
@@ -42225,12 +42793,12 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/unknown.svg",
             },
             {
-              symbol: "4Art",
-              coingeckoId: "4artechnologies",
-              contractAddress: "0xff44b5719f0b77a9951636fc5e69d3a1fc9e7d73",
-              decimals: 18,
+              symbol: "4096",
+              coingeckoId: "4096",
+              contractAddress: "0x4096fc7119040175589387656f7c6073265f4096",
+              decimals: 0,
               isDefault: false,
-              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/4artechnologies.webp",
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/4096.webp",
             },
             {
               symbol: "4CHAN",
@@ -42247,6 +42815,14 @@ export const evmNetworks = [
               decimals: 9,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/50cal.webp",
+            },
+            {
+              symbol: "5IRE",
+              coingeckoId: "5ire",
+              contractAddress: "0x3bd7d4f524d09f4e331577247a048d56e4b67a7f",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/5ire.webp",
             },
             {
               symbol: "RUN",
@@ -43065,12 +43641,28 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/abachi-2.webp",
             },
             {
+              symbol: "ABOND",
+              coingeckoId: "abond",
+              contractAddress: "0xe6828d65bf5023ae1851d90d8783cc821ba7eee1",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/abond.webp",
+            },
+            {
               symbol: "ACE",
               coingeckoId: "acent",
               contractAddress: "0xec5483804e637d45cde22fa0869656b64b5ab1ab",
               decimals: 18,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/acent.webp",
+            },
+            {
+              symbol: "ACM",
+              coingeckoId: "acmfinance",
+              contractAddress: "0x1bd9abf284e893705104e64b564b414620b722f1",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/acmfinance.webp",
             },
             {
               symbol: "AC",
@@ -43385,6 +43977,14 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/agility.webp",
             },
             {
+              symbol: "AGN",
+              coingeckoId: "agnus-ai",
+              contractAddress: "0x550775e17ed6767621a1aed580e6eb29ede981e9",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/agnus-ai.webp",
+            },
+            {
               symbol: "AGRS",
               coingeckoId: "agoras-currency-of-tau",
               contractAddress: "0x738865301a9b7dd80dc3666dd48cf034ec42bdda",
@@ -43423,6 +44023,14 @@ export const evmNetworks = [
               decimals: 18,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/a-hunters-dream.webp",
+            },
+            {
+              symbol: "AIAT",
+              coingeckoId: "ai-analysis-token",
+              contractAddress: "0x0501b9188436e35bb10f35998c40adc079003866",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/ai-analysis-token.webp",
             },
             {
               symbol: "AIBOT",
@@ -43529,6 +44137,14 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/aipad.webp",
             },
             {
+              symbol: "AI",
+              coingeckoId: "ai-pin",
+              contractAddress: "0xbc544207ff1c5b2bc47a35f745010b603b97e99e",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/ai-pin.webp",
+            },
+            {
               symbol: "ABL",
               coingeckoId: "airbloc-protocol",
               contractAddress: "0xf8b358b3397a8ea5464f8cc753645d42e14b79ea",
@@ -43561,12 +44177,28 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/airtor-protocol.webp",
             },
             {
+              symbol: "aisig",
+              coingeckoId: "aisignal",
+              contractAddress: "0x508b27902c6c14972a10a4e413b9cfa449e9cedb",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/aisignal.webp",
+            },
+            {
               symbol: "AIS",
               coingeckoId: "aisociety",
               contractAddress: "0x42a7797351dfd281a80807196c8508eb70bb2af9",
               decimals: 18,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/aisociety.webp",
+            },
+            {
+              symbol: "AIT",
+              coingeckoId: "ait-protocol",
+              contractAddress: "0x89d584a1edb3a70b3b07963f9a3ea5399e38b136",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/ait-protocol.webp",
             },
             {
               symbol: "tAI",
@@ -43737,14 +44369,6 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/aktionariat-technologies-of-understanding-ag-tokenized-shares.webp",
             },
             {
-              symbol: "aCRV",
-              coingeckoId: "aladdin-cvxcrv",
-              contractAddress: "0x2b95a1dcc3d405535f9ed33c219ab38e8d7e0884",
-              decimals: 18,
-              isDefault: false,
-              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/aladdin-cvxcrv.webp",
-            },
-            {
               symbol: "ALD",
               coingeckoId: "aladdin-dao",
               contractAddress: "0xb26c4b3ca601136daf98593feaeff9e0ca702a8d",
@@ -43833,14 +44457,6 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/alephium.webp",
             },
             {
-              symbol: "ALERT",
-              coingeckoId: "alert",
-              contractAddress: "0xae377ed00df9b9663b253be93035ef1cfecbc1fb",
-              decimals: 9,
-              isDefault: false,
-              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/alert.webp",
-            },
-            {
               symbol: "ALI",
               coingeckoId: "alethea-artificial-liquid-intelligence-token",
               contractAddress: "0x6b0b3a982b4634ac68dd83a4dbf02311ce324181",
@@ -43879,6 +44495,14 @@ export const evmNetworks = [
               decimals: 18,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/alien-chain.webp",
+            },
+            {
+              symbol: "A4M",
+              coingeckoId: "alienform",
+              contractAddress: "0xf92d62ed69242d655e685c96b98f32f1409c3262",
+              decimals: 9,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/alienform.webp",
             },
             {
               symbol: "FUMO",
@@ -44289,6 +44913,14 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/angle-protocol.webp",
             },
             {
+              symbol: "AGLA",
+              coingeckoId: "angola",
+              contractAddress: "0x1f7e5118521b550bb1a9b435727c003eb033fc51",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/angola.webp",
+            },
+            {
               symbol: "ANB",
               coingeckoId: "angryb",
               contractAddress: "0x2c9aceb63181cd08a093d052ec041e191f229692",
@@ -44377,6 +45009,14 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/anon-web3.webp",
             },
             {
+              symbol: "ANC",
+              coingeckoId: "anonym-chain",
+              contractAddress: "0xde3ae6f3458db211d298da97fdcf13b6c1c8c87f",
+              decimals: 9,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/anonym-chain.webp",
+            },
+            {
               symbol: "AZK",
               coingeckoId: "anonzk",
               contractAddress: "0x5408245a4d7c685f59ce6d3b8b35916dd6c11a99",
@@ -44425,9 +45065,9 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/antibot.webp",
             },
             {
-              symbol: "MATTER",
+              symbol: "TUNE",
               coingeckoId: "antimatter",
-              contractAddress: "0x9b99cca871be05119b2012fd4474731dd653febe",
+              contractAddress: "0x1fac00ccee478eced6a120a50ed2ab28ee7fe32b",
               decimals: 18,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/antimatter.webp",
@@ -44447,6 +45087,14 @@ export const evmNetworks = [
               decimals: 9,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/antnetworx-2.webp",
+            },
+            {
+              symbol: "AI",
+              coingeckoId: "any-inu",
+              contractAddress: "0x2598c30330d5771ae9f983979209486ae26de875",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/any-inu.webp",
             },
             {
               symbol: "ANY",
@@ -44479,6 +45127,14 @@ export const evmNetworks = [
               decimals: 18,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/ape-finance.webp",
+            },
+            {
+              symbol: "APEGPT",
+              coingeckoId: "apegpt",
+              contractAddress: "0x95cba664fa19d2c24b6d60b707dfa7879b51fd57",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/apegpt.webp",
             },
             {
               symbol: "APEIN",
@@ -44543,14 +45199,6 @@ export const evmNetworks = [
               decimals: 18,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/api3.webp",
-            },
-            {
-              symbol: "APN",
-              coingeckoId: "apiens",
-              contractAddress: "0xef7c2ab5fafea06f8aee63c866d0be1846c35f68",
-              decimals: 18,
-              isDefault: false,
-              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/apiens.webp",
             },
             {
               symbol: "APM",
@@ -44793,14 +45441,6 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/arcs.webp",
             },
             {
-              symbol: "ARDX",
-              coingeckoId: "ardcoin",
-              contractAddress: "0xb8e2e2101ed11e9138803cd3e06e16dd19910647",
-              decimals: 2,
-              isDefault: false,
-              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/ardcoin.webp",
-            },
-            {
               symbol: "ARENA",
               coingeckoId: "arena-deathmatch",
               contractAddress: "0x7512200f2ae3e1625a060d589348716f65923d75",
@@ -44921,6 +45561,14 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/artem.webp",
             },
             {
+              symbol: "ATAI",
+              coingeckoId: "artemisai",
+              contractAddress: "0x92098551e613dfdcd4d7c7b2c35615709e4e0397",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/artemisai.webp",
+            },
+            {
               symbol: "ARV",
               coingeckoId: "artemis-vision",
               contractAddress: "0x28fda76721a8077a5de802ab0212849b8c38429e",
@@ -44935,14 +45583,6 @@ export const evmNetworks = [
               decimals: 18,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/arth.webp",
-            },
-            {
-              symbol: "ARTIC",
-              coingeckoId: "artic-foundation",
-              contractAddress: "0xe83d5fb2c60b3a2597452e248cf7b2f52a7e731e",
-              decimals: 18,
-              isDefault: false,
-              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/artic-foundation.webp",
             },
             {
               symbol: "ARTI",
@@ -45071,6 +45711,14 @@ export const evmNetworks = [
               decimals: 18,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/assemble-protocol.webp",
+            },
+            {
+              symbol: "ASET",
+              coingeckoId: "assetlink",
+              contractAddress: "0x0e6641e62baa87d77e01ab1c7e9d2f323f26942b",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/assetlink.webp",
             },
             {
               symbol: "MNTL",
@@ -45281,6 +45929,14 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/auctus.webp",
             },
             {
+              symbol: "AUDI",
+              coingeckoId: "audify",
+              contractAddress: "0x0a6e481cb5f2d976b2edac4f67dcc824ccdae4af",
+              decimals: 9,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/audify.webp",
+            },
+            {
               symbol: "AUDIO",
               coingeckoId: "audius",
               contractAddress: "0x18aaa7115705e8be94bffebde57af9bfc265b998",
@@ -45425,12 +46081,28 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/avalanche-wormhole.webp",
             },
             {
+              symbol: "AXT",
+              coingeckoId: "avante",
+              contractAddress: "0x5c1ac4e697a2814812a284509e1f1b8aa34a25f3",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/avante.webp",
+            },
+            {
               symbol: "AVG",
               coingeckoId: "avaocado-dao",
               contractAddress: "0xa41f142b6eb2b164f8164cae0716892ce02f311f",
               decimals: 18,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/avaocado-dao.webp",
+            },
+            {
+              symbol: "AVATLY",
+              coingeckoId: "avatly-2",
+              contractAddress: "0x5fa3418d828e5cd3c61a66e0fc7fa4a35dadf960",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/avatly-2.webp",
             },
             {
               symbol: "AVT",
@@ -45801,6 +46473,14 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/bagholder.webp",
             },
             {
+              symbol: "BAHAMAS",
+              coingeckoId: "bahamas",
+              contractAddress: "0x426aedbed16726e3f220cb4fed4d4060b95cca46",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/bahamas.webp",
+            },
+            {
               symbol: "BN",
               coingeckoId: "bahamas-network",
               contractAddress: "0xe508364efad1f04572f052d76779d7407dcff3d9",
@@ -45905,14 +46585,6 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/banana-gun.webp",
             },
             {
-              symbol: "Bandex",
-              coingeckoId: "banana-index",
-              contractAddress: "0xa67b8e40111a0edd30c3210b77aadb86ad234c43",
-              decimals: 9,
-              isDefault: false,
-              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/banana-index.webp",
-            },
-            {
               symbol: "BNA",
               coingeckoId: "bananatok",
               contractAddress: "0x20910e5b5f087f6439dfcb0dda4e27d1014ac2b8",
@@ -45951,6 +46623,14 @@ export const evmNetworks = [
               decimals: 18,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/band-protocol.webp",
+            },
+            {
+              symbol: "BZAI",
+              coingeckoId: "bandzai-token",
+              contractAddress: "0x9424fde68418b71ea1d3de95547ef67f4dc8f573",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/bandzai-token.webp",
             },
             {
               symbol: "BANGER",
@@ -46015,6 +46695,14 @@ export const evmNetworks = [
               decimals: 8,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/banksocial.webp",
+            },
+            {
+              symbol: "CBU",
+              coingeckoId: "banque-universal",
+              contractAddress: "0xcef46305d096fa876dd23048bf80f9345282e3fc",
+              decimals: 0,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/banque-universal.webp",
             },
             {
               symbol: "B-baoETH-ETH-BPT",
@@ -46353,14 +47041,6 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/berry.webp",
             },
             {
-              symbol: "BRBIT",
-              coingeckoId: "beryltriochain",
-              contractAddress: "0x5f32de250329b97aad84aae4cd3af548aff1ed37",
-              decimals: 18,
-              isDefault: false,
-              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/beryltriochain.webp",
-            },
-            {
               symbol: "BJK",
               coingeckoId: "besiktas",
               contractAddress: "0x1903be033d3e436dd79a8cf9030675bcf97ab589",
@@ -46451,7 +47131,7 @@ export const evmNetworks = [
             {
               symbol: "BETS",
               coingeckoId: "betted",
-              contractAddress: "0x0cb7d2677277b18f080fc2ad97f5fa9f3d7a3232",
+              contractAddress: "0xda396b2ea32996f471e4434f2d7b8c3abc352c62",
               decimals: 18,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/betted.webp",
@@ -46761,6 +47441,14 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/bitboost.webp",
             },
             {
+              symbol: "BBB",
+              coingeckoId: "bitbullbot",
+              contractAddress: "0x9dc9d1c18060b45f3dc15fb8d6ab1895022c63b3",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/bitbullbot.webp",
+            },
+            {
               symbol: "CASTLE",
               coingeckoId: "bitcastle",
               contractAddress: "0xf9d4daae1300cff251979722c4a3c45857973079",
@@ -46801,6 +47489,14 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/bitcoin-br.webp",
             },
             {
+              symbol: "1CAT",
+              coingeckoId: "bitcoin-cats",
+              contractAddress: "0x508e00d5cef397b02d260d035e5ee80775e4c821",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/bitcoin-cats.webp",
+            },
+            {
               symbol: "BTCPEP",
               coingeckoId: "bitcoinpepe",
               contractAddress: "0x61f7fdaae910f3ed65fb1a3ab59354e38b06cf8e",
@@ -46815,14 +47511,6 @@ export const evmNetworks = [
               decimals: 8,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/bitcoin-pro.webp",
-            },
-            {
-              symbol: "BTTY",
-              coingeckoId: "bitcointry-token",
-              contractAddress: "0x9cc83d580180f0d37d00e5d86ce868f73b6e3d0a",
-              decimals: 18,
-              isDefault: false,
-              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/bitcointry-token.webp",
             },
             {
               symbol: "BIT",
@@ -47113,12 +47801,28 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/blazex.webp",
             },
             {
+              symbol: "BLEND",
+              coingeckoId: "blend-protocol",
+              contractAddress: "0xd23b160e4a0db09ca35a79948e04cf6eafb5283a",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/blend-protocol.webp",
+            },
+            {
               symbol: "BLES",
               coingeckoId: "blind-boxes",
               contractAddress: "0xe796d6ca1ceb1b022ece5296226bf784110031cd",
               decimals: 18,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/blind-boxes.webp",
+            },
+            {
+              symbol: "BLITZ",
+              coingeckoId: "blitz-bots",
+              contractAddress: "0x03a0657fc10d7169305a0179eb80d4f568cda705",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/blitz-bots.webp",
             },
             {
               symbol: "XBP",
@@ -47353,14 +48057,6 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/blockster.webp",
             },
             {
-              symbol: "BSN",
-              coingeckoId: "blockswap-network-2",
-              contractAddress: "0x534d1f5e617e0f72a6b06a04aa599839af776a5e",
-              decimals: 18,
-              isDefault: false,
-              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/blockswap-network-2.webp",
-            },
-            {
               symbol: "TOOLS",
               coingeckoId: "blocktools",
               contractAddress: "0xc14b4d4ca66f40f352d7a50fd230ef8b2fb3b8d4",
@@ -47401,6 +48097,14 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/blox.webp",
             },
             {
+              symbol: "BLOX",
+              coingeckoId: "blox-2",
+              contractAddress: "0xc9f00080d96cea3ef92d2e2e563d4cd41fb5bb36",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/blox-2.webp",
+            },
+            {
               symbol: "BLXM",
               coingeckoId: "bloxmove-erc20",
               contractAddress: "0x38d9eb07a7b8df7d86f440a4a5c4a4c1a27e1a08",
@@ -47423,6 +48127,14 @@ export const evmNetworks = [
               decimals: 18,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/bluelight.webp",
+            },
+            {
+              symbol: "BPILL",
+              coingeckoId: "blue-pill",
+              contractAddress: "0x859ddceada33bf087a5d1e759fe099c2afcdeedb",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/blue-pill.webp",
             },
             {
               symbol: "BlueSparrow",
@@ -47673,6 +48385,22 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/bonk.webp",
             },
             {
+              symbol: "BONK2.0",
+              coingeckoId: "bonk2-0",
+              contractAddress: "0x043312456f73d8014d9b84f4337de54995cd2a5b",
+              decimals: 9,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/bonk2-0.webp",
+            },
+            {
+              symbol: "BONKBEST",
+              coingeckoId: "bonkbest",
+              contractAddress: "0xdff9e79fd8f3476e7eddbb8b1107aa6973161164",
+              decimals: 9,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/bonkbest.webp",
+            },
+            {
               symbol: "BONKI",
               coingeckoId: "bonk-inu",
               contractAddress: "0xf995771a957c19319a7d8d58b4082b049420340f",
@@ -47687,6 +48415,14 @@ export const evmNetworks = [
               decimals: 18,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/bonsai3.webp",
+            },
+            {
+              symbol: "BOO",
+              coingeckoId: "boo-2",
+              contractAddress: "0x32e7c8a6e920a3cf224b678112ac78fdc0fb09d1",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/boo-2.webp",
             },
             {
               symbol: "BOOK",
@@ -47777,6 +48513,14 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/bork-coin.webp",
             },
             {
+              symbol: "BORZOI",
+              coingeckoId: "borzoi-coin",
+              contractAddress: "0xb6dc73987848ba6cb3ce297562723c1a78f85fce",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/borzoi-coin.webp",
+            },
+            {
               symbol: "BOA",
               coingeckoId: "bosagora",
               contractAddress: "0x746dda2ea243400d5a63e0700f190ab79f06489e",
@@ -47791,6 +48535,14 @@ export const evmNetworks = [
               decimals: 18,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/boson-protocol.webp",
+            },
+            {
+              symbol: "BBC",
+              coingeckoId: "boss-blockchain",
+              contractAddress: "0x102fa93ef3d2dc5b0b9ed3e7b3bf832796cb7b95",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/boss-blockchain.webp",
             },
             {
               symbol: "BOTC",
@@ -47865,14 +48617,6 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/boxbet.webp",
             },
             {
-              symbol: "BPEG",
-              coingeckoId: "bpegd",
-              contractAddress: "0x02ad335dd3ca11c18cebbbb583b9613b6289d75f",
-              decimals: 18,
-              isDefault: false,
-              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/bpegd.webp",
-            },
-            {
               symbol: "BPRO",
               coingeckoId: "b-protocol",
               contractAddress: "0xbbbbbbb5aa847a2003fbc6b5c16df0bd1e725f61",
@@ -47895,6 +48639,14 @@ export const evmNetworks = [
               decimals: 9,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/brc20-bot.webp",
+            },
+            {
+              symbol: "BRCT",
+              coingeckoId: "brc-app",
+              contractAddress: "0x455ad1bc4e18fd4e369234b6e11d88acbc416758",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/brc-app.webp",
             },
             {
               symbol: "BRC20",
@@ -47943,6 +48695,14 @@ export const evmNetworks = [
               decimals: 9,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/brewlabs.webp",
+            },
+            {
+              symbol: "COIN",
+              coingeckoId: "brianarmstrongtrumpyellen",
+              contractAddress: "0x3e70f6806171873d17d4bfc984a6f9d20f5a9018",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/brianarmstrongtrumpyellen.webp",
             },
             {
               symbol: "BKN",
@@ -48009,14 +48769,6 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/brmv-token.webp",
             },
             {
-              symbol: "BRO",
-              coingeckoId: "broccoli",
-              contractAddress: "0x7f3e4dbd84f5c8a5f15ef927557748cf2fbb77af",
-              decimals: 18,
-              isDefault: false,
-              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/broccoli.webp",
-            },
-            {
               symbol: "BRKL",
               coingeckoId: "brokoli",
               contractAddress: "0x4674a4f24c5f63d53f22490fb3a08eaaad739ff8",
@@ -48039,14 +48791,6 @@ export const evmNetworks = [
               decimals: 9,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/brrrrr.webp",
-            },
-            {
-              symbol: "BRUCE",
-              coingeckoId: "bruce-pepe",
-              contractAddress: "0x34c8b3fe84410f9b3870549e037fd1ea7b168977",
-              decimals: 18,
-              isDefault: false,
-              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/bruce-pepe.webp",
             },
             {
               symbol: "BRZ",
@@ -48153,6 +48897,22 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/buckhath-coin.webp",
             },
             {
+              symbol: "Buddha",
+              coingeckoId: "buddha",
+              contractAddress: "0xdefb0b264032e4e128b00d02b3fd0aa00331237b",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/buddha.webp",
+            },
+            {
+              symbol: "Buddy",
+              coingeckoId: "buddyai",
+              contractAddress: "0x98e35f5599b57998900e5e0675721c90a5499327",
+              decimals: 9,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/buddyai.webp",
+            },
+            {
               symbol: "BUGS",
               coingeckoId: "bugs-bunny",
               contractAddress: "0x490bd60a5d3e1207fba9b699017561434cc8c675",
@@ -48225,14 +48985,6 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/bull-token.webp",
             },
             {
-              symbol: "BUMBLEC",
-              coingeckoId: "bumble-c",
-              contractAddress: "0xad83b92cdd542db07445597f7f06963b31cf9444",
-              decimals: 9,
-              isDefault: false,
-              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/bumble-c.webp",
-            },
-            {
               symbol: "BUMP",
               coingeckoId: "bumper",
               contractAddress: "0x785c34312dfa6b74f6f1829f79ade39042222168",
@@ -48255,6 +49007,14 @@ export const evmNetworks = [
               decimals: 18,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/burn.webp",
+            },
+            {
+              symbol: "BRNR",
+              coingeckoId: "burners",
+              contractAddress: "0x8ce55da273fb5cf4b1ffc5d4066bd62445a43543",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/burners.webp",
             },
             {
               symbol: "KENNY",
@@ -48417,6 +49177,14 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/calicoin.webp",
             },
             {
+              symbol: "CHUB",
+              coingeckoId: "callhub",
+              contractAddress: "0x0d5639a1442730372e2a650a2900ba07937854f4",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/callhub.webp",
+            },
+            {
               symbol: "RIA",
               coingeckoId: "calvaria-doe",
               contractAddress: "0x9b110fda4e20db18ad7052f8468a455de7449eb6",
@@ -48481,6 +49249,14 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/capybara-token.webp",
             },
             {
+              symbol: "CBY",
+              coingeckoId: "carbify",
+              contractAddress: "0xb9d27bc093ed0a3b7c18366266704cfe5e7af77b",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/carbify.webp",
+            },
+            {
               symbol: "C21",
               coingeckoId: "carbon21",
               contractAddress: "0x2c642cd3bed9b4e4eeec493611779f13efb502f1",
@@ -48505,14 +49281,6 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/cardstack.webp",
             },
             {
-              symbol: "CARDS",
-              coingeckoId: "cardstarter",
-              contractAddress: "0x3d6f0dea3ac3c607b3998e6ce14b6350721752d9",
-              decimals: 18,
-              isDefault: false,
-              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/cardstarter.webp",
-            },
-            {
               symbol: "CARE",
               coingeckoId: "carecoin",
               contractAddress: "0x329cf160f30d21006bcd24b67eade561e54cde4c",
@@ -48527,14 +49295,6 @@ export const evmNetworks = [
               decimals: 18,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/cargox.webp",
-            },
-            {
-              symbol: "CARR",
-              coingeckoId: "carnomaly",
-              contractAddress: "0x884ddbb5dc6c2cef77d3e74c6ccca315797d655b",
-              decimals: 18,
-              isDefault: false,
-              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/carnomaly.webp",
             },
             {
               symbol: "HER",
@@ -48599,6 +49359,22 @@ export const evmNetworks = [
               decimals: 18,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/catapult.webp",
+            },
+            {
+              symbol: "CATBOY",
+              coingeckoId: "catboy-3",
+              contractAddress: "0x0dcee5f694e492f0dd842a7fbe5bed4c6e4665a6",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/catboy-3.webp",
+            },
+            {
+              symbol: "CAT",
+              coingeckoId: "catcoin-cash",
+              contractAddress: "0x59f4f336bf3d0c49dbfba4a74ebd2a6ace40539a",
+              decimals: 9,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/catcoin-cash.webp",
             },
             {
               symbol: "CATE",
@@ -48753,14 +49529,6 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/celestial.webp",
             },
             {
-              symbol: "eCell",
-              coingeckoId: "celletf",
-              contractAddress: "0x9b62ec1453cea5dde760aaf662048ca6eeb66e7f",
-              decimals: 2,
-              isDefault: false,
-              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/celletf.webp",
-            },
-            {
               symbol: "CELL",
               coingeckoId: "cellframe",
               contractAddress: "0x26c8afbbfe1ebaca03c2bb082e69d0476bffe099",
@@ -48905,6 +49673,14 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/chainex.webp",
             },
             {
+              symbol: "FACTORY",
+              coingeckoId: "chainfactory",
+              contractAddress: "0xd05d90a656fc375ac1478689d7bcd31098f2dd1f",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/chainfactory.webp",
+            },
+            {
               symbol: "FLIP",
               coingeckoId: "chainflip",
               contractAddress: "0x826180541412d574cf1336d22c0c0a287822678a",
@@ -48967,14 +49743,6 @@ export const evmNetworks = [
               decimals: 18,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/chainswap-2.webp",
-            },
-            {
-              symbol: "SWITCH",
-              coingeckoId: "chainswitch",
-              contractAddress: "0x36feca97a4e81f4e1260119fae0c572a98832285",
-              decimals: 9,
-              isDefault: false,
-              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/chainswitch.webp",
             },
             {
               symbol: "CTLS",
@@ -49441,6 +50209,14 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/clever-token.webp",
             },
             {
+              symbol: "CLEXY",
+              coingeckoId: "clexy",
+              contractAddress: "0x7dc85f00715c9d9ec1b50731a9bcc8df95087c55",
+              decimals: 9,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/clexy.webp",
+            },
+            {
               symbol: "CLICKART",
               coingeckoId: "clickart-ai",
               contractAddress: "0x1782bb88ae0aa07031bc05bbe2bd4150c9da223a",
@@ -49545,12 +50321,28 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/cocktailbar.webp",
             },
             {
+              symbol: "COCO",
+              coingeckoId: "coco",
+              contractAddress: "0xf3ff80d631f7eec2c90180a3cddb3b95e87e2612",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/coco.webp",
+            },
+            {
               symbol: "COMBO",
               coingeckoId: "cocos-bcx",
               contractAddress: "0xc03fbf20a586fa89c2a5f6f941458e1fbc40c661",
               decimals: 18,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/cocos-bcx.webp",
+            },
+            {
+              symbol: "CODEX",
+              coingeckoId: "codex-multichain",
+              contractAddress: "0xfd26e39807772251c3bb90fb1fcd9ce5b80c5c24",
+              decimals: 9,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/codex-multichain.webp",
             },
             {
               symbol: "CoFi",
@@ -49847,6 +50639,14 @@ export const evmNetworks = [
               decimals: 18,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/community-business-token.webp",
+            },
+            {
+              symbol: ".com",
+              coingeckoId: "com-ordinals",
+              contractAddress: "0xff9c1f21c621696c4f91cf781ec31bd913ee2c26",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/com-ordinals.webp",
             },
             {
               symbol: "CBot",
@@ -50201,14 +51001,6 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/cope-coin.webp",
             },
             {
-              symbol: "COPIUM",
-              coingeckoId: "copium",
-              contractAddress: "0x36520f6336490088c2455279c59cefac66984b36",
-              decimals: 18,
-              isDefault: false,
-              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/copium.webp",
-            },
-            {
               symbol: "COPYBOT",
               coingeckoId: "copybot",
               contractAddress: "0x244b36af168cc3b3a24b1e6ade3a90817cf07d22",
@@ -50337,14 +51129,6 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/covenant-child.webp",
             },
             {
-              symbol: "CVR",
-              coingeckoId: "covercompared",
-              contractAddress: "0x3c03b4ec9477809072ff9cc9292c9b25d4a8e6c6",
-              decimals: 18,
-              isDefault: false,
-              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/covercompared.webp",
-            },
-            {
               symbol: "COVER",
               coingeckoId: "cover-protocol",
               contractAddress: "0x4688a8b1f292fdab17e9a90c8bc379dc1dbd8713",
@@ -50465,14 +51249,6 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/cream-2.webp",
             },
             {
-              symbol: "CRETH2",
-              coingeckoId: "cream-eth2",
-              contractAddress: "0x49d72e3973900a195a155a46441f0c08179fdb64",
-              decimals: 18,
-              isDefault: false,
-              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/cream-eth2.webp",
-            },
-            {
               symbol: "CRE8",
               coingeckoId: "creaticles",
               contractAddress: "0xc36b4311b21fc0c2ead46f1ea6ce97c9c4d98d3d",
@@ -50545,6 +51321,14 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/cre.svg",
             },
             {
+              symbol: "CRM",
+              coingeckoId: "crimson",
+              contractAddress: "0x44c7272b212e033d71b694733c150ff8526c1a0e",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/crimson.webp",
+            },
+            {
               symbol: "CROC",
               coingeckoId: "crocbot",
               contractAddress: "0xcaa79bf8b1d00bf3d4f6dbec6221955871c04618",
@@ -50591,14 +51375,6 @@ export const evmNetworks = [
               decimals: 18,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/crossswap.webp",
-            },
-            {
-              symbol: "CWD",
-              coingeckoId: "crowd",
-              contractAddress: "0x374fb05c96c36348b92e38fb088b26b8511e3b3d",
-              decimals: 18,
-              isDefault: false,
-              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/crowd.webp",
             },
             {
               symbol: "CROWN",
@@ -50695,14 +51471,6 @@ export const evmNetworks = [
               decimals: 18,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/crypto-asset-governance-alliance.webp",
-            },
-            {
-              symbol: "CBANK",
-              coingeckoId: "crypto-bank",
-              contractAddress: "0xa5e412ba6fca1e07b15defcaa4236ff7b5a7f086",
-              decimals: 18,
-              isDefault: false,
-              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/crypto-bank.webp",
             },
             {
               symbol: "CBM",
@@ -51111,6 +51879,14 @@ export const evmNetworks = [
               decimals: 18,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/cyberconnect.webp",
+            },
+            {
+              symbol: "CYDOGE",
+              coingeckoId: "cyberdoge-2",
+              contractAddress: "0x6dc6a27822ae2ca3a47da39a2f2bbd525dd693f8",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/cyberdoge-2.webp",
             },
             {
               symbol: "CFi",
@@ -51537,14 +52313,6 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/deapcoin.webp",
             },
             {
-              symbol: "DTH",
-              coingeckoId: "deathwolf",
-              contractAddress: "0x0cf75471b0fbf76a315a75ebda6600ab92fdc924",
-              decimals: 18,
-              isDefault: false,
-              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/deathwolf.webp",
-            },
-            {
               symbol: "DCNT",
               coingeckoId: "decanect",
               contractAddress: "0x4ce4c025692b3142dbde1cd432ef55b9a8d18701",
@@ -51729,6 +52497,14 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/deepfakeai.webp",
             },
             {
+              symbol: "SOUTH",
+              coingeckoId: "deepsouth-ai",
+              contractAddress: "0xcd24ba0e3364233ee9301c1d608a14753c8739c5",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/deepsouth-ai.webp",
+            },
+            {
               symbol: "DPS",
               coingeckoId: "deepspace",
               contractAddress: "0xb7b1570e26315baad369b8ea0a943b7f140db9eb",
@@ -51833,6 +52609,14 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/definity.webp",
             },
             {
+              symbol: "PAL",
+              coingeckoId: "defipal",
+              contractAddress: "0x243da8a5561cf5642b852c4c4c3fada3f3116d2d",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/defipal.webp",
+            },
+            {
               symbol: "DFP2",
               coingeckoId: "defiplaza",
               contractAddress: "0x2f57430a6ceda85a67121757785877b4a71b8e6d",
@@ -51847,6 +52631,14 @@ export const evmNetworks = [
               decimals: 18,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/defipulse-index.webp",
+            },
+            {
+              symbol: "DRADAR",
+              coingeckoId: "defi-radar",
+              contractAddress: "0xe73d2faeeb9dec890c905b707b574627d5302cb3",
+              decimals: 9,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/defi-radar.webp",
             },
             {
               symbol: "DSS",
@@ -51895,6 +52687,14 @@ export const evmNetworks = [
               decimals: 18,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/degen-2.webp",
+            },
+            {
+              symbol: "DFC",
+              coingeckoId: "degen-fighting-championship",
+              contractAddress: "0xcf60870dcedcad18d987af20687ca4717cae0533",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/degen-fighting-championship.webp",
             },
             {
               symbol: "DGNS",
@@ -52427,7 +53227,7 @@ export const evmNetworks = [
             {
               symbol: "DIFI",
               coingeckoId: "digital-files",
-              contractAddress: "0xc4f521d163d593a759f526dabf012cc7581d808f",
+              contractAddress: "0xed6bb4700abd545575f0642bb5ea8e0d3b24e9f3",
               decimals: 18,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/digital-files.webp",
@@ -52687,6 +53487,14 @@ export const evmNetworks = [
               decimals: 9,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/doge-1.webp",
+            },
+            {
+              symbol: "DOGE-1",
+              coingeckoId: "doge-1-moon-mission",
+              contractAddress: "0x7df571694b35ef60e9b6651967486c8017491f9b",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/doge-1-moon-mission.webp",
             },
             {
               symbol: "DOGE2.0",
@@ -53009,14 +53817,6 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/dora-factory-2.webp",
             },
             {
-              symbol: "DRE",
-              coingeckoId: "doren",
-              contractAddress: "0x1977be49c33dfacf6590c16ca9a9cfa0463f663c",
-              decimals: 18,
-              isDefault: false,
-              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/doren.webp",
-            },
-            {
               symbol: "DORK",
               coingeckoId: "dork",
               contractAddress: "0xae3359ed3c567482fb0102c584c23daa2693eacf",
@@ -53087,6 +53887,14 @@ export const evmNetworks = [
               decimals: 18,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/dovu.webp",
+            },
+            {
+              symbol: "DOVU[eth]",
+              coingeckoId: "dovu-2",
+              contractAddress: "0x2aeabde1ab736c59e9a19bed67681869eef39526",
+              decimals: 8,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/dovu-2.webp",
             },
             {
               symbol: "PARROT",
@@ -53273,6 +54081,14 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/ducks.webp",
             },
             {
+              symbol: "DUEL",
+              coingeckoId: "duel",
+              contractAddress: "0x0e79de3a7ee59abf6086c2138231b1f8ec8c638e",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/duel.webp",
+            },
+            {
               symbol: "GME",
               coingeckoId: "dumbmoney",
               contractAddress: "0xfc4b4ec763722b71eb1d729749b447a9645f5f30",
@@ -53355,7 +54171,7 @@ export const evmNetworks = [
             {
               symbol: "Dyl",
               coingeckoId: "dyl",
-              contractAddress: "0xe62be16aa3c50bafb1855b4ded7799d9150bb1a1",
+              contractAddress: "0x7a8946eda77817126ffe301249f6dc4c7df293c3",
               decimals: 18,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/dyl.webp",
@@ -53375,14 +54191,6 @@ export const evmNetworks = [
               decimals: 2,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/dynamite-token.webp",
-            },
-            {
-              symbol: "DYOR",
-              coingeckoId: "dyor-analyzer",
-              contractAddress: "0xbffaa2bf647e5ae6280a8138d884c3a9a95ece7e",
-              decimals: 18,
-              isDefault: false,
-              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/dyor-analyzer.webp",
             },
             {
               symbol: "DYOR",
@@ -53737,6 +54545,14 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/electronic-usd.webp",
             },
             {
+              symbol: "ELMT",
+              coingeckoId: "element",
+              contractAddress: "0x600d601d8b9eb5de5ac90fefc68d0d08801bfd3f",
+              decimals: 8,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/element.webp",
+            },
+            {
               symbol: "ELT",
               coingeckoId: "element-black",
               contractAddress: "0xc0ae17eb994fa828540ffa53776b3830233a1b02",
@@ -53767,14 +54583,6 @@ export const evmNetworks = [
               decimals: 18,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/elis.webp",
-            },
-            {
-              symbol: "EUM",
-              coingeckoId: "elitium",
-              contractAddress: "0x6ab4a7d75b0a42b6bc83e852dab9e121f9c610aa",
-              decimals: 18,
-              isDefault: false,
-              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/elitium.webp",
             },
             {
               symbol: "ELK",
@@ -53823,6 +54631,30 @@ export const evmNetworks = [
               decimals: 9,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/elonium.webp",
+            },
+            {
+              symbol: "XMAS",
+              coingeckoId: "elon-xmas",
+              contractAddress: "0x5713c26280647adad2f25bb54376943ecaa9d8e3",
+              decimals: 9,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/elon-xmas.webp",
+            },
+            {
+              symbol: "ELO",
+              coingeckoId: "elosys",
+              contractAddress: "0x61b34a012646cd7357f58ee9c0160c6d0021fa41",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/elosys.webp",
+            },
+            {
+              symbol: "KEK",
+              coingeckoId: "el-risitas",
+              contractAddress: "0xc0200b1c6598a996a339196259ffdc30c1f44339",
+              decimals: 9,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/el-risitas.webp",
             },
             {
               symbol: "ELFI",
@@ -53943,6 +54775,14 @@ export const evmNetworks = [
               decimals: 18,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/encrypgen.webp",
+            },
+            {
+              symbol: "$ENCR",
+              coingeckoId: "encrypt",
+              contractAddress: "0x3a429a151ad985e678a834f9db057163181f58e8",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/encrypt.webp",
             },
             {
               symbol: "EDR",
@@ -54121,6 +54961,14 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/epik-protocol.webp",
             },
             {
+              symbol: "EPOCH",
+              coingeckoId: "epoch-island",
+              contractAddress: "0x97d0cfeb4fde54b430307c9482d6f79c761fe9b6",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/epoch-island.webp",
+            },
+            {
               symbol: "EQX",
               coingeckoId: "eqifi",
               contractAddress: "0xbd3de9a069648c84d27d74d701c9fa3253098b15",
@@ -54191,6 +55039,14 @@ export const evmNetworks = [
               decimals: 18,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/escrowed-illuvium-2.webp",
+            },
+            {
+              symbol: "esLBR",
+              coingeckoId: "escrowed-lbr",
+              contractAddress: "0x571042b7138ee957a96a6820fce79c48fe2da816",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/escrowed-lbr.webp",
             },
             {
               symbol: "ESG",
@@ -54287,6 +55143,14 @@ export const evmNetworks = [
               decimals: 18,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/eth-coin-mori-finance.webp",
+            },
+            {
+              symbol: "sUSDe",
+              coingeckoId: "ethena-staked-usde",
+              contractAddress: "0x9d39a5de30e57443bff2a8307a4256c8797a3497",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/ethena-staked-usde.webp",
             },
             {
               symbol: "USDe",
@@ -54553,6 +55417,14 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/euler.webp",
             },
             {
+              symbol: "EURK",
+              coingeckoId: "eurk",
+              contractAddress: "0xfa99e789aa0164a7eac475f3eda666be1d0669f2",
+              decimals: 6,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/eurk.webp",
+            },
+            {
               symbol: "EUROC",
               coingeckoId: "euro-coin",
               contractAddress: "0x1abaea1f7c830bd89acc67ec4af516284b1bc33c",
@@ -54655,14 +55527,6 @@ export const evmNetworks = [
               decimals: 18,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/everipedia.webp",
-            },
-            {
-              symbol: "EMARS",
-              coingeckoId: "evermars-2",
-              contractAddress: "0x5b5065a95842ca8d51274ba9adf57861d60e8e19",
-              decimals: 18,
-              isDefault: false,
-              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/evermars-2.webp",
             },
             {
               symbol: "EVERMOON",
@@ -55129,6 +55993,14 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/feyorra.webp",
             },
             {
+              symbol: "FI",
+              coingeckoId: "fideum",
+              contractAddress: "0x1294f4183763743c7c9519bec51773fb3acd78fd",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/fideum.webp",
+            },
+            {
               symbol: "FIDO",
               coingeckoId: "fido",
               contractAddress: "0x6b985d38b1fc891bb57bff59573626b1896d4aa1",
@@ -55545,6 +56417,14 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/flooring-protocol-microelemental.webp",
             },
             {
+              symbol: "μJeerGirl",
+              coingeckoId: "flooring-protocol-microjeergirl",
+              contractAddress: "0x755582d6db18003e67eccaa7090421a775280a36",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/flooring-protocol-microjeergirl.webp",
+            },
+            {
               symbol: "μLP",
               coingeckoId: "flooring-protocol-microlilpudgys",
               contractAddress: "0xedae06a2dbdd21038608adce58fd173afdba5add",
@@ -55623,6 +56503,14 @@ export const evmNetworks = [
               decimals: 18,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/flooring-protocol-microsappyseals.webp",
+            },
+            {
+              symbol: "μWOW",
+              coingeckoId: "flooring-protocol-microworldofwomen",
+              contractAddress: "0x63e28547f0997e8ab265b24b7e5df302f3498ff3",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/flooring-protocol-microworldofwomen.webp",
             },
             {
               symbol: "μy00t",
@@ -55777,6 +56665,14 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/flux-usdt.webp",
             },
             {
+              symbol: "FAC",
+              coingeckoId: "flying-avocado-cat",
+              contractAddress: "0x1a3a8cf347b2bf5890d3d6a1b981c4f4432c8661",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/flying-avocado-cat.webp",
+            },
+            {
               symbol: "FYP",
               coingeckoId: "flypme",
               contractAddress: "0x8f0921f30555624143d427b340b1156914882c10",
@@ -55871,6 +56767,14 @@ export const evmNetworks = [
               decimals: 18,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/foom.webp",
+            },
+            {
+              symbol: "foox",
+              coingeckoId: "foox-ordinals",
+              contractAddress: "0x20fcefa41045080764c48c2b9429e44c644e5dea",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/foox-ordinals.webp",
             },
             {
               symbol: "FRC",
@@ -56170,6 +57074,14 @@ export const evmNetworks = [
             },
             {
               symbol: "FWB",
+              coingeckoId: "friends-with-benefits-network",
+              contractAddress: "0x269877f972622d3c293fca595c65cf34b7f527ce",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/friends-with-benefits-network.webp",
+            },
+            {
+              symbol: "FWB",
               coingeckoId: "friends-with-benefits-pro",
               contractAddress: "0x35bd01fc9d6d5d81ca9e055db88dc49aa2c699a8",
               decimals: 18,
@@ -56375,14 +57287,6 @@ export const evmNetworks = [
               decimals: 9,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/fusionbot.webp",
-            },
-            {
-              symbol: "Future-AI",
-              coingeckoId: "future-ai",
-              contractAddress: "0x0ff534801e98a4976246d1f418e441783fc9aa15",
-              decimals: 18,
-              isDefault: false,
-              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/future-ai.webp",
             },
             {
               symbol: "FST",
@@ -56649,14 +57553,6 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/garbage.webp",
             },
             {
-              symbol: "GRDN",
-              coingeckoId: "garden",
-              contractAddress: "0xdc9a328a55a9241fe14abc03498d57124063665b",
-              decimals: 9,
-              isDefault: false,
-              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/garden.webp",
-            },
-            {
               symbol: "WGRLC",
               coingeckoId: "garlicoin",
               contractAddress: "0x58f7345b5295e43aa454911571f13be186655be9",
@@ -56687,6 +57583,14 @@ export const evmNetworks = [
               decimals: 18,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/gatenet.webp",
+            },
+            {
+              symbol: "MARS",
+              coingeckoId: "gateway-to-mars",
+              contractAddress: "0xc3d2b3e23855001508e460a6dbe9f9e3116201af",
+              decimals: 9,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/gateway-to-mars.webp",
             },
             {
               symbol: "GTH",
@@ -56799,6 +57703,14 @@ export const evmNetworks = [
               decimals: 18,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/gemie.webp",
+            },
+            {
+              symbol: "GEMINI",
+              coingeckoId: "gemini-ai",
+              contractAddress: "0xb954562066c71b3e6e7b2ac330b03c74c0dcd5ae",
+              decimals: 9,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/gemini-ai.webp",
             },
             {
               symbol: "GUSD",
@@ -56977,20 +57889,20 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/gm.svg",
             },
             {
-              symbol: "GHOUL",
-              coingeckoId: "ghoul-token",
-              contractAddress: "0x3bb86d867a9f3addf994cdadb210fa82f0d4157a",
-              decimals: 18,
-              isDefault: false,
-              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/ghoul-token.webp",
-            },
-            {
               symbol: "GHD",
               coingeckoId: "giftedhands",
               contractAddress: "0x3b544e6fcf6c8dce9d8b45a4fdf21c9b02f9fda9",
               decimals: 18,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/giftedhands.webp",
+            },
+            {
+              symbol: "GIFY",
+              coingeckoId: "gify-ai",
+              contractAddress: "0xf4d10729474adff518a0106cf82c616b3698a5c8",
+              decimals: 9,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/gify-ai.webp",
             },
             {
               symbol: "GTX",
@@ -57079,6 +57991,14 @@ export const evmNetworks = [
               decimals: 18,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/global-social-chain.webp",
+            },
+            {
+              symbol: "GTC",
+              coingeckoId: "global-trust-coin",
+              contractAddress: "0xe138fda441fc31b36171122397a8a11d6cd2c479",
+              decimals: 0,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/global-trust-coin.webp",
             },
             {
               symbol: "GDT",
@@ -57191,14 +58111,6 @@ export const evmNetworks = [
               decimals: 9,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/go-fu-k-yourself.webp",
-            },
-            {
-              symbol: "GOGO",
-              coingeckoId: "gogo-finance",
-              contractAddress: "0x9a96e767bfcce8e80370be00821ed5ba283d4a17",
-              decimals: 18,
-              isDefault: false,
-              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/gogo-finance.webp",
             },
             {
               symbol: "GOL",
@@ -57457,12 +58369,12 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/gowithmi.webp",
             },
             {
-              symbol: "GPX",
-              coingeckoId: "gpex",
-              contractAddress: "0x3e7804c51a70ba26e904c2e0ab440c5623a8a83f",
-              decimals: 8,
+              symbol: "GPTPlus",
+              coingeckoId: "gptplus",
+              contractAddress: "0xed9f6aa6532869576211fd6367e3c328810fbeb3",
+              decimals: 18,
               isDefault: false,
-              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/gpex.webp",
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/gptplus.webp",
             },
             {
               symbol: "GRACY",
@@ -57593,14 +58505,6 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/grizzly-bot.webp",
             },
             {
-              symbol: "G",
-              coingeckoId: "grn-grid",
-              contractAddress: "0xe1005bfbbc9a17d5d844c7a4371cbf6b2b387380",
-              decimals: 8,
-              isDefault: false,
-              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/grn-grid.webp",
-            },
-            {
               symbol: "GRO",
               coingeckoId: "gro-dao-token",
               contractAddress: "0x3ec8798b81485a254928b70cda1cf0a2bb0b74d7",
@@ -57655,6 +58559,14 @@ export const evmNetworks = [
               decimals: 18,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/grokdogex.webp",
+            },
+            {
+              symbol: "GROKGROW",
+              coingeckoId: "grokgrow",
+              contractAddress: "0x377de38159bf87111c1523055b4a8c3a1a971722",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/grokgrow.webp",
             },
             {
               symbol: "GROKX",
@@ -57935,14 +58847,6 @@ export const evmNetworks = [
               decimals: 18,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/hamsters.webp",
-            },
-            {
-              symbol: "HAM",
-              coingeckoId: "ham-the-astrochimp",
-              contractAddress: "0x00000000bd56856065c00b1ad1b5cdefbf32ba22",
-              decimals: 18,
-              isDefault: false,
-              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/ham-the-astrochimp.webp",
             },
             {
               symbol: "HAN",
@@ -58281,6 +59185,22 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/hello-labs.webp",
             },
             {
+              symbol: "HEMULE",
+              coingeckoId: "hemule",
+              contractAddress: "0xeaa63125dd63f10874f99cdbbb18410e7fc79dd3",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/hemule.webp",
+            },
+            {
+              symbol: "HERA",
+              coingeckoId: "hera-finance",
+              contractAddress: "0xa2c2c937333165d4c5f2dc5f31a43e1239fecfeb",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/hera-finance.webp",
+            },
+            {
               symbol: "HERB",
               coingeckoId: "herbalist-token",
               contractAddress: "0x04a020325024f130988782bd5276e53595e8d16e",
@@ -58327,6 +59247,14 @@ export const evmNetworks = [
               decimals: 18,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/herocoin.webp",
+            },
+            {
+              symbol: "MAVIA",
+              coingeckoId: "heroes-of-mavia",
+              contractAddress: "0x24fcfc492c1393274b6bcd568ac9e225bec93584",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/heroes-of-mavia.webp",
             },
             {
               symbol: "HEX",
@@ -58463,6 +59391,14 @@ export const evmNetworks = [
               decimals: 18,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/higher-imo.webp",
+            },
+            {
+              symbol: "NOON",
+              coingeckoId: "highnoon",
+              contractAddress: "0xfd20e1b78c353877a25274c85fb5566277e5f60e",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/highnoon.webp",
             },
             {
               symbol: "HIGH",
@@ -58889,12 +59825,12 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/hord-heth.webp",
             },
             {
-              symbol: "HTB",
-              coingeckoId: "hotbit-token",
-              contractAddress: "0x6be61833fc4381990e82d7d4a9f4c9b3f67ea941",
+              symbol: "HRZN",
+              coingeckoId: "horizon-3",
+              contractAddress: "0x13c4b558f6663329c13c838cc0b5b796f7fc0531",
               decimals: 18,
               isDefault: false,
-              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/hotbit-token.webp",
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/horizon-3.webp",
             },
             {
               symbol: "HOTCROSS",
@@ -59225,12 +60161,12 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/hzm-coin.webp",
             },
             {
-              symbol: "IBY",
-              coingeckoId: "ibetyou",
-              contractAddress: "0x6a68de599e8e0b1856e322ce5bd11c5c3c79712b",
+              symbol: "ICE",
+              coingeckoId: "ice-net",
+              contractAddress: "0xdc7da87115d4464e8aac99920a533d401bf72a50",
               decimals: 18,
               isDefault: false,
-              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/ibetyou.webp",
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/ice-net.webp",
             },
             {
               symbol: "ICE",
@@ -59353,14 +60289,6 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/idexo-token.webp",
             },
             {
-              symbol: "IDK",
-              coingeckoId: "idk",
-              contractAddress: "0x61fd1c62551850d0c04c76fce614cbced0094498",
-              decimals: 8,
-              isDefault: false,
-              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/idk.webp",
-            },
-            {
               symbol: "IDLE",
               coingeckoId: "idle",
               contractAddress: "0x875773784af8135ea0ef43b5a374aad105c5d39e",
@@ -59463,14 +60391,6 @@ export const evmNetworks = [
               decimals: 18,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/ifarm.webp",
-            },
-            {
-              symbol: "IGG",
-              coingeckoId: "ig-gold",
-              contractAddress: "0x8ffe40a3d0f80c0ce6b203d5cdc1a6a86d9acaea",
-              decimals: 6,
-              isDefault: false,
-              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/ig-gold.webp",
             },
             {
               symbol: "IGNT",
@@ -59713,6 +60633,14 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/innitforthetech.webp",
             },
             {
+              symbol: "$INNOVA",
+              coingeckoId: "innova-defi",
+              contractAddress: "0xca9d8ef4ba15ae66347b3d22afe2970b89980f88",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/innova-defi.webp",
+            },
+            {
               symbol: "INNBC",
               coingeckoId: "innovative-bioresearch",
               contractAddress: "0xb67718b98d52318240c52e71a898335da4a28c42",
@@ -59865,6 +60793,14 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/intelligence-on-chain.webp",
             },
             {
+              symbol: "ITX",
+              coingeckoId: "intellix",
+              contractAddress: "0x23d894fb4a0f551f2f923fc85e09819d1f3894b2",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/intellix.webp",
+            },
+            {
               symbol: "ibETH",
               coingeckoId: "interest-bearing-eth",
               contractAddress: "0x67b66c99d3eb37fa76aa3ed1ff33e8e39f0b9c7a",
@@ -60001,6 +60937,14 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/inverse-finance.webp",
             },
             {
+              symbol: "ICG",
+              coingeckoId: "invest-club-global",
+              contractAddress: "0x9f9643209dcce8d7399d7bf932354768069ebc64",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/invest-club-global.webp",
+            },
+            {
               symbol: "INVI",
               coingeckoId: "invi-token",
               contractAddress: "0x356a5160f2b34bc8d88fb084745465ebbbed0174",
@@ -60079,6 +61023,14 @@ export const evmNetworks = [
               decimals: 18,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/iron-bank-euro.webp",
+            },
+            {
+              symbol: "SHK",
+              coingeckoId: "ishook",
+              contractAddress: "0xebe4a49df7885d015329c919bf43e6460a858f1e",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/ishook.webp",
             },
             {
               symbol: "ISIKC",
@@ -60169,6 +61121,14 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/jable.webp",
             },
             {
+              symbol: "JBOT",
+              coingeckoId: "jackbot",
+              contractAddress: "0x3a97e00b48d56bd5e0502e1a2a8c036a040e1b99",
+              decimals: 9,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/jackbot.webp",
+            },
+            {
               symbol: "JACK",
               coingeckoId: "jack-token",
               contractAddress: "0x4e12eb8e506ccd1427f6b8f7faa3e88fb698eb28",
@@ -60199,14 +61159,6 @@ export const evmNetworks = [
               decimals: 18,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/jared-from-subway.webp",
-            },
-            {
-              symbol: "JAI",
-              coingeckoId: "jarvis-ai",
-              contractAddress: "0x5f3b3c37f47d8532836c800f75e7f262623aa3bb",
-              decimals: 18,
-              isDefault: false,
-              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/jarvis-ai.webp",
             },
             {
               symbol: "JRT",
@@ -60431,6 +61383,14 @@ export const evmNetworks = [
               decimals: 18,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/journart.webp",
+            },
+            {
+              symbol: "JRNY",
+              coingeckoId: "journey-ai",
+              contractAddress: "0x94dd57da120c7c564d9aa438773068705e828781",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/journey-ai.webp",
             },
             {
               symbol: "JOVJOU",
@@ -60689,6 +61649,14 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/karma-dao.webp",
             },
             {
+              symbol: "KMN",
+              coingeckoId: "kaspamining",
+              contractAddress: "0xbded8a4dc74a940eab68703167db89b1712b68ea",
+              decimals: 9,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/kaspamining.webp",
+            },
+            {
               symbol: "KTLYO",
               coingeckoId: "katalyo",
               contractAddress: "0x24e3794605c84e580eea4972738d633e8a7127c8",
@@ -60793,14 +61761,6 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/kekcoin-eth.webp",
             },
             {
-              symbol: "KEK",
-              coingeckoId: "kek-guru",
-              contractAddress: "0x1353575d76444a11730d2f286e6303990eb1e357",
-              decimals: 18,
-              isDefault: false,
-              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/kek-guru.webp",
-            },
-            {
               symbol: "KEKO",
               coingeckoId: "keko",
               contractAddress: "0x2c7f442aab99d5e18cfae2291c507c0b5f3c1eb5",
@@ -60809,12 +61769,12 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/keko.webp",
             },
             {
-              symbol: "Kekya",
-              coingeckoId: "kekya",
-              contractAddress: "0xc983c1bd8393dd5c630a3d6c4fe9e5c92e582328",
+              symbol: "rsETH",
+              coingeckoId: "kelp-dao-restaked-eth",
+              contractAddress: "0xa1290d69c65a6fe4df752f95823fae25cb99e5a7",
               decimals: 18,
               isDefault: false,
-              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/kekya.webp",
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/kelp-dao-restaked-eth.webp",
             },
             {
               symbol: "KEL",
@@ -61073,6 +62033,14 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/knowyourdev.webp",
             },
             {
+              symbol: "KOI",
+              coingeckoId: "koi-2",
+              contractAddress: "0xbdd8a1ef48415da84f255d2f11ab29221d4df58a",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/koi-2.webp",
+            },
+            {
               symbol: "KOK",
               coingeckoId: "kok",
               contractAddress: "0x9b9647431632af44be02ddd22477ed94d14aacaa",
@@ -61129,14 +62097,6 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/konomi-network.webp",
             },
             {
-              symbol: "KEES",
-              coingeckoId: "korea-entertainment-education-shopping",
-              contractAddress: "0xfcc63e6459936216b7b887f6da5fcd90c0c62b7c",
-              decimals: 18,
-              isDefault: false,
-              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/korea-entertainment-education-shopping.webp",
-            },
-            {
               symbol: "KTO",
               coingeckoId: "kounotori",
               contractAddress: "0x616ef40d55c0d2c506f4d6873bda8090b79bf8fc",
@@ -61185,14 +62145,6 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/kryll.webp",
             },
             {
-              symbol: "SEILOR",
-              coingeckoId: "kryptonite",
-              contractAddress: "0x3e613d7f3ceb1f27dd22a44f35343dd234c51262",
-              decimals: 18,
-              isDefault: false,
-              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/kryptonite.webp",
-            },
-            {
               symbol: "KGC",
               coingeckoId: "krypton-token",
               contractAddress: "0xa8262eb913fccea4c3f77fc95b8b4043b384cfbb",
@@ -61207,6 +62159,14 @@ export const evmNetworks = [
               decimals: 18,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/kryxivia-game.webp",
+            },
+            {
+              symbol: "KRX",
+              coingeckoId: "kryza-exchange",
+              contractAddress: "0x93ad9b819c88d98b4c9641470a96e24769ae7922",
+              decimals: 9,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/kryza-exchange.webp",
             },
             {
               symbol: "KST",
@@ -61561,14 +62521,6 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/legacy-ichi.webp",
             },
             {
-              symbol: "MORE",
-              coingeckoId: "legends-room",
-              contractAddress: "0x305de070488c8469dfac957226c9c900c4bfba22",
-              decimals: 8,
-              isDefault: false,
-              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/legends-room.webp",
-            },
-            {
               symbol: "LM",
               coingeckoId: "leisuremeta",
               contractAddress: "0xc064f4f215b6a1e4e7f39bd8530c4de0fc43ee9d",
@@ -61591,6 +62543,14 @@ export const evmNetworks = [
               decimals: 18,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/lemond.webp",
+            },
+            {
+              symbol: "LEMON",
+              coingeckoId: "lemon-terminal",
+              contractAddress: "0x0e13914f4fe838e96346ce42f588193eb17d92b6",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/lemon-terminal.webp",
             },
             {
               symbol: "LEXE",
@@ -61655,14 +62615,6 @@ export const evmNetworks = [
               decimals: 18,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/leveraged-reth-staking-yield.webp",
-            },
-            {
-              symbol: "LEVX",
-              coingeckoId: "leverage-protocol",
-              contractAddress: "0x86f0cdb38a853420be4dbf6a3a9a3fe0756bc701",
-              decimals: 9,
-              isDefault: false,
-              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/leverage-protocol.webp",
             },
             {
               symbol: "L2",
@@ -62291,7 +63243,7 @@ export const evmNetworks = [
             {
               symbol: "888",
               coingeckoId: "lucky8",
-              contractAddress: "0x8880111018c364912dbe5ee61d98942647680888",
+              contractAddress: "0x5e72ad4bf50c952b11a63b6769d02bb486a9a897",
               decimals: 18,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/lucky8.webp",
@@ -62913,6 +63865,14 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/marketviz.webp",
             },
             {
+              symbol: "MARKS",
+              coingeckoId: "marksman",
+              contractAddress: "0x0a8f4c4f23d72857745e26695dcd8dedf8e349b9",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/marksman.webp",
+            },
+            {
               symbol: "POND",
               coingeckoId: "marlin",
               contractAddress: "0x57b946008913b82e4df85f501cbaed910e58d26c",
@@ -62993,6 +63953,14 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/massive-protocol.webp",
             },
             {
+              symbol: "MASS",
+              coingeckoId: "mass-protocol",
+              contractAddress: "0xa52b7ea0365310ca87ab73aef4f2f75c9a999af3",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/mass-protocol.webp",
+            },
+            {
               symbol: "MVL",
               coingeckoId: "mass-vehicle-ledger",
               contractAddress: "0xa849eaae994fb86afa73382e9bd88c2b6b18dc71",
@@ -63023,6 +63991,14 @@ export const evmNetworks = [
               decimals: 18,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/master-usd.webp",
+            },
+            {
+              symbol: "mesLBR",
+              coingeckoId: "match-finance-eslbr",
+              contractAddress: "0x0af0e83d064f160376303ac67dd9a7971af88d4c",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/match-finance-eslbr.webp",
             },
             {
               symbol: "MTRM",
@@ -63321,14 +64297,6 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/medicalchain.webp",
             },
             {
-              symbol: "MTC",
-              coingeckoId: "medical-token-currency",
-              contractAddress: "0x905e337c6c8645263d3521205aa37bf4d034e745",
-              decimals: 18,
-              isDefault: false,
-              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/medical-token-currency.webp",
-            },
-            {
               symbol: "MVEDA",
               coingeckoId: "medicalveda",
               contractAddress: "0xcbe7142f5c16755d8683ba329efa1abf7b54482d",
@@ -63487,6 +64455,22 @@ export const evmNetworks = [
               decimals: 18,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/membot.webp",
+            },
+            {
+              symbol: "MEMEAI",
+              coingeckoId: "meme-ai-coin",
+              contractAddress: "0x695d38eb4e57e0f137e36df7c1f0f2635981246b",
+              decimals: 9,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/meme-ai-coin.webp",
+            },
+            {
+              symbol: "MMA",
+              coingeckoId: "meme-alliance",
+              contractAddress: "0x9b3a8159e119eb09822115ae08ee1526849e1116",
+              decimals: 9,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/meme-alliance.webp",
             },
             {
               symbol: "MEM",
@@ -63817,6 +64801,14 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/meta-masters-guild.webp",
             },
             {
+              symbol: "metameme",
+              coingeckoId: "met-a-meta-metameme",
+              contractAddress: "0x23a2164d482fd2fec9c2d0b66528d42fee7b8817",
+              decimals: 9,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/met-a-meta-metameme.webp",
+            },
+            {
               symbol: "MMAI",
               coingeckoId: "metamonkeyai",
               contractAddress: "0xaa0c5b3567fd1bac8a2a11eb16c3f81a49eea90f",
@@ -63873,14 +64865,6 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/metapolitans.webp",
             },
             {
-              symbol: "MTRA",
-              coingeckoId: "metarare",
-              contractAddress: "0xc62def1701309bb76e6b39b6ab8b5fac910a3c87",
-              decimals: 18,
-              isDefault: false,
-              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/metarare.webp",
-            },
-            {
               symbol: "RESET",
               coingeckoId: "metareset",
               contractAddress: "0x30df7d7ee52c1b03cd009e656f00ab875adceed2",
@@ -63921,6 +64905,14 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/metavisa.webp",
             },
             {
+              symbol: "MZERO",
+              coingeckoId: "metazero",
+              contractAddress: "0x328a268b191ef593b72498a9e8a481c086eb21be",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/metazero.webp",
+            },
+            {
               symbol: "MZM",
               coingeckoId: "metazoomee",
               contractAddress: "0x61b57bdc01e3072fab3e9e2f3c7b88d482734e05",
@@ -63935,14 +64927,6 @@ export const evmNetworks = [
               decimals: 18,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/meter-governance-mapped-by-meter-io.webp",
-            },
-            {
-              symbol: "MTS",
-              coingeckoId: "metis",
-              contractAddress: "0xa9598333b99d14d90bc81cad8af82c4c70625e75",
-              decimals: 18,
-              isDefault: false,
-              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/metis.webp",
             },
             {
               symbol: "Metis",
@@ -63969,12 +64953,28 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/metropoly.webp",
             },
             {
+              symbol: "MXH",
+              coingeckoId: "metroxynth",
+              contractAddress: "0x95640a134721475bc78594c8ea66c0182c7b9a50",
+              decimals: 9,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/metroxynth.webp",
+            },
+            {
               symbol: "MTLX",
               coingeckoId: "mettalex",
               contractAddress: "0x2e1e15c44ffe4df6a0cb7371cd00d5028e571d14",
               decimals: 18,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/mettalex.webp",
+            },
+            {
+              symbol: "MAI",
+              coingeckoId: "mevai",
+              contractAddress: "0x7658b8cd4719080ad377dfe28dfc19c761a3cb75",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/unknown.svg",
             },
             {
               symbol: "MEV",
@@ -64185,14 +65185,6 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/mind-language.webp",
             },
             {
-              symbol: "MIN",
-              coingeckoId: "mindol",
-              contractAddress: "0x5d64d850c8368008afb39224e92ad0dceff3cf38",
-              decimals: 18,
-              isDefault: false,
-              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/mindol.webp",
-            },
-            {
               symbol: "MINDS",
               coingeckoId: "minds",
               contractAddress: "0xb26631c6dda06ad89b93c71400d25692de89c068",
@@ -64281,12 +65273,12 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/misbloc.webp",
             },
             {
-              symbol: "HELIOS",
-              coingeckoId: "mission-helios",
-              contractAddress: "0xc6d1f1d5a46de07e73091f1c8793293b203f01a1",
+              symbol: "MMars",
+              coingeckoId: "missionmars",
+              contractAddress: "0xc30769d445d1cbbc5f85fcdb4294b827bd3e7dda",
               decimals: 18,
               isDefault: false,
-              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/mission-helios.webp",
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/missionmars.webp",
             },
             {
               symbol: "MITH",
@@ -64489,6 +65481,14 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/molecules-of-korolchuk-ip-nft.webp",
             },
             {
+              symbol: "MOLLY",
+              coingeckoId: "molly-ai",
+              contractAddress: "0x6a6b457becae7ef1cf9f22510d136c4aac0fc6d2",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/molly-ai.webp",
+            },
+            {
               symbol: "MOMO",
               coingeckoId: "momo",
               contractAddress: "0xe4d0941ad4ff744948704f7532dc00e01f33ed4d",
@@ -64551,6 +65551,14 @@ export const evmNetworks = [
               decimals: 5,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/monetha.webp",
+            },
+            {
+              symbol: "Mark",
+              coingeckoId: "moneyark",
+              contractAddress: "0xaf1eeb83c364ad9ffeb5f97f223c1705d4810033",
+              decimals: 9,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/moneyark.webp",
             },
             {
               symbol: "BiPS",
@@ -64687,6 +65695,14 @@ export const evmNetworks = [
               decimals: 18,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/monte.webp",
+            },
+            {
+              symbol: "MLH",
+              coingeckoId: "moolahverse",
+              contractAddress: "0xdf87270e04bc5ac140e93571d0dd0c6f4a058b41",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/moolahverse.webp",
             },
             {
               symbol: "MBOT",
@@ -64905,9 +65921,9 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/mr-potato.webp",
             },
             {
-              symbol: "MRSPEPE.CO",
+              symbol: "MRSPEPE",
               coingeckoId: "mrspepe",
-              contractAddress: "0xed66954f85cc9e2eaa85f74df39e1aff9b4ceeba",
+              contractAddress: "0x9870fb2a93fe3c1ad2fc585dba873e5cb77f3e4c",
               decimals: 18,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/mrspepe.webp",
@@ -65135,14 +66151,6 @@ export const evmNetworks = [
               decimals: 18,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/mycelium.webp",
-            },
-            {
-              symbol: "MYCE",
-              coingeckoId: "my-ceremonial-event",
-              contractAddress: "0xe9966c1184f8552fcb16f65addba9dd08fe8f4ea",
-              decimals: 18,
-              isDefault: false,
-              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/my-ceremonial-event.webp",
             },
             {
               symbol: "DPET",
@@ -65439,6 +66447,14 @@ export const evmNetworks = [
               decimals: 9,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/network-spirituality.webp",
+            },
+            {
+              symbol: "NEURAL",
+              coingeckoId: "neuralbot",
+              contractAddress: "0xf2041be4ea84599818799eed882389a8a30d2226",
+              decimals: 9,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/neuralbot.webp",
             },
             {
               symbol: "NeRF",
@@ -65825,6 +66841,22 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/noa-play.webp",
             },
             {
+              symbol: "SCARCE",
+              coingeckoId: "no-decimal",
+              contractAddress: "0x8b4d316e40ac4baf08957963210c6cff683a152b",
+              decimals: 0,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/no-decimal.webp",
+            },
+            {
+              symbol: "NGS",
+              coingeckoId: "nogas",
+              contractAddress: "0x93999d3fcab15cc052cf96b739580fc11e015944",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/nogas.webp",
+            },
+            {
               symbol: "NOIA",
               coingeckoId: "noia-network",
               contractAddress: "0xa8c8cfb141a3bb59fea1e2ea6b79b5ecbcd7b6ca",
@@ -65887,6 +66919,14 @@ export const evmNetworks = [
               decimals: 18,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/not-financial-advice.webp",
+            },
+            {
+              symbol: "NOTHING",
+              coingeckoId: "nothing-2",
+              contractAddress: "0x7ab7d54f8cb054141142f04ba0b3d41ac4c4d61c",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/nothing-2.webp",
             },
             {
               symbol: "thing",
@@ -66393,6 +67433,14 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/omnibotx.webp",
             },
             {
+              symbol: "OMNI",
+              coingeckoId: "omnicat",
+              contractAddress: "0x9e20461bc2c4c980f62f1b279d71734207a6a356",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/omnicat.webp",
+            },
+            {
               symbol: "OSEA",
               coingeckoId: "omnisea",
               contractAddress: "0xc72633f995e98ac3bb8a89e6a9c4af335c3d6e44",
@@ -66689,6 +67737,14 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/opium.webp",
             },
             {
+              symbol: "OPSEC",
+              coingeckoId: "opsec",
+              contractAddress: "0x6a7eff1e2c355ad6eb91bebb5ded49257f3fed98",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/opsec.webp",
+            },
+            {
               symbol: "OPCH",
               coingeckoId: "opticash",
               contractAddress: "0x4d4d883f920f7c0c36a1be71a02aa0cde2aa22d1",
@@ -66745,6 +67801,14 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/oraichain-token.webp",
             },
             {
+              symbol: "ORBOT",
+              coingeckoId: "orange-bot",
+              contractAddress: "0x4dbc96275a78de1bf92facb2c165c55de62adab1",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/orange-bot.webp",
+            },
+            {
               symbol: "ORAO",
               coingeckoId: "orao-network",
               contractAddress: "0xee1cea7665ba7aa97e982edeaecb26b59a04d035",
@@ -66767,6 +67831,14 @@ export const evmNetworks = [
               decimals: 18,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/orbit-chain.webp",
+            },
+            {
+              symbol: "ORBT",
+              coingeckoId: "orbitt-pro",
+              contractAddress: "0x6fe2506d1ddd77c43a3eaf4c4e0f7aeb14f26765",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/orbitt-pro.webp",
             },
             {
               symbol: "ORBR",
@@ -66809,12 +67881,36 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/orchid-protocol.webp",
             },
             {
+              symbol: "wBRGE",
+              coingeckoId: "ordbridge",
+              contractAddress: "0x6602e9319f2c5ec0ba31ffcdc4301d7ef03b709e",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/ordbridge.webp",
+            },
+            {
               symbol: "ORDIBOT",
               coingeckoId: "ordibot",
               contractAddress: "0x0c7b199ac2bca0dba8d1785480648f0318b9a7b8",
               decimals: 9,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/ordibot.webp",
+            },
+            {
+              symbol: "OBTC",
+              coingeckoId: "ordinal-bitcoin",
+              contractAddress: "0xbfba57800bce200915499078289299c86af4a379",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/ordinal-bitcoin.webp",
+            },
+            {
+              symbol: "ORDIBRIDGE",
+              coingeckoId: "ordinal-bridge",
+              contractAddress: "0xd3843c6be03520f45871874375d618b3c7923019",
+              decimals: 9,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/ordinal-bridge.webp",
             },
             {
               symbol: "oBTC",
@@ -66831,6 +67927,14 @@ export const evmNetworks = [
               decimals: 18,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/ordinal-doge.webp",
+            },
+            {
+              symbol: "OrdiFi",
+              coingeckoId: "ordinalsfi",
+              contractAddress: "0x57ca1f39b0757b8610617e90fa9b2980ccebfece",
+              decimals: 9,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/ordinalsfi.webp",
             },
             {
               symbol: "OFI",
@@ -66863,6 +67967,14 @@ export const evmNetworks = [
               decimals: 18,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/ordinex.webp",
+            },
+            {
+              symbol: "ORDS",
+              coingeckoId: "ordiswap-token",
+              contractAddress: "0x8ab2ff0116a279a99950c66a12298962d152b83c",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/ordiswap-token.webp",
             },
             {
               symbol: "OZK",
@@ -67121,6 +68233,14 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/paladin.webp",
             },
             {
+              symbol: "PALAI",
+              coingeckoId: "paladinai",
+              contractAddress: "0x3cb48aeb3d1abadc23d2d8a6894b3a68338381c2",
+              decimals: 9,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/paladinai.webp",
+            },
+            {
               symbol: "PLT",
               coingeckoId: "palette",
               contractAddress: "0x0944d5848bd9f60a34ba92aea300d4286696eb76",
@@ -67131,7 +68251,7 @@ export const evmNetworks = [
             {
               symbol: "PALM",
               coingeckoId: "palm-ai",
-              contractAddress: "0xa0a2e18784633eb47dbafe7c36c4594b3edaaef6",
+              contractAddress: "0xf1df7305e4bab3885cab5b1e4dfc338452a67891",
               decimals: 9,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/palm-ai.webp",
@@ -67337,14 +68457,6 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/patientory.webp",
             },
             {
-              symbol: "Pat",
-              coingeckoId: "patrick",
-              contractAddress: "0xdd78b3e430361560a70b9cbb7d98d961f0428b61",
-              decimals: 18,
-              isDefault: false,
-              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/patrick.webp",
-            },
-            {
               symbol: "PAW",
               coingeckoId: "paw-2",
               contractAddress: "0x419777d3e39aa9b00405724eace5ea57620c9062",
@@ -67489,12 +68601,28 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/peace-coin.webp",
             },
             {
+              symbol: "PCH",
+              coingeckoId: "peach-2",
+              contractAddress: "0xe1cad79759243934db8e36c605261f37f9b141bd",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/peach-2.webp",
+            },
+            {
               symbol: "NUX",
               coingeckoId: "peanut",
               contractAddress: "0x89bd2e7e388fab44ae88bef4e1ad12b4f1e0911c",
               decimals: 18,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/peanut.webp",
+            },
+            {
+              symbol: "PEAS",
+              coingeckoId: "peapods-finance",
+              contractAddress: "0x02f92800f57bcd74066f5709f1daa1a4302df875",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/peapods-finance.webp",
             },
             {
               symbol: "PEAR",
@@ -67623,14 +68751,6 @@ export const evmNetworks = [
               decimals: 18,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/pepecoin-2.webp",
-            },
-            {
-              symbol: " PEPECOLA",
-              coingeckoId: "pepecola",
-              contractAddress: "0x55fb228730ed971269ebf284c7500d5ff572a141",
-              decimals: 9,
-              isDefault: false,
-              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/pepecola.webp",
             },
             {
               symbol: "PPDEX",
@@ -67783,6 +68903,14 @@ export const evmNetworks = [
               decimals: 18,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/pepe-token.webp",
+            },
+            {
+              symbol: "CUTE",
+              coingeckoId: "pepe-uwu",
+              contractAddress: "0x2cb5d9fd89d48c516f11904117c57e3934f39524",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/pepe-uwu.webp",
             },
             {
               symbol: "PEPEXL",
@@ -68209,14 +69337,6 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/planet-token.webp",
             },
             {
-              symbol: "PLQ",
-              coingeckoId: "planq",
-              contractAddress: "0xd23ed8ca350ce2631f7ecdc5e6bf80d0a1debb7b",
-              decimals: 18,
-              isDefault: false,
-              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/planq.webp",
-            },
-            {
               symbol: "PPAY",
               coingeckoId: "plasma-finance",
               contractAddress: "0x054d64b73d3d8a21af3d764efd76bcaa774f3bb2",
@@ -68399,6 +69519,14 @@ export const evmNetworks = [
               decimals: 18,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/pointpay.webp",
+            },
+            {
+              symbol: "POINTS",
+              coingeckoId: "points",
+              contractAddress: "0xd7c1eb0fe4a30d3b2a846c04aa6300888f087a5f",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/points.webp",
             },
             {
               symbol: "PKN",
@@ -68655,14 +69783,6 @@ export const evmNetworks = [
               decimals: 18,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/poolz-finance.webp",
-            },
-            {
-              symbol: "POOPE",
-              coingeckoId: "poope",
-              contractAddress: "0x2dd7144b701bd66bc12ec17f1afaad409f0e32cf",
-              decimals: 18,
-              isDefault: false,
-              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/poope.webp",
             },
             {
               symbol: "PP",
@@ -69241,6 +70361,14 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/publish.webp",
             },
             {
+              symbol: "PLX",
+              coingeckoId: "pullix",
+              contractAddress: "0x1cc7047e15825f639e0752eb1b89e4225f5327f2",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/pullix.webp",
+            },
+            {
               symbol: "PLSB",
               coingeckoId: "pulsebitcoin",
               contractAddress: "0x5ee84583f67d5ecea5420dbb42b462896e7f8d06",
@@ -69361,12 +70489,28 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/puriever.webp",
             },
             {
+              symbol: "PAI",
+              coingeckoId: "purple-ai",
+              contractAddress: "0xa0cc4428fbb652c396f28dce8868b8743742a71c",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/purple-ai.webp",
+            },
+            {
               symbol: "PUSd",
               coingeckoId: "pusd-2",
               contractAddress: "0x466a756e9a7401b5e2444a3fcb3c2c12fbea0a54",
               decimals: 18,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/pusd-2.webp",
+            },
+            {
+              symbol: "Pushd",
+              coingeckoId: "pushd",
+              contractAddress: "0xe084d3069a9b6d1b2d09d21ffad4a03d1b6496da",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/pushd.webp",
             },
             {
               symbol: "PUSSY",
@@ -69561,14 +70705,6 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/quantstamp.webp",
             },
             {
-              symbol: "QUA",
-              coingeckoId: "quarashi",
-              contractAddress: "0xd35c06a2781f648c75290976ecf71e71582188b7",
-              decimals: 18,
-              isDefault: false,
-              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/quarashi.webp",
-            },
-            {
               symbol: "QKC",
               coingeckoId: "quark-chain",
               contractAddress: "0xea26c4ac16d4a5a106820bc8aee85fd0b7b2b664",
@@ -69647,6 +70783,14 @@ export const evmNetworks = [
               decimals: 8,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/r34p.webp",
+            },
+            {
+              symbol: "Rait",
+              coingeckoId: "rabbit-games",
+              contractAddress: "0x273b8e7adddcb4de101416300fcd3688c0612a27",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/rabbit-games.webp",
             },
             {
               symbol: "RABBITS",
@@ -69809,6 +70953,14 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/rainicorn.webp",
             },
             {
+              symbol: "RST",
+              coingeckoId: "raini-studios-token",
+              contractAddress: "0xbe03e60757f21f4b6fc8f16676ad9d5b1002e512",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/raini-studios-token.webp",
+            },
+            {
               symbol: "RAIN",
               coingeckoId: "rainmaker-games",
               contractAddress: "0x71fc1f555a39e0b698653ab0b475488ec3c34d57",
@@ -69839,6 +70991,14 @@ export const evmNetworks = [
               decimals: 18,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/rake-casino.webp",
+            },
+            {
+              symbol: "RAKE",
+              coingeckoId: "rake-com",
+              contractAddress: "0x6553565eac5daa9bfc5e2892b36291634c9b2ad6",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/rake-com.webp",
             },
             {
               symbol: "RAK",
@@ -69991,6 +71151,14 @@ export const evmNetworks = [
               decimals: 18,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/rbx-token.webp",
+            },
+            {
+              symbol: "$Reach",
+              coingeckoId: "reach",
+              contractAddress: "0x8b12bd54ca9b2311960057c8f3c88013e79316e3",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/reach.webp",
             },
             {
               symbol: "RKR",
@@ -70151,6 +71319,14 @@ export const evmNetworks = [
               decimals: 8,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/redneckmountaindew.webp",
+            },
+            {
+              symbol: "RPILL",
+              coingeckoId: "red-pill-2",
+              contractAddress: "0xc6c9448a86882d73164a984fa52285ab51c823bc",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/red-pill-2.webp",
             },
             {
               symbol: "RED",
@@ -70337,6 +71513,14 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/rentberry.webp",
             },
             {
+              symbol: "RNB",
+              coingeckoId: "rentible",
+              contractAddress: "0x20a62aca58526836165ca53fe67dd884288c8abf",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/rentible.webp",
+            },
+            {
               symbol: "BART",
               coingeckoId: "reptilianzuckerbidenbartcoin",
               contractAddress: "0xa89b728708be04f57c7a33c6f790b6f077298e26",
@@ -70407,6 +71591,14 @@ export const evmNetworks = [
               decimals: 18,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/resource-protocol.webp",
+            },
+            {
+              symbol: "RSTK",
+              coingeckoId: "restake-finance",
+              contractAddress: "0x12ef10a4fc6e1ea44b4ca9508760ff51c647bb71",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/restake-finance.webp",
             },
             {
               symbol: "rETH",
@@ -70641,6 +71833,14 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/rizz.webp",
             },
             {
+              symbol: "roar",
+              coingeckoId: "roaring-kitty",
+              contractAddress: "0x569d0e52c3dbe95983bcc2434cb9f69d905be919",
+              decimals: 9,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/roaring-kitty.webp",
+            },
+            {
               symbol: "jim",
               coingeckoId: "roasthimjim",
               contractAddress: "0xd807f7e2818db8eda0d28b5be74866338eaedb86",
@@ -70849,6 +72049,14 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/royal-smart-future-token.webp",
             },
             {
+              symbol: "RPGMAI",
+              coingeckoId: "rpg-maker-ai",
+              contractAddress: "0x96362879529c15c484eabc861c435940e7af22bb",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/rpg-maker-ai.webp",
+            },
+            {
               symbol: "RSS3",
               coingeckoId: "rss3",
               contractAddress: "0xc98d64da73a6616c42117b582e832812e7b8d57f",
@@ -71017,6 +72225,22 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/saffron-finance.webp",
             },
             {
+              symbol: "FREECZ",
+              coingeckoId: "safu-crypto-cz",
+              contractAddress: "0x80286b475969e032bdfb85639fed4d4f30ea9526",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/safu-crypto-cz.webp",
+            },
+            {
+              symbol: "SFD",
+              coingeckoId: "safudex",
+              contractAddress: "0x39e02ba00b07c82b23c1c1b470e607477bb60fc2",
+              decimals: 9,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/safudex.webp",
+            },
+            {
               symbol: "DAI",
               coingeckoId: "sai",
               contractAddress: "0x89d24a6b4ccb1b6faa2625fe562bdd9a23260359",
@@ -71047,6 +72271,14 @@ export const evmNetworks = [
               decimals: 18,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/saintbot.webp",
+            },
+            {
+              symbol: "STC",
+              coingeckoId: "saitachain-coin-2",
+              contractAddress: "0x19ae49b9f38dd836317363839a5f6bfbfa7e319a",
+              decimals: 9,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/saitachain-coin-2.webp",
             },
             {
               symbol: "SAITAMA",
@@ -71257,14 +72489,6 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/scaleswap-token.webp",
             },
             {
-              symbol: "SCAM",
-              coingeckoId: "scam-coin",
-              contractAddress: "0x766a824314bd1d9fa27c8461754c276772bc666a",
-              decimals: 18,
-              isDefault: false,
-              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/scam-coin.webp",
-            },
-            {
               symbol: "SCM",
               coingeckoId: "scamfari",
               contractAddress: "0x8353b92201f19b4812eee32efd325f7ede123718",
@@ -71305,9 +72529,9 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/scat.webp",
             },
             {
-              symbol: "Kitty Dinger",
+              symbol: "Meow",
               coingeckoId: "schrodinger",
-              contractAddress: "0x2c33b28527a63cdf13c0b24ce4cf5bf9c9fb3bc6",
+              contractAddress: "0x74d2d73b455540b037298c0e0925bc702aedbe4a",
               decimals: 9,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/schrodinger.webp",
@@ -71319,6 +72543,14 @@ export const evmNetworks = [
               decimals: 18,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/schwiftai.webp",
+            },
+            {
+              symbol: "SCOM",
+              coingeckoId: "scom-coin",
+              contractAddress: "0xb48fe88717c1a6020cc256a7d6f0e4a285bc9660",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/scom-coin.webp",
             },
             {
               symbol: "SODO",
@@ -72129,14 +73361,6 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/sifchain.webp",
             },
             {
-              symbol: "Sifu",
-              coingeckoId: "sifu-vision",
-              contractAddress: "0x8dd09822e83313adca54c75696ae80c5429697ff",
-              decimals: 18,
-              isDefault: false,
-              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/sifu-vision.webp",
-            },
-            {
               symbol: "SIGIL",
               coingeckoId: "sigil-finance",
               contractAddress: "0xf029fd6b5ed35c825dd02b7a02952c30002840e4",
@@ -72449,6 +73673,14 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/smart-reward-token.webp",
             },
             {
+              symbol: "SST",
+              coingeckoId: "smartsettoken",
+              contractAddress: "0x15f73a3ab443ee6ebf36c605c7868159ce5d028c",
+              decimals: 9,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/smartsettoken.webp",
+            },
+            {
               symbol: "SSP",
               coingeckoId: "smartshare",
               contractAddress: "0x624d520bab2e4ad83935fa503fb130614374e850",
@@ -72719,14 +73951,6 @@ export const evmNetworks = [
               decimals: 8,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/somnium-space-cubes.webp",
-            },
-            {
-              symbol: "ePING",
-              coingeckoId: "sonar",
-              contractAddress: "0xc7b89491bb148551547837ea6ccb4bb5144d8e47",
-              decimals: 9,
-              isDefault: false,
-              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/sonar.webp",
             },
             {
               symbol: "SONICBOT",
@@ -73289,6 +74513,14 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/stable-asset.webp",
             },
             {
+              symbol: "SCOMP",
+              coingeckoId: "stablecomp",
+              contractAddress: "0xd94a8f9caed25e63ecc90edfefaf3635ea1e182a",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/stablecomp.webp",
+            },
+            {
               symbol: "USDS",
               coingeckoId: "stableusd",
               contractAddress: "0xa4bdb11dc0a2bec88d24a3aa1e6bb17201112ebe",
@@ -73393,14 +74625,6 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/staked-aave-balancer-pool-token.webp",
             },
             {
-              symbol: "stACME",
-              coingeckoId: "staked-acme",
-              contractAddress: "0x7ac168c81f4f3820fa3f22603ce5864d6ab3c547",
-              decimals: 8,
-              isDefault: false,
-              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/staked-acme.webp",
-            },
-            {
               symbol: "stEUR",
               coingeckoId: "staked-ageur",
               contractAddress: "0x004626a008b1acdc4c74ab51644093b155e59a23",
@@ -73465,6 +74689,14 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/staked-yearn-ether.webp",
             },
             {
+              symbol: "dETH",
+              coingeckoId: "stakehouse-deth",
+              contractAddress: "0x3d1e5cf16077f349e999d6b21a4f646e83cd90c5",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/stakehouse-deth.webp",
+            },
+            {
               symbol: "kETH",
               coingeckoId: "stakehouse-keth",
               contractAddress: "0xe0c28a5a2da3920946e8bf821f61f7bea311048b",
@@ -73515,7 +74747,7 @@ export const evmNetworks = [
             {
               symbol: "SIFY",
               coingeckoId: "stakify-finance",
-              contractAddress: "0xb92da1111d193e5b1f11e6a131b3f5dcaf432af5",
+              contractAddress: "0x393e888b031e000a258a3f646e3d8043c57a1f05",
               decimals: 18,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/stakify-finance.webp",
@@ -73735,6 +74967,14 @@ export const evmNetworks = [
               decimals: 18,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/stonksdao.webp",
+            },
+            {
+              symbol: "WSTOR",
+              coingeckoId: "storagechain",
+              contractAddress: "0x50b275a15e4f5004aa96f972a30e6a9c718b203f",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/storagechain.webp",
             },
             {
               symbol: "STORJ",
@@ -74249,6 +75489,14 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/switch-token.webp",
             },
             {
+              symbol: "SWORD",
+              coingeckoId: "sword-bot",
+              contractAddress: "0x0ba470c6b349d2ae4c93d8c2072b8bfdab95e28a",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/sword-bot.webp",
+            },
+            {
               symbol: "SWAT",
               coingeckoId: "swtcoin",
               contractAddress: "0xc0f1728d9513efc316d0e93a0758c992f88b0809",
@@ -74399,6 +75647,14 @@ export const evmNetworks = [
               decimals: 18,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/tao-inu.webp",
+            },
+            {
+              symbol: "TPAD",
+              coingeckoId: "taopad",
+              contractAddress: "0x5483dc6abda5f094865120b2d251b5744fc2ecb5",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/taopad.webp",
             },
             {
               symbol: "XTP",
@@ -74593,14 +75849,6 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/temple.webp",
             },
             {
-              symbol: "TEMP",
-              coingeckoId: "tempus",
-              contractAddress: "0xa36fdbbae3c9d55a1d67ee5821d53b50b63a1ab9",
-              decimals: 18,
-              isDefault: false,
-              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/tempus.webp",
-            },
-            {
               symbol: "TBC",
               coingeckoId: "ten-best-coins",
               contractAddress: "0x03042ae6fcfd53e3a0baa1fab5ce70e0cb74e6fb",
@@ -74639,6 +75887,14 @@ export const evmNetworks = [
               decimals: 18,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/tenx.webp",
+            },
+            {
+              symbol: "THz",
+              coingeckoId: "terahertz-capital",
+              contractAddress: "0x2a8d8fcb18d132d77373eb02b22d8e7d378f4437",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/terahertz-capital.webp",
             },
             {
               symbol: "TERA",
@@ -74767,6 +76023,14 @@ export const evmNetworks = [
               decimals: 18,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/the-abyss.webp",
+            },
+            {
+              symbol: "TADA",
+              coingeckoId: "theada",
+              contractAddress: "0xeaa260c1d247135cec29ec10fb6acedf2a55dc6b",
+              decimals: 9,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/theada.webp",
             },
             {
               symbol: "AIDEV",
@@ -75089,6 +76353,14 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/threefold-token.webp",
             },
             {
+              symbol: "THND",
+              coingeckoId: "three-hundred-ai",
+              contractAddress: "0x7567d006f6be77e3d87aa831855cb4102e37b17d",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/unknown.svg",
+            },
+            {
               symbol: "T",
               coingeckoId: "threshold-network-token",
               contractAddress: "0xcdf7028ceab81fa0c6971208e83fa7872994bee5",
@@ -75306,11 +76578,27 @@ export const evmNetworks = [
             },
             {
               symbol: "TOAD",
+              coingeckoId: "toad",
+              contractAddress: "0x01e1d7cbd3bc0eb1030485f33708421011459459",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/toad.webp",
+            },
+            {
+              symbol: "TOAD",
               coingeckoId: "toad-killer",
               contractAddress: "0x370a366f402e2e41cdbbe54ecec12aae0cce1955",
               decimals: 18,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/toad-killer.webp",
+            },
+            {
+              symbol: "TOKA",
+              coingeckoId: "toka-2",
+              contractAddress: "0x2a85556a6701a02e75bc4de8ec340c6de1b29f72",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/toka-2.webp",
             },
             {
               symbol: "TON",
@@ -75537,6 +76825,14 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/tornado-cash.webp",
             },
             {
+              symbol: "TORO",
+              coingeckoId: "toro",
+              contractAddress: "0xab14f1262ea8d910756828cbe08e6cedfb66360d",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/toro.webp",
+            },
+            {
               symbol: "DIS",
               coingeckoId: "tosdis",
               contractAddress: "0x220b71671b649c03714da9c621285943f3cbcdc6",
@@ -75625,12 +76921,36 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/tracer-dao.webp",
             },
             {
+              symbol: "TRACKR",
+              coingeckoId: "trackr",
+              contractAddress: "0x7e6f60e237c34307d516ef80218c2b04bccbca40",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/trackr.webp",
+            },
+            {
+              symbol: "TTF",
+              coingeckoId: "track-the-funds-bot",
+              contractAddress: "0x8e32b8a41f2e86a3ee198912ac8d756c84295b40",
+              decimals: 9,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/track-the-funds-bot.webp",
+            },
+            {
               symbol: "ONIC",
               coingeckoId: "trade-bionic",
               contractAddress: "0xcdd0d11de0225b528b3a20d6436392c8260969d0",
               decimals: 18,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/trade-bionic.webp",
+            },
+            {
+              symbol: "TX",
+              coingeckoId: "traderx",
+              contractAddress: "0x7b18e5d77622ba37173801f77745a0654df825ff",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/traderx.webp",
             },
             {
               symbol: "TSX",
@@ -75673,20 +76993,20 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/traxx.webp",
             },
             {
-              symbol: "TRZ",
-              coingeckoId: "trazable",
-              contractAddress: "0x394a16744dcd805bb0ca7252e70691f0dcac56aa",
-              decimals: 18,
-              isDefault: false,
-              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/trazable.webp",
-            },
-            {
               symbol: "TREAT",
               coingeckoId: "treat-token",
               contractAddress: "0xfbd5fd3f85e9f4c5e8b40eec9f8b8ab1caaa146b",
               decimals: 18,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/treat-token.webp",
+            },
+            {
+              symbol: "TREE",
+              coingeckoId: "tree-capital",
+              contractAddress: "0xba25b2281214300e4e649fead9a6d6acd25f1c0a",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/tree-capital.webp",
             },
             {
               symbol: "TREE",
@@ -75775,14 +77095,6 @@ export const evmNetworks = [
               decimals: 18,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/trism.webp",
-            },
-            {
-              symbol: "TRIX",
-              coingeckoId: "triumphx",
-              contractAddress: "0x056354f3ff20743aa4c0da365603871c7000b081",
-              decimals: 18,
-              isDefault: false,
-              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/triumphx.webp",
             },
             {
               symbol: "TROLL",
@@ -75913,6 +77225,14 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/tsilver.webp",
             },
             {
+              symbol: "TKINU",
+              coingeckoId: "tsuki-inu",
+              contractAddress: "0xda23d301761e4e2bf474951f978f6dfb6f3c9f14",
+              decimals: 9,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/tsuki-inu.webp",
+            },
+            {
               symbol: "TUF",
               coingeckoId: "tuf-token",
               contractAddress: "0x6f8b23296394d20ec048fbdec8ebc0ca90f5c8f1",
@@ -76015,6 +77335,14 @@ export const evmNetworks = [
               decimals: 18,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/tyrion-finance.webp",
+            },
+            {
+              symbol: "UBDN",
+              coingeckoId: "ubd-network",
+              contractAddress: "0xd624e5c89466a15812c1d45ce1533be1f16c1702",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/ubd-network.webp",
             },
             {
               symbol: "UBX",
@@ -76417,14 +77745,6 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/unipower.webp",
             },
             {
-              symbol: "UNIQ",
-              coingeckoId: "uniqly",
-              contractAddress: "0x3758e00b100876c854636ef8db61988931bb8025",
-              decimals: 18,
-              isDefault: false,
-              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/uniqly.webp",
-            },
-            {
               symbol: "RARE",
               coingeckoId: "unique-one",
               contractAddress: "0x93dfaf57d986b9ca77df9376c50878e013d9c7c8",
@@ -76465,12 +77785,28 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/uniswap.webp",
             },
             {
+              symbol: "UN",
+              coingeckoId: "unit-dao",
+              contractAddress: "0x93109af5638be68ed2d0e094f618777ff1051d28",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/unit-dao.webp",
+            },
+            {
               symbol: "UCT",
               coingeckoId: "unitedcrowd",
               contractAddress: "0x6d1dc3928604b00180bb570bdae94b9698d33b79",
               decimals: 18,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/unitedcrowd.webp",
+            },
+            {
+              symbol: "UEFN",
+              coingeckoId: "united-emirates-of-fun",
+              contractAddress: "0xfeff7b68bc540826da22b296c82a4b8b6b845f41",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/united-emirates-of-fun.webp",
             },
             {
               symbol: "USP",
@@ -76647,6 +77983,14 @@ export const evmNetworks = [
               decimals: 18,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/unmarshal.webp",
+            },
+            {
+              symbol: "UNDX",
+              coingeckoId: "unodex",
+              contractAddress: "0x185ece9bc75164f9fc0fbe44738e8dd1863f8464",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/unodex.webp",
             },
             {
               symbol: "UNO",
@@ -76929,6 +78273,14 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/valeria.webp",
             },
             {
+              symbol: "VDO",
+              coingeckoId: "validao",
+              contractAddress: "0x2ef8a2ccb058915e00e16aa13cc6e36f19d8893b",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/validao.webp",
+            },
+            {
               symbol: "GROW",
               coingeckoId: "valleydao",
               contractAddress: "0x761a3557184cbc07b7493da0661c41177b2f97fa",
@@ -77025,6 +78377,14 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/vecrv-dao-yvault.webp",
             },
             {
+              symbol: "CHAT",
+              coingeckoId: "vectorchat-ai",
+              contractAddress: "0xbb3d7f42c58abd83616ad7c8c72473ee46df2678",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/vectorchat-ai.webp",
+            },
+            {
               symbol: "VXV",
               coingeckoId: "vectorspace",
               contractAddress: "0x7d29a64504629172a429e64183d6673b9dacbfce",
@@ -77111,14 +78471,6 @@ export const evmNetworks = [
               decimals: 18,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/vempire-ddao.webp",
-            },
-            {
-              symbol: "VENDETTA",
-              coingeckoId: "vendetta-finance",
-              contractAddress: "0x3a529a8d4f2ea64d206339fa12a3af4d431f53c3",
-              decimals: 18,
-              isDefault: false,
-              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/vendetta-finance.webp",
             },
             {
               symbol: "VENT",
@@ -77265,6 +78617,14 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/viberate.webp",
             },
             {
+              symbol: "VCT",
+              coingeckoId: "vibingcattoken",
+              contractAddress: "0x42dae489f1ca3764aabe1907c22bc18776415fcd",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/unknown.svg",
+            },
+            {
               symbol: "VR",
               coingeckoId: "victoria-vr",
               contractAddress: "0x7d5121505149065b562c789a0145ed750e6e8cdd",
@@ -77335,6 +78695,14 @@ export const evmNetworks = [
               decimals: 18,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/viridis-network.webp",
+            },
+            {
+              symbol: "VIRTUAL",
+              coingeckoId: "virtual-protocol",
+              contractAddress: "0x44ff8620b8ca30902395a7bd3f2407e1a091bf73",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/virtual-protocol.webp",
             },
             {
               symbol: "VPP",
@@ -77505,6 +78873,14 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/volt-inu-2.webp",
             },
             {
+              symbol: "vMINT",
+              coingeckoId: "volumint",
+              contractAddress: "0xd7b2c1a7f3c67fb0ea57a7ef29bc1f18d7be3195",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/volumint.webp",
+            },
+            {
               symbol: "VXAI",
               coingeckoId: "vortex-ai",
               contractAddress: "0x3e316791842a271ab1e138ff7408c015efd9c6be",
@@ -77551,6 +78927,14 @@ export const evmNetworks = [
               decimals: 18,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/vulcan-forged.webp",
+            },
+            {
+              symbol: "VUZZ",
+              coingeckoId: "vuzzmind",
+              contractAddress: "0xe469699f617bfd0fbffcd575970d34c2cecffa9f",
+              decimals: 9,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/vuzzmind.webp",
             },
             {
               symbol: "VVS",
@@ -77623,6 +79007,14 @@ export const evmNetworks = [
               decimals: 18,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/wagmi-2.webp",
+            },
+            {
+              symbol: "HOOD",
+              coingeckoId: "wagmicatgirlkanye420etfmoon1000x",
+              contractAddress: "0x04815313e9329e8905a77251a1781cfa7934259a",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/wagmicatgirlkanye420etfmoon1000x.webp",
             },
             {
               symbol: "WAGMI",
@@ -77809,14 +79201,6 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/waxe.webp",
             },
             {
-              symbol: "WAY",
-              coingeckoId: "waygate",
-              contractAddress: "0xfdedd42a446bf6c5a883727cda6ff557511e3e1e",
-              decimals: 18,
-              isDefault: false,
-              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/waygate.webp",
-            },
-            {
               symbol: "yvWBTC",
               coingeckoId: "wbtc-yvault",
               contractAddress: "0xa696a63cc78dffa1a63e9e50587c197387ff6c7e",
@@ -77961,6 +79345,14 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/wewe.webp",
             },
             {
+              symbol: "WEXO",
+              coingeckoId: "wexo",
+              contractAddress: "0xf31698ddad0d11160fe85c500397a470cd3d492e",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/wexo.webp",
+            },
+            {
               symbol: "WHALE",
               coingeckoId: "whale",
               contractAddress: "0x9355372396e3f6daf13359b7b607a3374cc638e0",
@@ -77983,6 +79375,14 @@ export const evmNetworks = [
               decimals: 9,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/whalewatch.webp",
+            },
+            {
+              symbol: "$WHAT",
+              coingeckoId: "whatbot",
+              contractAddress: "0x4f27633e8b1cfd5e043c68cdcd81c0bbfdb1cf14",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/unknown.svg",
             },
             {
               symbol: "WHEE",
@@ -78209,14 +79609,6 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/wonderland-capital.webp",
             },
             {
-              symbol: "WOOFIE",
-              coingeckoId: "woofie",
-              contractAddress: "0x76f187059039c13a93d43b6b6dc929f5f9806929",
-              decimals: 18,
-              isDefault: false,
-              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/woofie.webp",
-            },
-            {
               symbol: "WOOF",
               coingeckoId: "woofwork-io",
               contractAddress: "0x6bc08509b36a98e829dffad49fde5e412645d0a3",
@@ -78425,6 +79817,14 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/wrapped-kaspa.webp",
             },
             {
+              symbol: "wLYX",
+              coingeckoId: "wrapped-lyx-sigmaswap",
+              contractAddress: "0x0808e6c4400bde1d70db0d02170b67de05e07ef5",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/wrapped-lyx-sigmaswap.webp",
+            },
+            {
               symbol: "wMEMO",
               coingeckoId: "wrapped-memory",
               contractAddress: "0x3b79a28264fc52c7b4cea90558aa0b162f7faf57",
@@ -78489,12 +79889,12 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/wrapped-oeth.webp",
             },
             {
-              symbol: "WOICH",
-              coingeckoId: "wrapped-ordichains",
-              contractAddress: "0x915ea4a94b61b138b568169122903ed707a8e704",
+              symbol: "WOUSD",
+              coingeckoId: "wrapped-ousd",
+              contractAddress: "0xd2af830e8cbdfed6cc11bab697bb25496ed6fa62",
               decimals: 18,
               isDefault: false,
-              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/wrapped-ordichains.webp",
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/wrapped-ousd.webp",
             },
             {
               symbol: "WPCI",
@@ -78575,6 +79975,14 @@ export const evmNetworks = [
               decimals: 6,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/wrapped-tron.webp",
+            },
+            {
+              symbol: "wUSDM",
+              coingeckoId: "wrapped-usdm",
+              contractAddress: "0x57f5e098cad7a3d1eed53991d4d66c45c9af7812",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/wrapped-usdm.webp",
             },
             {
               symbol: "wUSDR",
@@ -78833,14 +80241,6 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/x-bridge-bot.webp",
             },
             {
-              symbol: "GOLD",
-              coingeckoId: "xbullion",
-              contractAddress: "0x670f9d9a26d3d42030794ff035d35a67aa092ead",
-              decimals: 8,
-              isDefault: false,
-              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/xbullion.webp",
-            },
-            {
               symbol: "SILV",
               coingeckoId: "xbullion_silver",
               contractAddress: "0x628ab8b061fea2af1239b68efa5e46135d186666",
@@ -78887,14 +80287,6 @@ export const evmNetworks = [
               decimals: 18,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/xception.webp",
-            },
-            {
-              symbol: "XCF",
-              coingeckoId: "xcf-token",
-              contractAddress: "0x010d14d36c3ea6570d240ae3ac9d660398f7c48e",
-              decimals: 18,
-              isDefault: false,
-              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/xcf-token.webp",
             },
             {
               symbol: "XCHAIN",
@@ -79033,14 +80425,6 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/xfit.webp",
             },
             {
-              symbol: "XFL",
-              coingeckoId: "xfl-token",
-              contractAddress: "0x8ae452d9f8f08f21ff81c94260cb85302a31ac30",
-              decimals: 18,
-              isDefault: false,
-              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/xfl-token.webp",
-            },
-            {
               symbol: "xFUND",
               coingeckoId: "xfund",
               contractAddress: "0x892a6f9df0147e5f079b0993f486f9aca3c87881",
@@ -79113,6 +80497,14 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/x-mass.webp",
             },
             {
+              symbol: "XMRY",
+              coingeckoId: "xmas-santa-rally",
+              contractAddress: "0x8e1a7f380963945061c4460b0f9c6dc0bdafd94f",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/xmas-santa-rally.webp",
+            },
+            {
               symbol: "XMX",
               coingeckoId: "xmax",
               contractAddress: "0x0f8c45b896784a1e408526b9300519ef8660209c",
@@ -79167,6 +80559,14 @@ export const evmNetworks = [
               decimals: 18,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/xreators.webp",
+            },
+            {
+              symbol: "XRISE",
+              coingeckoId: "x-rise",
+              contractAddress: "0xa58a83361936471b50e2d1c7f99d422e6d73d397",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/x-rise.webp",
             },
             {
               symbol: "XRP20",
@@ -79321,6 +80721,14 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/yasha-dao.webp",
             },
             {
+              symbol: "YCO",
+              coingeckoId: "y-coin",
+              contractAddress: "0x3d0293f06daf4311b482564330d57c8db6c10893",
+              decimals: 8,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/y-coin.webp",
+            },
+            {
               symbol: "YDR",
               coingeckoId: "ydragon",
               contractAddress: "0x3757232b55e60da4a8793183ac030cfce4c3865d",
@@ -79361,12 +80769,12 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/yearn-yprisma.webp",
             },
             {
-              symbol: "YEET",
-              coingeckoId: "yeet-dao",
-              contractAddress: "0x429aca1ccd47296483d1281c85b24e842de0b758",
+              symbol: "YOD",
+              coingeckoId: "year-of-the-dragon",
+              contractAddress: "0x30d0e4e6fb0330e45a13e1e06260837f27015de5",
               decimals: 18,
               isDefault: false,
-              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/yeet-dao.webp",
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/year-of-the-dragon.webp",
             },
             {
               symbol: "YEL",
@@ -79375,14 +80783,6 @@ export const evmNetworks = [
               decimals: 18,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/yel-finance.webp",
-            },
-            {
-              symbol: "HRTS",
-              coingeckoId: "yellowheart-protocol",
-              contractAddress: "0xceb53519a2b891d33b36e3826962d2a48f878e45",
-              decimals: 18,
-              isDefault: false,
-              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/yellowheart-protocol.webp",
             },
             {
               symbol: "YELLOW",
@@ -79937,6 +81337,14 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/zipmex-token.webp",
             },
             {
+              symbol: "ZKE",
+              coingeckoId: "zkera-finance",
+              contractAddress: "0x9bd69bc59118ce0fbce9b03551a765a779bd25cf",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/zkera-finance.webp",
+            },
+            {
               symbol: "$ZKITTY",
               coingeckoId: "zkitty-bot",
               contractAddress: "0x7df18e4efd6e6f73cfb462937dac40fe42533016",
@@ -80017,6 +81425,14 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/zoomer.webp",
             },
             {
+              symbol: "ZOOA",
+              coingeckoId: "zoopia",
+              contractAddress: "0xc256f81d35a54c3599b424171d719e9ae87b2e9b",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/zoopia.webp",
+            },
+            {
               symbol: "ZOOT",
               coingeckoId: "zoo-token",
               contractAddress: "0x1341a2257fa7b770420ef70616f888056f90926c",
@@ -80074,7 +81490,7 @@ export const evmNetworks = [
   {
     id: "1987",
     isTestnet: false,
-    sortIndex: 208,
+    sortIndex: 207,
     name: "EtherGem",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -80102,38 +81518,9 @@ export const evmNetworks = [
     isDefault: false,
   },
   {
-    id: "101",
-    isTestnet: false,
-    sortIndex: 209,
-    name: "EtherInc",
-    themeColor: "#505050",
-    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
-    nativeToken: null,
-    tokens: [],
-    explorerUrl: null,
-    rpcs: [
-      {
-        url: "https://api.einc.io/jsonrpc/mainnet",
-      },
-    ],
-    substrateChain: null,
-    balancesConfig: [
-      {
-        moduleType: "evm-native",
-        moduleConfig: {
-          symbol: "ETI",
-          decimals: 18,
-          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/unknown.svg",
-        },
-      },
-    ],
-    balancesMetadata: [],
-    isDefault: false,
-  },
-  {
     id: "31102",
     isTestnet: false,
-    sortIndex: 210,
+    sortIndex: 209,
     name: "Ethersocial Network",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -80162,7 +81549,7 @@ export const evmNetworks = [
   {
     id: "1313114",
     isTestnet: false,
-    sortIndex: 211,
+    sortIndex: 210,
     name: "Etho Protocol",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -80192,7 +81579,7 @@ export const evmNetworks = [
   {
     id: "131419",
     isTestnet: false,
-    sortIndex: 212,
+    sortIndex: 211,
     name: "ETND Chain Mainnets",
     themeColor: "#af2881",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/ETND.webp",
@@ -80219,38 +81606,9 @@ export const evmNetworks = [
     isDefault: false,
   },
   {
-    id: "1008",
-    isTestnet: false,
-    sortIndex: 213,
-    name: "Eurus Mainnet",
-    themeColor: "#505050",
-    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
-    nativeToken: null,
-    tokens: [],
-    explorerUrl: "https://explorer.eurus.network",
-    rpcs: [
-      {
-        url: "https://mainnet.eurus.network/",
-      },
-    ],
-    substrateChain: null,
-    balancesConfig: [
-      {
-        moduleType: "evm-native",
-        moduleConfig: {
-          symbol: "EUN",
-          decimals: 18,
-          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/unknown.svg",
-        },
-      },
-    ],
-    balancesMetadata: [],
-    isDefault: false,
-  },
-  {
     id: "2213",
     isTestnet: false,
-    sortIndex: 214,
+    sortIndex: 213,
     name: "Evanesco Mainnet",
     themeColor: "#ac0882",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/evanesco.webp",
@@ -80280,7 +81638,7 @@ export const evmNetworks = [
   {
     id: "9001",
     isTestnet: false,
-    sortIndex: 215,
+    sortIndex: 214,
     name: "Evmos",
     themeColor: "#fbf2e5",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/evmos.webp",
@@ -80528,7 +81886,7 @@ export const evmNetworks = [
   {
     id: "1010",
     isTestnet: false,
-    sortIndex: 216,
+    sortIndex: 215,
     name: "Evrice Network",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -80557,7 +81915,7 @@ export const evmNetworks = [
   {
     id: "22052002",
     isTestnet: false,
-    sortIndex: 217,
+    sortIndex: 216,
     name: "Excelon Mainnet",
     themeColor: "#80808b",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/xlon.webp",
@@ -80586,7 +81944,7 @@ export const evmNetworks = [
   {
     id: "27082022",
     isTestnet: false,
-    sortIndex: 218,
+    sortIndex: 217,
     name: "Excoincial Chain Mainnet",
     themeColor: "#fc0403",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/exl.webp",
@@ -80615,7 +81973,7 @@ export const evmNetworks = [
   {
     id: "2109",
     isTestnet: false,
-    sortIndex: 219,
+    sortIndex: 218,
     name: "Exosama Network",
     themeColor: "#4d0ea7",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/exn.webp",
@@ -80645,7 +82003,7 @@ export const evmNetworks = [
   {
     id: "2",
     isTestnet: false,
-    sortIndex: 220,
+    sortIndex: 219,
     name: "Expanse Network",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -80675,7 +82033,7 @@ export const evmNetworks = [
   {
     id: "1229",
     isTestnet: false,
-    sortIndex: 221,
+    sortIndex: 220,
     name: "Exzo Network Mainnet",
     themeColor: "#35e1c9",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/exzo.webp",
@@ -80702,38 +82060,9 @@ export const evmNetworks = [
     isDefault: false,
   },
   {
-    id: "2612",
-    isTestnet: false,
-    sortIndex: 222,
-    name: "EZChain C-Chain Mainnet",
-    themeColor: "#fff9ff",
-    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/ezchain.webp",
-    nativeToken: null,
-    tokens: [],
-    explorerUrl: "https://cchain-explorer.ezchain.com",
-    rpcs: [
-      {
-        url: "https://api.ezchain.com/ext/bc/C/rpc",
-      },
-    ],
-    substrateChain: null,
-    balancesConfig: [
-      {
-        moduleType: "evm-native",
-        moduleConfig: {
-          symbol: "EZC",
-          decimals: 18,
-          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/unknown.svg",
-        },
-      },
-    ],
-    balancesMetadata: [],
-    isDefault: false,
-  },
-  {
     id: "530",
     isTestnet: false,
-    sortIndex: 223,
+    sortIndex: 222,
     name: "F(x)Core Mainnet Network",
     themeColor: "#ffffff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/fxcore.webp",
@@ -80786,7 +82115,7 @@ export const evmNetworks = [
   {
     id: "868",
     isTestnet: false,
-    sortIndex: 224,
+    sortIndex: 223,
     name: "Fantasia Chain Mainnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -80821,7 +82150,7 @@ export const evmNetworks = [
   {
     id: "250",
     isTestnet: false,
-    sortIndex: 225,
+    sortIndex: 224,
     name: "Fantom Opera",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -80892,14 +82221,6 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/2share.webp",
             },
             {
-              symbol: "3SHARES",
-              coingeckoId: "3shares",
-              contractAddress: "0x6437adac543583c4b31bf0323a0870430f5cc2e7",
-              decimals: 18,
-              isDefault: false,
-              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/3shares.webp",
-            },
-            {
               symbol: "A4",
               coingeckoId: "a4-finance",
               contractAddress: "0x9767203e89dcd34851240b3919d4900d3e5069f1",
@@ -80964,14 +82285,6 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/aave-weth.webp",
             },
             {
-              symbol: "aCRV",
-              coingeckoId: "aladdin-cvxcrv",
-              contractAddress: "0x666a3776b3e82f171cb1dff7428b6808d2cd7d02",
-              decimals: 18,
-              isDefault: false,
-              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/aladdin-cvxcrv.webp",
-            },
-            {
               symbol: "alUSD",
               coingeckoId: "alchemix-usd",
               contractAddress: "0xb67fa6defce4042070eb1ae1511dcd6dcc6a532e",
@@ -81026,6 +82339,14 @@ export const evmNetworks = [
               decimals: 18,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/ankr-reward-bearing-ftm.webp",
+            },
+            {
+              symbol: "AI",
+              coingeckoId: "any-inu",
+              contractAddress: "0x2598c30330d5771ae9f983979209486ae26de875",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/any-inu.webp",
             },
             {
               symbol: "ANY",
@@ -81204,6 +82525,22 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/bitcoin-br.webp",
             },
             {
+              symbol: "BLACKY",
+              coingeckoId: "blacky",
+              contractAddress: "0xb5fd949436772e07cbbf35fb6524e79924c54cb3",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/blacky.webp",
+            },
+            {
+              symbol: "KIRBY",
+              coingeckoId: "blue-kirby",
+              contractAddress: "0x97bdafe3830734acf12da25359674277fcc33729",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/blue-kirby.webp",
+            },
+            {
               symbol: "xBOO",
               coingeckoId: "boo-mirrorworld",
               contractAddress: "0xa48d959ae2e88f1daa7d5f611e01908106de7598",
@@ -81362,14 +82699,6 @@ export const evmNetworks = [
               decimals: 18,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/curve-dao-token.webp",
-            },
-            {
-              symbol: "DAI+USDC",
-              coingeckoId: "curve-fi-dai-usdc",
-              contractAddress: "0x27e611fd27b276acbd5ffd632e5eaebec9761e40",
-              decimals: 18,
-              isDefault: false,
-              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/curve-fi-dai-usdc.webp",
             },
             {
               symbol: "crvUSD",
@@ -81660,6 +82989,14 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/fsn.webp",
             },
             {
+              symbol: "FTAILS",
+              coingeckoId: "ftails",
+              contractAddress: "0x5cf90b977c86415a53ce3b7be13b26f6abddfee2",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/ftails.webp",
+            },
+            {
               symbol: "ELITE",
               coingeckoId: "ftm-guru",
               contractAddress: "0xf43cc235e686d7bc513f53fbffb61f760c3a1882",
@@ -81722,6 +83059,14 @@ export const evmNetworks = [
               decimals: 18,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/gelato.webp",
+            },
+            {
+              symbol: "GEN",
+              coingeckoId: "generator",
+              contractAddress: "0xd121c2d34ae2a5a415dc5fc4f898b084643dba78",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/generator.webp",
             },
             {
               symbol: "gOHM",
@@ -81834,6 +83179,14 @@ export const evmNetworks = [
               decimals: 18,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/ink-fantom.webp",
+            },
+            {
+              symbol: "ITP",
+              coingeckoId: "interport-token",
+              contractAddress: "0x2b1d36f5b61addaf7da7ebbd11b35fd8cfb0de31",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/interport-token.webp",
             },
             {
               symbol: "IB",
@@ -82476,6 +83829,14 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/solidex.webp",
             },
             {
+              symbol: "SOLID",
+              coingeckoId: "solidlydex",
+              contractAddress: "0x777cf5ba9c291a1a8f57ff14836f6f9dc5c0f9dd",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/solidlydex.webp",
+            },
+            {
               symbol: "SLM",
               coingeckoId: "solimax",
               contractAddress: "0x39263a476aadf768be43a99b24c4e461098524a4",
@@ -82644,14 +84005,6 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/tarot-2.webp",
             },
             {
-              symbol: "TEMP",
-              coingeckoId: "tempus",
-              contractAddress: "0x1c174f6ab0753162befbb916c69def2cc1bfdec1",
-              decimals: 18,
-              isDefault: false,
-              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/tempus.webp",
-            },
-            {
               symbol: "UST",
               coingeckoId: "terrausd-wormhole",
               contractAddress: "0x846e4d51d7e2043c1a87e0ab7490b93fb940357b",
@@ -82690,6 +84043,22 @@ export const evmNetworks = [
               decimals: 18,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/tomb.webp",
+            },
+            {
+              symbol: "TOMB+",
+              coingeckoId: "tombplus",
+              contractAddress: "0xe53afa646d48e9ef68fcd559f2a598880a3f1370",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/tombplus.webp",
+            },
+            {
+              symbol: "TSHARE+",
+              coingeckoId: "tombplus-tshare-plus",
+              contractAddress: "0xf45b1146416f1ec2125de920324722912fe8807f",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/tombplus-tshare-plus.webp",
             },
             {
               symbol: "TSHARE",
@@ -83061,7 +84430,7 @@ export const evmNetworks = [
   {
     id: "314",
     isTestnet: false,
-    sortIndex: 226,
+    sortIndex: 225,
     name: "Filecoin - Mainnet",
     themeColor: "#008ffe",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/filecoin.webp",
@@ -83074,9 +84443,6 @@ export const evmNetworks = [
       },
       {
         url: "https://rpc.ankr.com/filecoin",
-      },
-      {
-        url: "https://filecoin-mainnet.chainstacklabs.com/rpc/v1",
       },
       {
         url: "https://filfox.info/rpc/v1",
@@ -83100,7 +84466,7 @@ export const evmNetworks = [
   {
     id: "2154",
     isTestnet: false,
-    sortIndex: 227,
+    sortIndex: 226,
     name: "Findora Forge",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -83129,7 +84495,7 @@ export const evmNetworks = [
   {
     id: "2152",
     isTestnet: false,
-    sortIndex: 228,
+    sortIndex: 227,
     name: "Findora Mainnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -83157,67 +84523,9 @@ export const evmNetworks = [
     isDefault: false,
   },
   {
-    id: "529",
-    isTestnet: false,
-    sortIndex: 229,
-    name: "Firechain Mainnet",
-    themeColor: "#936c00",
-    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/firechain.webp",
-    nativeToken: null,
-    tokens: [],
-    explorerUrl: null,
-    rpcs: [
-      {
-        url: "https://mainnet.rpc1.thefirechain.com",
-      },
-    ],
-    substrateChain: null,
-    balancesConfig: [
-      {
-        moduleType: "evm-native",
-        moduleConfig: {
-          symbol: "FIRE",
-          decimals: 18,
-          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/unknown.svg",
-        },
-      },
-    ],
-    balancesMetadata: [],
-    isDefault: false,
-  },
-  {
-    id: "814",
-    isTestnet: false,
-    sortIndex: 230,
-    name: "Firechain zkEVM",
-    themeColor: "#936c00",
-    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/firechain.webp",
-    nativeToken: null,
-    tokens: [],
-    explorerUrl: null,
-    rpcs: [
-      {
-        url: "https://rpc.zkevm.thefirechain.com",
-      },
-    ],
-    substrateChain: null,
-    balancesConfig: [
-      {
-        moduleType: "evm-native",
-        moduleConfig: {
-          symbol: "ETH",
-          decimals: 18,
-          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/eth.svg",
-        },
-      },
-    ],
-    balancesMetadata: [],
-    isDefault: false,
-  },
-  {
     id: "78110",
     isTestnet: false,
-    sortIndex: 231,
+    sortIndex: 228,
     name: "Firenze test network",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -83244,38 +84552,9 @@ export const evmNetworks = [
     isDefault: false,
   },
   {
-    id: "29032022",
-    isTestnet: false,
-    sortIndex: 232,
-    name: "Flachain Mainnet",
-    themeColor: "#fffbfd",
-    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/flacoin.webp",
-    nativeToken: null,
-    tokens: [],
-    explorerUrl: "https://explorer.flaexchange.top",
-    rpcs: [
-      {
-        url: "https://flachain.flaexchange.top/",
-      },
-    ],
-    substrateChain: null,
-    balancesConfig: [
-      {
-        moduleType: "evm-native",
-        moduleConfig: {
-          symbol: "FLA",
-          decimals: 18,
-          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/unknown.svg",
-        },
-      },
-    ],
-    balancesMetadata: [],
-    isDefault: false,
-  },
-  {
     id: "14",
     isTestnet: false,
-    sortIndex: 233,
+    sortIndex: 230,
     name: "Flare Mainnet",
     themeColor: "#e71e59",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/flare.webp",
@@ -83356,38 +84635,9 @@ export const evmNetworks = [
     isDefault: false,
   },
   {
-    id: "44444",
-    isTestnet: false,
-    sortIndex: 235,
-    name: "Frenchain",
-    themeColor: "#6fd135",
-    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/fren.webp",
-    nativeToken: null,
-    tokens: [],
-    explorerUrl: "https://frenscan.io",
-    rpcs: [
-      {
-        url: "https://rpc-02.frenscan.io",
-      },
-    ],
-    substrateChain: null,
-    balancesConfig: [
-      {
-        moduleType: "evm-native",
-        moduleConfig: {
-          symbol: "FREN",
-          decimals: 18,
-          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/fren.svg",
-        },
-      },
-    ],
-    balancesMetadata: [],
-    isDefault: false,
-  },
-  {
     id: "122",
     isTestnet: false,
-    sortIndex: 237,
+    sortIndex: 234,
     name: "Fuse Mainnet",
     themeColor: "#b4f9b9",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/fuse.webp",
@@ -83560,7 +84810,7 @@ export const evmNetworks = [
   {
     id: "32659",
     isTestnet: false,
-    sortIndex: 238,
+    sortIndex: 235,
     name: "Fusion Mainnet",
     themeColor: "#251d5b",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/fusion.svg",
@@ -83588,38 +84838,9 @@ export const evmNetworks = [
     isDefault: false,
   },
   {
-    id: "5777",
-    isTestnet: false,
-    sortIndex: 239,
-    name: "Ganache",
-    themeColor: "#e4a662",
-    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/ganache.webp",
-    nativeToken: null,
-    tokens: [],
-    explorerUrl: null,
-    rpcs: [
-      {
-        url: "https://127.0.0.1:7545",
-      },
-    ],
-    substrateChain: null,
-    balancesConfig: [
-      {
-        moduleType: "evm-native",
-        moduleConfig: {
-          symbol: "ETH",
-          decimals: 18,
-          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/eth.svg",
-        },
-      },
-    ],
-    balancesMetadata: [],
-    isDefault: false,
-  },
-  {
     id: "90",
     isTestnet: false,
-    sortIndex: 240,
+    sortIndex: 236,
     name: "Garizon Stage0",
     themeColor: "#b6ce4b",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/garizon.webp",
@@ -83648,7 +84869,7 @@ export const evmNetworks = [
   {
     id: "91",
     isTestnet: false,
-    sortIndex: 241,
+    sortIndex: 237,
     name: "Garizon Stage1",
     themeColor: "#b6ce4b",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/garizon.webp",
@@ -83677,7 +84898,7 @@ export const evmNetworks = [
   {
     id: "92",
     isTestnet: false,
-    sortIndex: 242,
+    sortIndex: 238,
     name: "Garizon Stage2",
     themeColor: "#b6ce4b",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/garizon.webp",
@@ -83704,67 +84925,9 @@ export const evmNetworks = [
     isDefault: false,
   },
   {
-    id: "93",
-    isTestnet: false,
-    sortIndex: 243,
-    name: "Garizon Stage3",
-    themeColor: "#b6ce4b",
-    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/garizon.webp",
-    nativeToken: null,
-    tokens: [],
-    explorerUrl: "https://explorer.garizon.com",
-    rpcs: [
-      {
-        url: "https://s3.garizon.net/rpc",
-      },
-    ],
-    substrateChain: null,
-    balancesConfig: [
-      {
-        moduleType: "evm-native",
-        moduleConfig: {
-          symbol: "GAR",
-          decimals: 18,
-          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/unknown.svg",
-        },
-      },
-    ],
-    balancesMetadata: [],
-    isDefault: false,
-  },
-  {
-    id: "486217935",
-    isTestnet: false,
-    sortIndex: 244,
-    name: "Gather Devnet Network",
-    themeColor: "#505050",
-    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
-    nativeToken: null,
-    tokens: [],
-    explorerUrl: "https://devnet-explorer.gather.network",
-    rpcs: [
-      {
-        url: "https://devnet.gather.network",
-      },
-    ],
-    substrateChain: null,
-    balancesConfig: [
-      {
-        moduleType: "evm-native",
-        moduleConfig: {
-          symbol: "GTH",
-          decimals: 18,
-          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/unknown.svg",
-        },
-      },
-    ],
-    balancesMetadata: [],
-    isDefault: false,
-  },
-  {
     id: "192837465",
     isTestnet: false,
-    sortIndex: 245,
+    sortIndex: 240,
     name: "Gather Mainnet Network",
     themeColor: "#394edd",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/gather.svg",
@@ -83794,7 +84957,7 @@ export const evmNetworks = [
   {
     id: "1777",
     isTestnet: false,
-    sortIndex: 246,
+    sortIndex: 241,
     name: "Gauss Mainnet",
     themeColor: "#a72247",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/gauss.svg",
@@ -83823,7 +84986,7 @@ export const evmNetworks = [
   {
     id: "516",
     isTestnet: false,
-    sortIndex: 247,
+    sortIndex: 242,
     name: "Gear Zero Network Mainnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -83850,67 +85013,9 @@ export const evmNetworks = [
     isDefault: false,
   },
   {
-    id: "80",
-    isTestnet: false,
-    sortIndex: 249,
-    name: "GeneChain",
-    themeColor: "#505050",
-    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
-    nativeToken: null,
-    tokens: [],
-    explorerUrl: "https://scan.genechain.io",
-    rpcs: [
-      {
-        url: "https://rpc.genechain.io",
-      },
-    ],
-    substrateChain: null,
-    balancesConfig: [
-      {
-        moduleType: "evm-native",
-        moduleConfig: {
-          symbol: "RNA",
-          decimals: 18,
-          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/unknown.svg",
-        },
-      },
-    ],
-    balancesMetadata: [],
-    isDefault: false,
-  },
-  {
-    id: "9100",
-    isTestnet: false,
-    sortIndex: 250,
-    name: "Genesis Coin",
-    themeColor: "#505050",
-    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
-    nativeToken: null,
-    tokens: [],
-    explorerUrl: null,
-    rpcs: [
-      {
-        url: "https://genesis-gn.com",
-      },
-    ],
-    substrateChain: null,
-    balancesConfig: [
-      {
-        moduleType: "evm-native",
-        moduleConfig: {
-          symbol: "GNC",
-          decimals: 18,
-          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/unknown.svg",
-        },
-      },
-    ],
-    balancesMetadata: [],
-    isDefault: false,
-  },
-  {
     id: "29",
     isTestnet: false,
-    sortIndex: 251,
+    sortIndex: 246,
     name: "Genesis L1",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -83939,7 +85044,7 @@ export const evmNetworks = [
   {
     id: "59971",
     isTestnet: false,
-    sortIndex: 252,
+    sortIndex: 247,
     name: "Genesys Code Mainnet",
     themeColor: "#e7cdfc",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/genesyscode.webp",
@@ -83968,7 +85073,7 @@ export const evmNetworks = [
   {
     id: "16507",
     isTestnet: false,
-    sortIndex: 253,
+    sortIndex: 248,
     name: "Genesys Mainnet",
     themeColor: "#391ee2",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/genesys.webp",
@@ -83998,7 +85103,7 @@ export const evmNetworks = [
   {
     id: "428",
     isTestnet: false,
-    sortIndex: 255,
+    sortIndex: 250,
     name: "Geso Verse",
     themeColor: "#90fffb",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/gesoten.webp",
@@ -84027,7 +85132,7 @@ export const evmNetworks = [
   {
     id: "8989",
     isTestnet: false,
-    sortIndex: 256,
+    sortIndex: 251,
     name: "Giant Mammoth Mainnet",
     themeColor: "#1c86bb",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/gmmt.webp",
@@ -84057,7 +85162,7 @@ export const evmNetworks = [
   {
     id: "4893",
     isTestnet: false,
-    sortIndex: 257,
+    sortIndex: 252,
     name: "Globel Chain",
     themeColor: "#525df8",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/globelchain.webp",
@@ -84086,7 +85191,7 @@ export const evmNetworks = [
   {
     id: "100",
     isTestnet: false,
-    sortIndex: 258,
+    sortIndex: 253,
     name: "Gnosis",
     themeColor: "#8e8e9e",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/100.svg",
@@ -84688,14 +85793,6 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/usdt.svg",
             },
             {
-              symbol: "TEC",
-              coingeckoId: "token-engineering-commons",
-              contractAddress: "0x5df8339c5e282ee48c0c7ce8a7d01a73d38b3b27",
-              decimals: 18,
-              isDefault: false,
-              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/token-engineering-commons.webp",
-            },
-            {
               symbol: "TORG",
               coingeckoId: "torg",
               contractAddress: "0x364b5975385b4de226cf450df82d7ed69902ac5a",
@@ -84796,12 +85893,12 @@ export const evmNetworks = [
       },
     ],
     balancesMetadata: [],
-    isDefault: true,
+    isDefault: false,
   },
   {
     id: "60",
     isTestnet: false,
-    sortIndex: 259,
+    sortIndex: 254,
     name: "GoChain",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -84831,7 +85928,7 @@ export const evmNetworks = [
   {
     id: "71402",
     isTestnet: false,
-    sortIndex: 260,
+    sortIndex: 255,
     name: "Godwoken Mainnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -84858,18 +85955,18 @@ export const evmNetworks = [
     isDefault: false,
   },
   {
-    id: "33",
+    id: "42355",
     isTestnet: false,
-    sortIndex: 261,
-    name: "GoodData Mainnet",
+    sortIndex: 256,
+    name: "GoldXChain Mainnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
     nativeToken: null,
     tokens: [],
-    explorerUrl: null,
+    explorerUrl: "https://explorer.goldxchain.io",
     rpcs: [
       {
-        url: "https://rpc.goodata.io",
+        url: "https://mainnet-rpc.goldxchain.io",
       },
     ],
     substrateChain: null,
@@ -84877,7 +85974,7 @@ export const evmNetworks = [
       {
         moduleType: "evm-native",
         moduleConfig: {
-          symbol: "GooD",
+          symbol: "GOLDX",
           decimals: 18,
           logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/unknown.svg",
         },
@@ -84889,7 +85986,7 @@ export const evmNetworks = [
   {
     id: "614",
     isTestnet: false,
-    sortIndex: 262,
+    sortIndex: 258,
     name: "Graphlinq Blockchain Mainnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -84919,7 +86016,7 @@ export const evmNetworks = [
   {
     id: "72992",
     isTestnet: false,
-    sortIndex: 263,
+    sortIndex: 259,
     name: "Grok Chain Mainnet",
     themeColor: "#ffffff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/grokicon.webp",
@@ -84948,7 +86045,7 @@ export const evmNetworks = [
   {
     id: "1000",
     isTestnet: false,
-    sortIndex: 264,
+    sortIndex: 260,
     name: "GTON Mainnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -84977,7 +86074,7 @@ export const evmNetworks = [
   {
     id: "71111",
     isTestnet: false,
-    sortIndex: 265,
+    sortIndex: 261,
     name: "GuapcoinX",
     themeColor: "#f8f8ef",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/guapcoinx.webp",
@@ -85010,38 +86107,9 @@ export const evmNetworks = [
     isDefault: false,
   },
   {
-    id: "803",
-    isTestnet: false,
-    sortIndex: 266,
-    name: "Haic",
-    themeColor: "#505050",
-    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
-    nativeToken: null,
-    tokens: [],
-    explorerUrl: null,
-    rpcs: [
-      {
-        url: "https://orig.haichain.io/",
-      },
-    ],
-    substrateChain: null,
-    balancesConfig: [
-      {
-        moduleType: "evm-native",
-        moduleConfig: {
-          symbol: "HAIC",
-          decimals: 18,
-          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/unknown.svg",
-        },
-      },
-    ],
-    balancesMetadata: [],
-    isDefault: false,
-  },
-  {
     id: "1280",
     isTestnet: false,
-    sortIndex: 267,
+    sortIndex: 263,
     name: "HALO Mainnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -85071,7 +86139,7 @@ export const evmNetworks = [
   {
     id: "25888",
     isTestnet: false,
-    sortIndex: 268,
+    sortIndex: 264,
     name: "Hammer Chain Mainnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -85100,7 +86168,7 @@ export const evmNetworks = [
   {
     id: "8794598",
     isTestnet: false,
-    sortIndex: 269,
+    sortIndex: 265,
     name: "HAPchain",
     themeColor: "#3fa9f4",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/hap.webp",
@@ -85129,7 +86197,7 @@ export const evmNetworks = [
   {
     id: "11235",
     isTestnet: false,
-    sortIndex: 270,
+    sortIndex: 266,
     name: "Haqq Network",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -85161,7 +86229,7 @@ export const evmNetworks = [
   {
     id: "1666900000",
     isTestnet: false,
-    sortIndex: 271,
+    sortIndex: 267,
     name: "Harmony Devnet Shard 0",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -85190,7 +86258,7 @@ export const evmNetworks = [
   {
     id: "1666900001",
     isTestnet: false,
-    sortIndex: 272,
+    sortIndex: 268,
     name: "Harmony Devnet Shard 1",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -85219,7 +86287,7 @@ export const evmNetworks = [
   {
     id: "1666600000",
     isTestnet: false,
-    sortIndex: 273,
+    sortIndex: 269,
     name: "Harmony Mainnet Shard 0",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -86135,7 +87203,7 @@ export const evmNetworks = [
   {
     id: "1666600001",
     isTestnet: false,
-    sortIndex: 274,
+    sortIndex: 270,
     name: "Harmony Mainnet Shard 1",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -86164,7 +87232,7 @@ export const evmNetworks = [
   {
     id: "11119",
     isTestnet: false,
-    sortIndex: 275,
+    sortIndex: 271,
     name: "HashBit Mainnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -86195,45 +87263,9 @@ export const evmNetworks = [
     isDefault: false,
   },
   {
-    id: "295",
-    isTestnet: false,
-    sortIndex: 277,
-    name: "Hedera Mainnet",
-    themeColor: "#ffffff",
-    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/hedera.webp",
-    nativeToken: null,
-    tokens: [],
-    explorerUrl: "https://hashscan.io/mainnet",
-    rpcs: [
-      {
-        url: "https://mainnet.hashio.io/api",
-      },
-    ],
-    substrateChain: null,
-    balancesConfig: [
-      {
-        moduleType: "evm-native",
-        moduleConfig: {
-          symbol: "HBAR",
-          decimals: 18,
-          coingeckoId: "hedera-hashgraph",
-          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/hedera-hashgraph.webp",
-        },
-      },
-      {
-        moduleType: "evm-erc20",
-        moduleConfig: {
-          tokens: [],
-        },
-      },
-    ],
-    balancesMetadata: [],
-    isDefault: false,
-  },
-  {
     id: "8668",
     isTestnet: false,
-    sortIndex: 278,
+    sortIndex: 273,
     name: "Hela Official Runtime Mainnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -86260,38 +87292,9 @@ export const evmNetworks = [
     isDefault: false,
   },
   {
-    id: "26600",
-    isTestnet: false,
-    sortIndex: 279,
-    name: "Hertz Network Mainnet",
-    themeColor: "#505050",
-    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
-    nativeToken: null,
-    tokens: [],
-    explorerUrl: "https://hertzscan.com",
-    rpcs: [
-      {
-        url: "https://mainnet-rpc.hertzscan.com",
-      },
-    ],
-    substrateChain: null,
-    balancesConfig: [
-      {
-        moduleType: "evm-native",
-        moduleConfig: {
-          symbol: "HTZ",
-          decimals: 18,
-          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/unknown.svg",
-        },
-      },
-    ],
-    balancesMetadata: [],
-    isDefault: false,
-  },
-  {
     id: "710",
     isTestnet: false,
-    sortIndex: 280,
+    sortIndex: 275,
     name: "Highbury",
     themeColor: "#e9f144",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/highbury.webp",
@@ -86321,9 +87324,38 @@ export const evmNetworks = [
     isDefault: false,
   },
   {
+    id: "8080808",
+    isTestnet: false,
+    sortIndex: 276,
+    name: "Hokum",
+    themeColor: "#ffffff",
+    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/hokum.webp",
+    nativeToken: null,
+    tokens: [],
+    explorerUrl: "https://explorer.hokum.gg",
+    rpcs: [
+      {
+        url: "https://mainnet.hokum.gg",
+      },
+    ],
+    substrateChain: null,
+    balancesConfig: [
+      {
+        moduleType: "evm-native",
+        moduleConfig: {
+          symbol: "ETH",
+          decimals: 18,
+          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/eth.svg",
+        },
+      },
+    ],
+    balancesMetadata: [],
+    isDefault: false,
+  },
+  {
     id: "19011",
     isTestnet: false,
-    sortIndex: 281,
+    sortIndex: 277,
     name: "HOME Verse Mainnet",
     themeColor: "#ffffff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/home_verse.webp",
@@ -86352,7 +87384,7 @@ export const evmNetworks = [
   {
     id: "70",
     isTestnet: false,
-    sortIndex: 282,
+    sortIndex: 278,
     name: "Hoo Smart Chain",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -86384,7 +87416,7 @@ export const evmNetworks = [
   {
     id: "7332",
     isTestnet: false,
-    sortIndex: 283,
+    sortIndex: 279,
     name: "Horizen EON Mainnet",
     themeColor: "#0f9ee4",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/eon.webp",
@@ -86416,7 +87448,7 @@ export const evmNetworks = [
   {
     id: "5234",
     isTestnet: false,
-    sortIndex: 285,
+    sortIndex: 281,
     name: "Humanode Mainnet",
     themeColor: "#ffb687",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/humanode.webp",
@@ -86445,7 +87477,7 @@ export const evmNetworks = [
   {
     id: "1089",
     isTestnet: false,
-    sortIndex: 286,
+    sortIndex: 282,
     name: "Humans.ai Mainnet",
     themeColor: "#ffffff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/humans-dark.webp",
@@ -86490,7 +87522,7 @@ export const evmNetworks = [
   {
     id: "128",
     isTestnet: false,
-    sortIndex: 287,
+    sortIndex: 283,
     name: "Huobi ECO Chain Mainnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -86764,14 +87796,6 @@ export const evmNetworks = [
               decimals: 18,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/htm.webp",
-            },
-            {
-              symbol: "HTMoon",
-              coingeckoId: "htmoon",
-              contractAddress: "0xb62e3b6a3866f5754fdefcf82e733310e2851043",
-              decimals: 9,
-              isDefault: false,
-              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/htmoon.webp",
             },
             {
               symbol: "HBCH",
@@ -87079,7 +88103,7 @@ export const evmNetworks = [
   {
     id: "622277",
     isTestnet: false,
-    sortIndex: 289,
+    sortIndex: 285,
     name: "Hypra Mainnet",
     themeColor: "#ffffff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/rethereum.webp",
@@ -87094,10 +88118,13 @@ export const evmNetworks = [
         url: "https://rpc.rethereum.org",
       },
       {
-        url: "https://rethereum.rpc.restratagem.com",
+        url: "https://rpc.rthcentral.org",
       },
       {
-        url: "https://rpc.rthcentral.org",
+        url: "https://hypra.rpc.thirdweb.com",
+      },
+      {
+        url: "https://rethereum.rpc.restratagem.com",
       },
     ],
     substrateChain: null,
@@ -87117,7 +88144,7 @@ export const evmNetworks = [
   {
     id: "3639",
     isTestnet: false,
-    sortIndex: 290,
+    sortIndex: 286,
     name: "iChain Network",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -87146,7 +88173,7 @@ export const evmNetworks = [
   {
     id: "142857",
     isTestnet: false,
-    sortIndex: 291,
+    sortIndex: 287,
     name: "ICPlaza Mainnet",
     themeColor: "#f8a51d",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/icplaza.webp",
@@ -87175,7 +88202,7 @@ export const evmNetworks = [
   {
     id: "74",
     isTestnet: false,
-    sortIndex: 292,
+    sortIndex: 288,
     name: "IDChain Mainnet",
     themeColor: "#5240c8",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/idchain.webp",
@@ -87204,7 +88231,7 @@ export const evmNetworks = [
   {
     id: "134",
     isTestnet: false,
-    sortIndex: 293,
+    sortIndex: 289,
     name: "iExec Sidechain",
     themeColor: "#ffcf3c",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/rlc.webp",
@@ -87233,7 +88260,7 @@ export const evmNetworks = [
   {
     id: "3100",
     isTestnet: false,
-    sortIndex: 295,
+    sortIndex: 291,
     name: "Immu3 EVM",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -87262,7 +88289,7 @@ export const evmNetworks = [
   {
     id: "5555555",
     isTestnet: false,
-    sortIndex: 296,
+    sortIndex: 292,
     name: "Imversed Mainnet",
     themeColor: "#6d76e7",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/imversed.webp",
@@ -87272,9 +88299,6 @@ export const evmNetworks = [
     rpcs: [
       {
         url: "https://jsonrpc.imversed.network",
-      },
-      {
-        url: "https://ws-jsonrpc.imversed.network",
       },
     ],
     substrateChain: null,
@@ -87292,67 +88316,9 @@ export const evmNetworks = [
     isDefault: false,
   },
   {
-    id: "18289463",
-    isTestnet: false,
-    sortIndex: 301,
-    name: "IOLite",
-    themeColor: "#505050",
-    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
-    nativeToken: null,
-    tokens: [],
-    explorerUrl: null,
-    rpcs: [
-      {
-        url: "https://net.iolite.io",
-      },
-    ],
-    substrateChain: null,
-    balancesConfig: [
-      {
-        moduleType: "evm-native",
-        moduleConfig: {
-          symbol: "ILT",
-          decimals: 18,
-          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/unknown.svg",
-        },
-      },
-    ],
-    balancesMetadata: [],
-    isDefault: false,
-  },
-  {
-    id: "1197",
-    isTestnet: false,
-    sortIndex: 302,
-    name: "Iora Chain",
-    themeColor: "#00e298",
-    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/iorachain.webp",
-    nativeToken: null,
-    tokens: [],
-    explorerUrl: "https://explorer.iorachain.com",
-    rpcs: [
-      {
-        url: "https://dataseed.iorachain.com",
-      },
-    ],
-    substrateChain: null,
-    balancesConfig: [
-      {
-        moduleType: "evm-native",
-        moduleConfig: {
-          symbol: "IORA",
-          decimals: 18,
-          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/unknown.svg",
-        },
-      },
-    ],
-    balancesMetadata: [],
-    isDefault: false,
-  },
-  {
     id: "4689",
     isTestnet: false,
-    sortIndex: 303,
+    sortIndex: 298,
     name: "IoTeX Network Mainnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -87382,7 +88348,7 @@ export const evmNetworks = [
   {
     id: "1122334455",
     isTestnet: false,
-    sortIndex: 304,
+    sortIndex: 299,
     name: "IPOS Network",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -87390,9 +88356,6 @@ export const evmNetworks = [
     tokens: [],
     explorerUrl: null,
     rpcs: [
-      {
-        url: "https://rpc.iposlab.com",
-      },
       {
         url: "https://rpc2.iposlab.com",
       },
@@ -87414,7 +88377,7 @@ export const evmNetworks = [
   {
     id: "6688",
     isTestnet: false,
-    sortIndex: 305,
+    sortIndex: 300,
     name: "IRIShub",
     themeColor: "#3365ff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/irishub.webp",
@@ -87446,7 +88409,7 @@ export const evmNetworks = [
   {
     id: "35011",
     isTestnet: false,
-    sortIndex: 306,
+    sortIndex: 301,
     name: "J2O Taro",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -87475,7 +88438,7 @@ export const evmNetworks = [
   {
     id: "202624",
     isTestnet: false,
-    sortIndex: 307,
+    sortIndex: 302,
     name: "Jellie",
     themeColor: "#7b14cf",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/twala.webp",
@@ -87504,7 +88467,7 @@ export const evmNetworks = [
   {
     id: "3501",
     isTestnet: false,
-    sortIndex: 308,
+    sortIndex: 303,
     name: "JFIN Chain",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -87521,7 +88484,7 @@ export const evmNetworks = [
       {
         moduleType: "evm-native",
         moduleConfig: {
-          symbol: "jfin",
+          symbol: "JFIN",
           decimals: 18,
           logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/unknown.svg",
         },
@@ -87533,10 +88496,10 @@ export const evmNetworks = [
   {
     id: "8899",
     isTestnet: false,
-    sortIndex: 309,
+    sortIndex: 304,
     name: "JIBCHAIN L1",
-    themeColor: "#505050",
-    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
+    themeColor: "#b09c7c",
+    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/jbc.webp",
     nativeToken: null,
     tokens: [],
     explorerUrl: "https://exp-l1.jibchain.net",
@@ -87565,7 +88528,7 @@ export const evmNetworks = [
   {
     id: "1392",
     isTestnet: false,
-    sortIndex: 310,
+    sortIndex: 305,
     name: "Joseon Mainnet",
     themeColor: "#1d4c90",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/joseon.svg",
@@ -87595,7 +88558,7 @@ export const evmNetworks = [
   {
     id: "3666",
     isTestnet: false,
-    sortIndex: 311,
+    sortIndex: 306,
     name: "Jouleverse Mainnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -87622,38 +88585,9 @@ export const evmNetworks = [
     isDefault: false,
   },
   {
-    id: "35855456",
-    isTestnet: false,
-    sortIndex: 312,
-    name: "Joys Digital Mainnet",
-    themeColor: "#505050",
-    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
-    nativeToken: null,
-    tokens: [],
-    explorerUrl: null,
-    rpcs: [
-      {
-        url: "https://node.joys.digital",
-      },
-    ],
-    substrateChain: null,
-    balancesConfig: [
-      {
-        moduleType: "evm-native",
-        moduleConfig: {
-          symbol: "JOYS",
-          decimals: 18,
-          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/unknown.svg",
-        },
-      },
-    ],
-    balancesMetadata: [],
-    isDefault: false,
-  },
-  {
     id: "668",
     isTestnet: false,
-    sortIndex: 314,
+    sortIndex: 309,
     name: "JuncaChain",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -87682,7 +88616,7 @@ export const evmNetworks = [
   {
     id: "2718",
     isTestnet: false,
-    sortIndex: 316,
+    sortIndex: 311,
     name: "K-LAOS",
     themeColor: "#d7ff5e",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/k-laos.webp",
@@ -87711,7 +88645,7 @@ export const evmNetworks = [
   {
     id: "1379",
     isTestnet: false,
-    sortIndex: 318,
+    sortIndex: 313,
     name: "Kalar Chain",
     themeColor: "#3fbafe",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/kalarchain.webp",
@@ -87739,9 +88673,38 @@ export const evmNetworks = [
     isDefault: false,
   },
   {
+    id: "654",
+    isTestnet: false,
+    sortIndex: 314,
+    name: "Kalichain",
+    themeColor: "#e5bb99",
+    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/kalichain.webp",
+    nativeToken: null,
+    tokens: [],
+    explorerUrl: "https://explorer.kalichain.com",
+    rpcs: [
+      {
+        url: "https://mainnet.kalichain.com",
+      },
+    ],
+    substrateChain: null,
+    balancesConfig: [
+      {
+        moduleType: "evm-native",
+        moduleConfig: {
+          symbol: "KALIS",
+          decimals: 18,
+          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/unknown.svg",
+        },
+      },
+    ],
+    balancesMetadata: [],
+    isDefault: false,
+  },
+  {
     id: "653",
     isTestnet: false,
-    sortIndex: 319,
+    sortIndex: 315,
     name: "Kalichain Mainnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -87770,7 +88733,7 @@ export const evmNetworks = [
   {
     id: "3888",
     isTestnet: false,
-    sortIndex: 320,
+    sortIndex: 316,
     name: "KalyChain Mainnet",
     themeColor: "#d7a015",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/kalychain.webp",
@@ -87800,7 +88763,7 @@ export const evmNetworks = [
   {
     id: "24",
     isTestnet: false,
-    sortIndex: 322,
+    sortIndex: 318,
     name: "KardiaChain Mainnet",
     themeColor: "#e3e4e8",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/kardiachain.webp",
@@ -87830,7 +88793,7 @@ export const evmNetworks = [
   {
     id: "686",
     isTestnet: false,
-    sortIndex: 324,
+    sortIndex: 320,
     name: "Karura Network",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -87860,7 +88823,7 @@ export const evmNetworks = [
   {
     id: "2222",
     isTestnet: false,
-    sortIndex: 325,
+    sortIndex: 321,
     name: "Kava",
     themeColor: "#ff564f",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/kava.svg",
@@ -87870,12 +88833,6 @@ export const evmNetworks = [
     rpcs: [
       {
         url: "https://evm.kava.io",
-      },
-      {
-        url: "https://kava-rpc.gateway.pokt.network",
-      },
-      {
-        url: "https://kava-evm.rpc.thirdweb.com",
       },
       {
         url: "https://kava-evm.publicnode.com",
@@ -87899,7 +88856,7 @@ export const evmNetworks = [
   {
     id: "321",
     isTestnet: false,
-    sortIndex: 326,
+    sortIndex: 322,
     name: "KCC Mainnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -87912,9 +88869,6 @@ export const evmNetworks = [
       },
       {
         url: "https://kcc.mytokenpocket.vip",
-      },
-      {
-        url: "https://public-rpc.blockpi.io/http/kcc",
       },
     ],
     substrateChain: null,
@@ -87939,14 +88893,6 @@ export const evmNetworks = [
               decimals: 18,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/bitcoin-br.webp",
-            },
-            {
-              symbol: "KPY",
-              coingeckoId: "kupay",
-              contractAddress: "0xf12f31f01380050c3c3ecbde3670c3542e25cd5b",
-              decimals: 18,
-              isDefault: false,
-              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/kupay.webp",
             },
             {
               symbol: "KUS",
@@ -88044,39 +88990,9 @@ export const evmNetworks = [
     isDefault: false,
   },
   {
-    id: "420420",
-    isTestnet: false,
-    sortIndex: 327,
-    name: "Kekchain",
-    themeColor: "#2e7632",
-    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/kek.svg",
-    nativeToken: null,
-    tokens: [],
-    explorerUrl: "https://mainnet-explorer.kekchain.com",
-    rpcs: [
-      {
-        url: "https://mainnet.kekchain.com",
-      },
-    ],
-    substrateChain: null,
-    balancesConfig: [
-      {
-        moduleType: "evm-native",
-        moduleConfig: {
-          symbol: "KEK",
-          decimals: 18,
-          coingeckoId: "kekchain",
-          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/kekchain.webp",
-        },
-      },
-    ],
-    balancesMetadata: [],
-    isDefault: false,
-  },
-  {
     id: "8217",
     isTestnet: false,
-    sortIndex: 331,
+    sortIndex: 326,
     name: "Klaytn Mainnet Cypress",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -88103,41 +89019,9 @@ export const evmNetworks = [
     isDefault: false,
   },
   {
-    id: "7331",
-    isTestnet: false,
-    sortIndex: 332,
-    name: "KLYNTAR",
-    themeColor: "#ffffff",
-    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/klyntar.webp",
-    nativeToken: null,
-    tokens: [],
-    explorerUrl: null,
-    rpcs: [
-      {
-        url: "https://evm.klyntar.org/kly_evm_rpc",
-      },
-      {
-        url: "https://evm.klyntarscan.org/kly_evm_rpc",
-      },
-    ],
-    substrateChain: null,
-    balancesConfig: [
-      {
-        moduleType: "evm-native",
-        moduleConfig: {
-          symbol: "KLY",
-          decimals: 18,
-          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/unknown.svg",
-        },
-      },
-    ],
-    balancesMetadata: [],
-    isDefault: false,
-  },
-  {
     id: "2559",
     isTestnet: false,
-    sortIndex: 333,
+    sortIndex: 328,
     name: "Kortho Mainnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -88164,38 +89048,9 @@ export const evmNetworks = [
     isDefault: false,
   },
   {
-    id: "8285",
-    isTestnet: false,
-    sortIndex: 334,
-    name: "KorthoTest",
-    themeColor: "#505050",
-    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
-    nativeToken: null,
-    tokens: [],
-    explorerUrl: null,
-    rpcs: [
-      {
-        url: "https://www.krotho-test.net",
-      },
-    ],
-    substrateChain: null,
-    balancesConfig: [
-      {
-        moduleType: "evm-native",
-        moduleConfig: {
-          symbol: "KTO",
-          decimals: 11,
-          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/unknown.svg",
-        },
-      },
-    ],
-    balancesMetadata: [],
-    isDefault: false,
-  },
-  {
     id: "2241",
     isTestnet: false,
-    sortIndex: 338,
+    sortIndex: 333,
     name: "Krest Network",
     themeColor: "#bb1301",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/krest.webp",
@@ -88228,7 +89083,7 @@ export const evmNetworks = [
   {
     id: "255",
     isTestnet: false,
-    sortIndex: 339,
+    sortIndex: 334,
     name: "Kroma",
     themeColor: "#7de13f",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/kroma.svg",
@@ -88258,7 +89113,7 @@ export const evmNetworks = [
   {
     id: "2358",
     isTestnet: false,
-    sortIndex: 340,
+    sortIndex: 335,
     name: "Kroma Sepolia",
     themeColor: "#7de13f",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/kroma.svg",
@@ -88287,7 +89142,7 @@ export const evmNetworks = [
   {
     id: "274",
     isTestnet: false,
-    sortIndex: 344,
+    sortIndex: 339,
     name: "LaChain",
     themeColor: "#5e48bf",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/lachain-network.webp",
@@ -88323,7 +89178,7 @@ export const evmNetworks = [
   {
     id: "225",
     isTestnet: false,
-    sortIndex: 345,
+    sortIndex: 340,
     name: "LACHAIN Mainnet",
     themeColor: "#5e48bf",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/lachain-io.webp",
@@ -88350,38 +89205,9 @@ export const evmNetworks = [
     isDefault: false,
   },
   {
-    id: "667",
-    isTestnet: false,
-    sortIndex: 346,
-    name: "LAOS Arrakis",
-    themeColor: "#66d5ff",
-    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/laos.webp",
-    nativeToken: null,
-    tokens: [],
-    explorerUrl: "https://arrakis.gorengine.com",
-    rpcs: [
-      {
-        url: "https://arrakis.gorengine.com/own",
-      },
-    ],
-    substrateChain: null,
-    balancesConfig: [
-      {
-        moduleType: "evm-native",
-        moduleConfig: {
-          symbol: "LAOS",
-          decimals: 18,
-          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/unknown.svg",
-        },
-      },
-    ],
-    balancesMetadata: [],
-    isDefault: false,
-  },
-  {
     id: "1890",
     isTestnet: false,
-    sortIndex: 347,
+    sortIndex: 341,
     name: "Lightlink Phoenix Mainnet",
     themeColor: "#3cbaff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/lightlink.webp",
@@ -88390,10 +89216,7 @@ export const evmNetworks = [
     explorerUrl: "https://phoenix.lightlink.io",
     rpcs: [
       {
-        url: "https://replicator-01.phoenix.lightlink.io/rpc/v1",
-      },
-      {
-        url: "https://replicator-02.phoenix.lightlink.io/rpc/v1",
+        url: "https://replicator.phoenix.lightlink.io/rpc/v1",
       },
     ],
     substrateChain: null,
@@ -88482,38 +89305,9 @@ export const evmNetworks = [
     isDefault: false,
   },
   {
-    id: "163",
-    isTestnet: false,
-    sortIndex: 348,
-    name: "Lightstreams Mainnet",
-    themeColor: "#505050",
-    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
-    nativeToken: null,
-    tokens: [],
-    explorerUrl: null,
-    rpcs: [
-      {
-        url: "https://node.mainnet.lightstreams.io",
-      },
-    ],
-    substrateChain: null,
-    balancesConfig: [
-      {
-        moduleType: "evm-native",
-        moduleConfig: {
-          symbol: "PHT",
-          decimals: 18,
-          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/unknown.svg",
-        },
-      },
-    ],
-    balancesMetadata: [],
-    isDefault: false,
-  },
-  {
     id: "59144",
     isTestnet: false,
-    sortIndex: 349,
+    sortIndex: 342,
     name: "Linea",
     themeColor: "#ffffff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/linea.svg",
@@ -88605,6 +89399,14 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/horizon-2.webp",
             },
             {
+              symbol: "ITP",
+              coingeckoId: "interport-token",
+              contractAddress: "0x2b1d36f5b61addaf7da7ebbd11b35fd8cfb0de31",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/interport-token.webp",
+            },
+            {
               symbol: "wUSK",
               coingeckoId: "kuma-protocol-wrapped-usk",
               contractAddress: "0x2f0b4300074afc01726262d4cc9c1d2619d7297a",
@@ -88627,6 +89429,14 @@ export const evmNetworks = [
               decimals: 18,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/leetswap-linea.webp",
+            },
+            {
+              symbol: "LINDA",
+              coingeckoId: "linda-2",
+              contractAddress: "0x82cc61354d78b846016b559e3ccd766fa7e793d5",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/linda-2.webp",
             },
             {
               symbol: "LVC",
@@ -88780,67 +89590,9 @@ export const evmNetworks = [
     isDefault: false,
   },
   {
-    id: "84",
-    isTestnet: false,
-    sortIndex: 350,
-    name: "Linqto Devnet",
-    themeColor: "#505050",
-    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
-    nativeToken: null,
-    tokens: [],
-    explorerUrl: "https://explorer.linqto-dev.com",
-    rpcs: [
-      {
-        url: "https://linqto-dev.com",
-      },
-    ],
-    substrateChain: null,
-    balancesConfig: [
-      {
-        moduleType: "evm-native",
-        moduleConfig: {
-          symbol: "XRP",
-          decimals: 18,
-          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/unknown.svg",
-        },
-      },
-    ],
-    balancesMetadata: [],
-    isDefault: false,
-  },
-  {
-    id: "50001",
-    isTestnet: false,
-    sortIndex: 353,
-    name: "Liveplex OracleEVM",
-    themeColor: "#505050",
-    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
-    nativeToken: null,
-    tokens: [],
-    explorerUrl: null,
-    rpcs: [
-      {
-        url: "https://rpc.oracle.liveplex.io",
-      },
-    ],
-    substrateChain: null,
-    balancesConfig: [
-      {
-        moduleType: "evm-native",
-        moduleConfig: {
-          symbol: "ETH",
-          decimals: 18,
-          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/eth.svg",
-        },
-      },
-    ],
-    balancesMetadata: [],
-    isDefault: false,
-  },
-  {
     id: "1440",
     isTestnet: false,
-    sortIndex: 354,
+    sortIndex: 347,
     name: "Living Assets Mainnet",
     themeColor: "#9485ac",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/livingassets.webp",
@@ -88872,7 +89624,7 @@ export const evmNetworks = [
   {
     id: "15551",
     isTestnet: false,
-    sortIndex: 356,
+    sortIndex: 349,
     name: "LoopNetwork Mainnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -88900,41 +89652,9 @@ export const evmNetworks = [
     isDefault: false,
   },
   {
-    id: "998",
-    isTestnet: false,
-    sortIndex: 357,
-    name: "Lucky Network",
-    themeColor: "#e1198c",
-    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/lucky.webp",
-    nativeToken: null,
-    tokens: [],
-    explorerUrl: "https://explorer.luckynetwork.org",
-    rpcs: [
-      {
-        url: "https://rpc.luckynetwork.org",
-      },
-      {
-        url: "https://rpc.lnscan.org",
-      },
-    ],
-    substrateChain: null,
-    balancesConfig: [
-      {
-        moduleType: "evm-native",
-        moduleConfig: {
-          symbol: "L99",
-          decimals: 18,
-          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/unknown.svg",
-        },
-      },
-    ],
-    balancesMetadata: [],
-    isDefault: false,
-  },
-  {
     id: "1688",
     isTestnet: false,
-    sortIndex: 358,
+    sortIndex: 351,
     name: "LUDAN Mainnet",
     themeColor: "#f8bd34",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/ludan.webp",
@@ -88963,7 +89683,7 @@ export const evmNetworks = [
   {
     id: "42",
     isTestnet: false,
-    sortIndex: 359,
+    sortIndex: 352,
     name: "LUKSO Mainnet",
     themeColor: "#513ba7",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/lukso.webp",
@@ -88993,7 +89713,7 @@ export const evmNetworks = [
   {
     id: "721",
     isTestnet: false,
-    sortIndex: 360,
+    sortIndex: 353,
     name: "Lycan Chain",
     themeColor: "#ef9049",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/lycanchain.webp",
@@ -89022,7 +89742,7 @@ export const evmNetworks = [
   {
     id: "957",
     isTestnet: false,
-    sortIndex: 361,
+    sortIndex: 354,
     name: "Lyra Chain",
     themeColor: "#26fab0",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/lyra.webp",
@@ -89051,7 +89771,7 @@ export const evmNetworks = [
   {
     id: "786",
     isTestnet: false,
-    sortIndex: 362,
+    sortIndex: 355,
     name: "MAAL Chain",
     themeColor: "#034485",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/maal.webp",
@@ -89086,7 +89806,7 @@ export const evmNetworks = [
   {
     id: "169",
     isTestnet: false,
-    sortIndex: 365,
+    sortIndex: 358,
     name: "Manta Pacific Mainnet",
     themeColor: "#e76abd",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/manta.webp",
@@ -89113,6 +89833,14 @@ export const evmNetworks = [
         moduleType: "evm-erc20",
         moduleConfig: {
           tokens: [
+            {
+              symbol: "ASM",
+              coingeckoId: "asmatch",
+              contractAddress: "0xcd5d6de3fdbce1895f0dac13a065673599ed6806",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/asmatch.webp",
+            },
             {
               symbol: "DAI",
               coingeckoId: "bridged-dai-stablecoin-manta-pacific",
@@ -89178,12 +89906,28 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/goku-money-gai.webp",
             },
             {
+              symbol: "KUMA",
+              coingeckoId: "kuma",
+              contractAddress: "0xca24fdce9d4d9bd69c829689baea02e34d025f43",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/kuma.webp",
+            },
+            {
               symbol: "MTS",
               coingeckoId: "mantaswap",
               contractAddress: "0xf584c4521bb890b0ad1eb68a9b1113339e0a7e85",
               decimals: 18,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/mantaswap.webp",
+            },
+            {
+              symbol: "MNU",
+              coingeckoId: "minu-the-manta",
+              contractAddress: "0x0d613b80f9afb3cef99fe26702227d74b0178740",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/minu-the-manta.webp",
             },
           ],
         },
@@ -89195,7 +89939,7 @@ export const evmNetworks = [
   {
     id: "5000",
     isTestnet: false,
-    sortIndex: 366,
+    sortIndex: 359,
     name: "Mantle",
     themeColor: "#ffffff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/mantle.webp",
@@ -89234,6 +89978,14 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/axlusdc.webp",
             },
             {
+              symbol: "BARK",
+              coingeckoId: "bark-ai",
+              contractAddress: "0x70ba1a777b3f639c58fd5bc6a5c8780ddcef533b",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/bark-ai.webp",
+            },
+            {
               symbol: "CTT",
               coingeckoId: "cashtree-token",
               contractAddress: "0x6a3b0eb5b57c9a4f5772fc900dae427e65f8c1a5",
@@ -89248,6 +90000,14 @@ export const evmNetworks = [
               decimals: 18,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/fbomb.webp",
+            },
+            {
+              symbol: "JOE",
+              coingeckoId: "joe",
+              contractAddress: "0x371c7ec6d8039ff7933a2aa28eb827ffe1f52f07",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/joe.webp",
             },
             {
               symbol: "KTC",
@@ -89314,6 +90074,14 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/mimo-capital-ag-us-kuma-interest-bearing-token.webp",
             },
             {
+              symbol: "MOE",
+              coingeckoId: "moe-3",
+              contractAddress: "0x4515a45337f461a11ff0fe8abf3c606ae5dc00c9",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/moe-3.webp",
+            },
+            {
               symbol: "NFTE",
               coingeckoId: "nftearth",
               contractAddress: "0x3e173b825adeef9661920b91a8d50b075ad51ba5",
@@ -89328,6 +90096,14 @@ export const evmNetworks = [
               decimals: 18,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/ondo-us-dollar-yield.webp",
+            },
+            {
+              symbol: "stUSD",
+              coingeckoId: "solv-protocol-stusd",
+              contractAddress: "0x7cbf716aa9a6114281188867572ac87586e4abf2",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/solv-protocol-stusd.webp",
             },
             {
               symbol: "USDLR",
@@ -89395,7 +90171,7 @@ export const evmNetworks = [
   {
     id: "22776",
     isTestnet: false,
-    sortIndex: 367,
+    sortIndex: 360,
     name: "MAP Mainnet",
     themeColor: "#ffffff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/map.webp",
@@ -89424,7 +90200,7 @@ export const evmNetworks = [
   {
     id: "431140",
     isTestnet: false,
-    sortIndex: 368,
+    sortIndex: 361,
     name: "Markr Go",
     themeColor: "#e94244",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/markrgo.webp",
@@ -89453,7 +90229,7 @@ export const evmNetworks = [
   {
     id: "8848",
     isTestnet: false,
-    sortIndex: 369,
+    sortIndex: 362,
     name: "MARO Blockchain Mainnet",
     themeColor: "#2f3e46",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/MARO.webp",
@@ -89483,7 +90259,7 @@ export const evmNetworks = [
   {
     id: "1139",
     isTestnet: false,
-    sortIndex: 370,
+    sortIndex: 363,
     name: "MathChain",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -89491,9 +90267,6 @@ export const evmNetworks = [
     tokens: [],
     explorerUrl: null,
     rpcs: [
-      {
-        url: "https://mathchain-asia.maiziqianbao.net/rpc",
-      },
       {
         url: "https://mathchain-us.maiziqianbao.net/rpc",
       },
@@ -89516,7 +90289,7 @@ export const evmNetworks = [
   {
     id: "29548",
     isTestnet: false,
-    sortIndex: 371,
+    sortIndex: 364,
     name: "MCH Verse Mainnet",
     themeColor: "#bd40f5",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/mch_verse.webp",
@@ -89545,7 +90318,7 @@ export const evmNetworks = [
   {
     id: "333000333",
     isTestnet: false,
-    sortIndex: 372,
+    sortIndex: 365,
     name: "Meld",
     themeColor: "#e71845",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/meld.webp",
@@ -89575,7 +90348,7 @@ export const evmNetworks = [
   {
     id: "1909",
     isTestnet: false,
-    sortIndex: 373,
+    sortIndex: 366,
     name: "Merkle Scan",
     themeColor: "#b1e40f",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/merklescan.webp",
@@ -89602,9 +90375,38 @@ export const evmNetworks = [
     isDefault: false,
   },
   {
+    id: "571",
+    isTestnet: false,
+    sortIndex: 367,
+    name: "MetaChain Mainnet",
+    themeColor: "#8f8f91",
+    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/metachain.svg",
+    nativeToken: null,
+    tokens: [],
+    explorerUrl: "https://explorer.metatime.com",
+    rpcs: [
+      {
+        url: "https://rpc.metatime.com",
+      },
+    ],
+    substrateChain: null,
+    balancesConfig: [
+      {
+        moduleType: "evm-native",
+        moduleConfig: {
+          symbol: "MTC",
+          decimals: 18,
+          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/unknown.svg",
+        },
+      },
+    ],
+    balancesMetadata: [],
+    isDefault: false,
+  },
+  {
     id: "112358",
     isTestnet: false,
-    sortIndex: 374,
+    sortIndex: 368,
     name: "Metachain One Mainnet",
     themeColor: "#ff8b8c",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/metao.webp",
@@ -89636,7 +90438,7 @@ export const evmNetworks = [
   {
     id: "11",
     isTestnet: false,
-    sortIndex: 375,
+    sortIndex: 369,
     name: "Metadium Mainnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -89664,38 +90466,9 @@ export const evmNetworks = [
     isDefault: false,
   },
   {
-    id: "16000",
-    isTestnet: false,
-    sortIndex: 376,
-    name: "MetaDot Mainnet",
-    themeColor: "#505050",
-    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
-    nativeToken: null,
-    tokens: [],
-    explorerUrl: null,
-    rpcs: [
-      {
-        url: "https://mainnet.metadot.network",
-      },
-    ],
-    substrateChain: null,
-    balancesConfig: [
-      {
-        moduleType: "evm-native",
-        moduleConfig: {
-          symbol: "MTT",
-          decimals: 18,
-          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/unknown.svg",
-        },
-      },
-    ],
-    balancesMetadata: [],
-    isDefault: false,
-  },
-  {
     id: "381931",
     isTestnet: false,
-    sortIndex: 377,
+    sortIndex: 371,
     name: "Metal C-Chain",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -89725,7 +90498,7 @@ export const evmNetworks = [
   {
     id: "381932",
     isTestnet: false,
-    sortIndex: 378,
+    sortIndex: 372,
     name: "Metal Tahoe C-Chain",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -89753,38 +90526,9 @@ export const evmNetworks = [
     isDefault: false,
   },
   {
-    id: "2122",
-    isTestnet: false,
-    sortIndex: 379,
-    name: "Metaplayerone Mainnet",
-    themeColor: "#ee7f1a",
-    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/metad.webp",
-    nativeToken: null,
-    tokens: [],
-    explorerUrl: "https://scan.metaplayer.one",
-    rpcs: [
-      {
-        url: "https://rpc.metaplayer.one/",
-      },
-    ],
-    substrateChain: null,
-    balancesConfig: [
-      {
-        moduleType: "evm-native",
-        moduleConfig: {
-          symbol: "METAD",
-          decimals: 18,
-          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/unknown.svg",
-        },
-      },
-    ],
-    balancesMetadata: [],
-    isDefault: false,
-  },
-  {
     id: "1088",
     isTestnet: false,
-    sortIndex: 380,
+    sortIndex: 374,
     name: "Metis Andromeda Mainnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -89876,6 +90620,14 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/athena-finance.webp",
             },
             {
+              symbol: "BARSIK",
+              coingeckoId: "barsik",
+              contractAddress: "0x0cf2f4cb2faad0fe35eff943452339c5699d1e5c",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/unknown.svg",
+            },
+            {
               symbol: "BYTE",
               coingeckoId: "binarydao",
               contractAddress: "0x721532bc0da5ffaeb0a6a45fb24271e8098629a7",
@@ -89892,6 +90644,14 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/bios.webp",
             },
             {
+              symbol: "Chicks",
+              coingeckoId: "crypto-chicks",
+              contractAddress: "0xbbaf5fe61780cee9ae88a12a557073825ec5fd44",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/crypto-chicks.webp",
+            },
+            {
               symbol: "DAI",
               coingeckoId: "dai",
               contractAddress: "0x4651b38e7ec14bb3db731369bfe5b08f2466bd0a",
@@ -89906,6 +90666,14 @@ export const evmNetworks = [
               decimals: 18,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/dexpools.webp",
+            },
+            {
+              symbol: "HADES",
+              coingeckoId: "hades-2",
+              contractAddress: "0xf4085d70f4a72ee2433eb8963be59d3c0a503ed8",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/hades-2.webp",
             },
             {
               symbol: "HERA",
@@ -89940,6 +90708,14 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/maia.webp",
             },
             {
+              symbol: "MBOT",
+              coingeckoId: "metisbot",
+              contractAddress: "0x573bba446294927618075d2805f0aa51e347266d",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/metisbot.webp",
+            },
+            {
               symbol: "Metis",
               coingeckoId: "metis-token",
               contractAddress: "0xdeaddeaddeaddeaddeaddeaddeaddeaddead0000",
@@ -89954,6 +90730,14 @@ export const evmNetworks = [
               decimals: 18,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/mimatic.webp",
+            },
+            {
+              symbol: "MiniMe",
+              coingeckoId: "mini-metis",
+              contractAddress: "0x5a3b6a5c737b0e85dd9120ceed7c0db86f41fa68",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/mini-metis.webp",
             },
             {
               symbol: "Monkex",
@@ -90028,12 +90812,36 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/tethys-finance.webp",
             },
             {
+              symbol: "TITANS",
+              coingeckoId: "titanborn",
+              contractAddress: "0xa11dd414ad9b68cc1fe4d0a256f0f4413169dd5e",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/titanborn.webp",
+            },
+            {
               symbol: "m.USDC",
               coingeckoId: "usd-coin",
               contractAddress: "0xea32a96608495e54156ae48931a7c20f0dcc1a21",
               decimals: 6,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/usd-coin.webp",
+            },
+            {
+              symbol: "VEGA",
+              coingeckoId: "vega-2",
+              contractAddress: "0x2136d8017ac5f4db99a7f9e23f15116b9c98be4e",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/vega-2.webp",
+            },
+            {
+              symbol: "VMUM",
+              coingeckoId: "vitalikmum",
+              contractAddress: "0x6deb03fc15da10bf25d542eca0008d62463a7cbf",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/vitalikmum.webp",
             },
             {
               symbol: "WETH",
@@ -90077,7 +90885,7 @@ export const evmNetworks = [
   {
     id: "7518",
     isTestnet: false,
-    sortIndex: 381,
+    sortIndex: 375,
     name: "MEVerse Chain Mainnet",
     themeColor: "#fd722f",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/meverse.webp",
@@ -90107,7 +90915,7 @@ export const evmNetworks = [
   {
     id: "761412",
     isTestnet: false,
-    sortIndex: 382,
+    sortIndex: 376,
     name: "Miexs Smartchain",
     themeColor: "#3146ec",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/miexs.webp",
@@ -90136,7 +90944,7 @@ export const evmNetworks = [
   {
     id: "2002",
     isTestnet: false,
-    sortIndex: 383,
+    sortIndex: 377,
     name: "Milkomeda A1 Mainnet",
     themeColor: "#f1983e",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/milkomeda.svg",
@@ -90165,7 +90973,7 @@ export const evmNetworks = [
   {
     id: "2001",
     isTestnet: false,
-    sortIndex: 384,
+    sortIndex: 378,
     name: "Milkomeda C1 Mainnet",
     themeColor: "#f1983e",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/milkomeda.svg",
@@ -90270,6 +91078,14 @@ export const evmNetworks = [
               decimals: 18,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/ravelin-finance.webp",
+            },
+            {
+              symbol: "VOID",
+              coingeckoId: "tangleswap-void",
+              contractAddress: "0x6085c822b7a4c688d114468b1380a0ed1873a0b3",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/tangleswap-void.webp",
             },
             {
               symbol: "USDT",
@@ -90393,7 +91209,7 @@ export const evmNetworks = [
   {
     id: "9322253",
     isTestnet: false,
-    sortIndex: 385,
+    sortIndex: 379,
     name: "Milvine",
     themeColor: "#7c8393",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/xcap.webp",
@@ -90422,7 +91238,7 @@ export const evmNetworks = [
   {
     id: "9996",
     isTestnet: false,
-    sortIndex: 386,
+    sortIndex: 380,
     name: "Mind Smart Chain Mainnet",
     themeColor: "#bbac54",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/mindchain.webp",
@@ -90438,6 +91254,9 @@ export const evmNetworks = [
       },
       {
         url: "https://archive.mindchain.info/",
+      },
+      {
+        url: "https://mind-smart-chain.rpc.thirdweb.com",
       },
     ],
     substrateChain: null,
@@ -90457,7 +91276,7 @@ export const evmNetworks = [
   {
     id: "1080",
     isTestnet: false,
-    sortIndex: 387,
+    sortIndex: 381,
     name: "Mintara Mainnet",
     themeColor: "#00a892",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/mintara.webp",
@@ -90486,7 +91305,7 @@ export const evmNetworks = [
   {
     id: "24734",
     isTestnet: false,
-    sortIndex: 388,
+    sortIndex: 382,
     name: "MintMe.com Coin",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -90514,38 +91333,9 @@ export const evmNetworks = [
     isDefault: false,
   },
   {
-    id: "76",
-    isTestnet: false,
-    sortIndex: 389,
-    name: "Mix",
-    themeColor: "#505050",
-    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
-    nativeToken: null,
-    tokens: [],
-    explorerUrl: null,
-    rpcs: [
-      {
-        url: "https://rpc2.mix-blockchain.org:8647",
-      },
-    ],
-    substrateChain: null,
-    balancesConfig: [
-      {
-        moduleType: "evm-native",
-        moduleConfig: {
-          symbol: "MIX",
-          decimals: 18,
-          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/unknown.svg",
-        },
-      },
-    ],
-    balancesMetadata: [],
-    isDefault: false,
-  },
-  {
     id: "73927",
     isTestnet: false,
-    sortIndex: 390,
+    sortIndex: 383,
     name: "Mixin Virtual Machine",
     themeColor: "#5959d9",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/mvm.webp",
@@ -90574,7 +91364,7 @@ export const evmNetworks = [
   {
     id: "34443",
     isTestnet: false,
-    sortIndex: 391,
+    sortIndex: 384,
     name: "Mode",
     themeColor: "#ffffff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/mode.webp",
@@ -90603,7 +91393,7 @@ export const evmNetworks = [
   {
     id: "776877",
     isTestnet: false,
-    sortIndex: 392,
+    sortIndex: 385,
     name: "Modularium",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -90631,38 +91421,9 @@ export const evmNetworks = [
     isDefault: false,
   },
   {
-    id: "6022140761023",
-    isTestnet: false,
-    sortIndex: 393,
-    name: "Molereum Network",
-    themeColor: "#505050",
-    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
-    nativeToken: null,
-    tokens: [],
-    explorerUrl: null,
-    rpcs: [
-      {
-        url: "https://molereum.jdubedition.com",
-      },
-    ],
-    substrateChain: null,
-    balancesConfig: [
-      {
-        moduleType: "evm-native",
-        moduleConfig: {
-          symbol: "MOLE",
-          decimals: 18,
-          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/unknown.svg",
-        },
-      },
-    ],
-    balancesMetadata: [],
-    isDefault: false,
-  },
-  {
     id: "1284",
     isTestnet: false,
-    sortIndex: 395,
+    sortIndex: 388,
     name: "Moonbeam",
     themeColor: "#53cbc9",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/moonbeam.svg",
@@ -90986,6 +91747,22 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/stellaswap.webp",
             },
             {
+              symbol: "stDOT",
+              coingeckoId: "stellaswap-staked-dot",
+              contractAddress: "0xbc7e02c4178a7df7d3e564323a5c359dc96c4db4",
+              decimals: 10,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/stellaswap-staked-dot.webp",
+            },
+            {
+              symbol: "xcSUB",
+              coingeckoId: "subsocial",
+              contractAddress: "0xffffffff43b4560bc0c451a3386e082bff50ac90",
+              decimals: 10,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/subsocial.webp",
+            },
+            {
               symbol: "USDT",
               coingeckoId: "tether",
               contractAddress: "0xefaeee334f0fd1712f9a8cc375f427d9cdd40d73",
@@ -91067,7 +91844,7 @@ export const evmNetworks = [
   {
     id: "1285",
     isTestnet: false,
-    sortIndex: 397,
+    sortIndex: 390,
     name: "Moonriver",
     themeColor: "#f2b705",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/moonriver.svg",
@@ -91412,12 +92189,12 @@ export const evmNetworks = [
       },
     ],
     balancesMetadata: [],
-    isDefault: true,
+    isDefault: false,
   },
   {
     id: "1288",
     isTestnet: false,
-    sortIndex: 398,
+    sortIndex: 391,
     name: "Moonrock",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -91446,7 +92223,7 @@ export const evmNetworks = [
   {
     id: "2049",
     isTestnet: false,
-    sortIndex: 400,
+    sortIndex: 393,
     name: "Movo Smart Chain Mainnet",
     themeColor: "#eb1a23",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/movo.webp",
@@ -91459,9 +92236,6 @@ export const evmNetworks = [
       },
       {
         url: "https://msc-rpc.movochain.org",
-      },
-      {
-        url: "https://msc-rpc.movoswap.com",
       },
     ],
     substrateChain: null,
@@ -91481,7 +92255,7 @@ export const evmNetworks = [
   {
     id: "62621",
     isTestnet: false,
-    sortIndex: 401,
+    sortIndex: 394,
     name: "MultiVAC Mainnet",
     themeColor: "#23d8cf",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/multivac.webp",
@@ -91512,18 +92286,18 @@ export const evmNetworks = [
     isDefault: false,
   },
   {
-    id: "7762959",
+    id: "4078",
     isTestnet: false,
-    sortIndex: 402,
-    name: "Musicoin",
-    themeColor: "#505050",
-    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
+    sortIndex: 396,
+    name: "Muster Mainnet",
+    themeColor: "#ffffff",
+    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/muster.webp",
     nativeToken: null,
     tokens: [],
-    explorerUrl: null,
+    explorerUrl: "https://muster-explorer.alt.technology",
     rpcs: [
       {
-        url: "https://mewapi.musicoin.tw",
+        url: "https://muster.alt.technology",
       },
     ],
     substrateChain: null,
@@ -91531,9 +92305,9 @@ export const evmNetworks = [
       {
         moduleType: "evm-native",
         moduleConfig: {
-          symbol: "MUSIC",
+          symbol: "ETH",
           decimals: 18,
-          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/unknown.svg",
+          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/eth.svg",
         },
       },
     ],
@@ -91543,7 +92317,7 @@ export const evmNetworks = [
   {
     id: "18686",
     isTestnet: false,
-    sortIndex: 403,
+    sortIndex: 397,
     name: "MXC zkEVM Mainnet",
     themeColor: "#ee3678",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/mxczkevm.webp",
@@ -91570,38 +92344,9 @@ export const evmNetworks = [
     isDefault: false,
   },
   {
-    id: "201804",
-    isTestnet: false,
-    sortIndex: 405,
-    name: "Mythical Chain",
-    themeColor: "#ffffff",
-    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/mythical.webp",
-    nativeToken: null,
-    tokens: [],
-    explorerUrl: "https://explorer.mythicalgames.com",
-    rpcs: [
-      {
-        url: "https://chain-rpc.mythicalgames.com",
-      },
-    ],
-    substrateChain: null,
-    balancesConfig: [
-      {
-        moduleType: "evm-native",
-        moduleConfig: {
-          symbol: "MYTH",
-          decimals: 18,
-          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/unknown.svg",
-        },
-      },
-    ],
-    balancesMetadata: [],
-    isDefault: false,
-  },
-  {
     id: "5551",
     isTestnet: false,
-    sortIndex: 406,
+    sortIndex: 400,
     name: "Nahmii Mainnet",
     themeColor: "#ec1c9f",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/nahmii.webp",
@@ -91631,7 +92376,7 @@ export const evmNetworks = [
   {
     id: "399",
     isTestnet: false,
-    sortIndex: 407,
+    sortIndex: 401,
     name: "Nativ3 Mainnet",
     themeColor: "#ffffff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/nativ3.webp",
@@ -91660,7 +92405,7 @@ export const evmNetworks = [
   {
     id: "22222",
     isTestnet: false,
-    sortIndex: 408,
+    sortIndex: 402,
     name: "Nautilus Mainnet",
     themeColor: "#ffffff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/nautilus.webp",
@@ -91689,7 +92434,7 @@ export const evmNetworks = [
   {
     id: "245022934",
     isTestnet: false,
-    sortIndex: 410,
+    sortIndex: 404,
     name: "Neon EVM Mainnet",
     themeColor: "#e041ab",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/neon.webp",
@@ -91773,12 +92518,28 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/mora.webp",
             },
             {
+              symbol: "NEOP",
+              coingeckoId: "neopepe",
+              contractAddress: "0x432b39e097d9faa2cbaa86f8d36bcf3b8019fe9f",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/neopepe.webp",
+            },
+            {
               symbol: "PYTH",
               coingeckoId: "pyth-network",
               contractAddress: "0x0575dd4afd93b7522fee4e0179f243eca3856137",
               decimals: 6,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/pyth-network.webp",
+            },
+            {
+              symbol: "SOLEN",
+              coingeckoId: "soletheon",
+              contractAddress: "0x381e2ece95888d21b13e0ab0cf4083a0287fada4",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/soletheon.webp",
             },
             {
               symbol: "USDT",
@@ -91830,7 +92591,7 @@ export const evmNetworks = [
   {
     id: "259",
     isTestnet: false,
-    sortIndex: 411,
+    sortIndex: 405,
     name: "Neonlink Mainnet",
     themeColor: "#d3ff00",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/neonlink.svg",
@@ -91859,7 +92620,7 @@ export const evmNetworks = [
   {
     id: "313",
     isTestnet: false,
-    sortIndex: 412,
+    sortIndex: 406,
     name: "Neurochain Mainnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -91891,7 +92652,7 @@ export const evmNetworks = [
   {
     id: "1012",
     isTestnet: false,
-    sortIndex: 413,
+    sortIndex: 407,
     name: "Newton",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -91920,7 +92681,7 @@ export const evmNetworks = [
   {
     id: "4242",
     isTestnet: false,
-    sortIndex: 414,
+    sortIndex: 408,
     name: "Nexi Mainnet",
     themeColor: "#0854c0",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/nexi.webp",
@@ -91931,11 +92692,37 @@ export const evmNetworks = [
       {
         url: "https://rpc.chain.nexi.technology/",
       },
+    ],
+    substrateChain: null,
+    balancesConfig: [
       {
-        url: "https://chain.nexilix.com",
+        moduleType: "evm-native",
+        moduleConfig: {
+          symbol: "NEXI",
+          decimals: 18,
+          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/unknown.svg",
+        },
+      },
+    ],
+    balancesMetadata: [],
+    isDefault: false,
+  },
+  {
+    id: "4243",
+    isTestnet: false,
+    sortIndex: 409,
+    name: "Nexi V2 Mainnet",
+    themeColor: "#0854c0",
+    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/nexi.webp",
+    nativeToken: null,
+    tokens: [],
+    explorerUrl: "https://www.nexiscan.com",
+    rpcs: [
+      {
+        url: "https://chain.nexiv2.nexilix.com",
       },
       {
-        url: "https://chain.nexi.evmnode.online",
+        url: "https://rpc.chainv1.nexi.technology",
       },
     ],
     substrateChain: null,
@@ -91955,10 +92742,10 @@ export const evmNetworks = [
   {
     id: "81041",
     isTestnet: false,
-    sortIndex: 417,
+    sortIndex: 412,
     name: "Nordek Mainnet",
-    themeColor: "#505050",
-    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
+    themeColor: "#78cae7",
+    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/nordek.webp",
     nativeToken: null,
     tokens: [],
     explorerUrl: "https://nordekscan.com",
@@ -91984,7 +92771,7 @@ export const evmNetworks = [
   {
     id: "87",
     isTestnet: false,
-    sortIndex: 418,
+    sortIndex: 413,
     name: "Nova Network",
     themeColor: "#9f3b3a",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/novanetwork.webp",
@@ -91994,9 +92781,6 @@ export const evmNetworks = [
     rpcs: [
       {
         url: "https://connect.novanetwork.io",
-      },
-      {
-        url: "https://0x57.redjackstudio.com",
       },
       {
         url: "https://rpc.novanetwork.io:9070",
@@ -92019,7 +92803,7 @@ export const evmNetworks = [
   {
     id: "197710212030",
     isTestnet: false,
-    sortIndex: 419,
+    sortIndex: 414,
     name: "Ntity Mainnet",
     themeColor: "#ffffff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/ntity.svg",
@@ -92048,7 +92832,7 @@ export const evmNetworks = [
   {
     id: "10507",
     isTestnet: false,
-    sortIndex: 420,
+    sortIndex: 415,
     name: "Numbers Mainnet",
     themeColor: "#ffffff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/num.webp",
@@ -92076,9 +92860,38 @@ export const evmNetworks = [
     isDefault: false,
   },
   {
+    id: "7100",
+    isTestnet: false,
+    sortIndex: 416,
+    name: "Nume",
+    themeColor: "#ffffff",
+    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/nume.webp",
+    nativeToken: null,
+    tokens: [],
+    explorerUrl: "https://explorer.numecrypto.com",
+    rpcs: [
+      {
+        url: "https://rpc.numecrypto.com",
+      },
+    ],
+    substrateChain: null,
+    balancesConfig: [
+      {
+        moduleType: "evm-native",
+        moduleConfig: {
+          symbol: "DAI",
+          decimals: 18,
+          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/unknown.svg",
+        },
+      },
+    ],
+    balancesMetadata: [],
+    isDefault: false,
+  },
+  {
     id: "42262",
     isTestnet: false,
-    sortIndex: 422,
+    sortIndex: 418,
     name: "Oasis Emerald",
     themeColor: "#018adb",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/oasis.webp",
@@ -92202,7 +93015,7 @@ export const evmNetworks = [
   {
     id: "23294",
     isTestnet: false,
-    sortIndex: 423,
+    sortIndex: 419,
     name: "Oasis Sapphire",
     themeColor: "#018adb",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/oasis.webp",
@@ -92231,7 +93044,7 @@ export const evmNetworks = [
   {
     id: "248",
     isTestnet: false,
-    sortIndex: 424,
+    sortIndex: 420,
     name: "Oasys Mainnet",
     themeColor: "#529c93",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/oasys.webp",
@@ -92260,7 +93073,7 @@ export const evmNetworks = [
   {
     id: "800001",
     isTestnet: false,
-    sortIndex: 425,
+    sortIndex: 421,
     name: "OctaSpace",
     themeColor: "#2f0159",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/octaspace.webp",
@@ -92290,7 +93103,7 @@ export const evmNetworks = [
   {
     id: "39815",
     isTestnet: false,
-    sortIndex: 426,
+    sortIndex: 422,
     name: "OHO Mainnet",
     themeColor: "#7b6bb0",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/oho.webp",
@@ -92320,7 +93133,7 @@ export const evmNetworks = [
   {
     id: "66",
     isTestnet: false,
-    sortIndex: 427,
+    sortIndex: 423,
     name: "OKXChain Mainnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -92330,9 +93143,6 @@ export const evmNetworks = [
     rpcs: [
       {
         url: "https://exchainrpc.okex.org",
-      },
-      {
-        url: "https://okc-mainnet.gateway.pokt.network/v1/lb/6275309bea1b320039c893ff",
       },
     ],
     substrateChain: null,
@@ -92350,14 +93160,6 @@ export const evmNetworks = [
         moduleConfig: {
           tokens: [
             {
-              symbol: "AST",
-              coingeckoId: "ast-finance",
-              contractAddress: "0x493d8cbd9533e57d4befb17cc2ec1db76828261d",
-              decimals: 18,
-              isDefault: false,
-              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/ast-finance.webp",
-            },
-            {
               symbol: "BUSD",
               coingeckoId: "binance-usd",
               contractAddress: "0x332730a4f6e03d9c55829435f10360e13cfa41ff",
@@ -92372,14 +93174,6 @@ export const evmNetworks = [
               decimals: 18,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/bitcoin-br.webp",
-            },
-            {
-              symbol: "Blade",
-              coingeckoId: "blade",
-              contractAddress: "0xa07403c1bd0c5cf53df07f15faa589241352527b",
-              decimals: 18,
-              isDefault: false,
-              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/blade.webp",
             },
             {
               symbol: "Celt",
@@ -92484,14 +93278,6 @@ export const evmNetworks = [
               decimals: 18,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/oec-btc.webp",
-            },
-            {
-              symbol: "DAIK",
-              coingeckoId: "oec-dai",
-              contractAddress: "0x21cde7e32a6caf4742d00d44b07279e7596d26b9",
-              decimals: 18,
-              isDefault: false,
-              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/oec-dai.webp",
             },
             {
               symbol: "ETCK",
@@ -92631,7 +93417,7 @@ export const evmNetworks = [
   {
     id: "1246",
     isTestnet: false,
-    sortIndex: 428,
+    sortIndex: 424,
     name: "OM Platform Mainnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -92660,7 +93446,7 @@ export const evmNetworks = [
   {
     id: "21816",
     isTestnet: false,
-    sortIndex: 429,
+    sortIndex: 425,
     name: "omChain Mainnet",
     themeColor: "#00b2e3",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/omlira.webp",
@@ -92690,7 +93476,7 @@ export const evmNetworks = [
   {
     id: "311752642",
     isTestnet: false,
-    sortIndex: 431,
+    sortIndex: 427,
     name: "OneLedger Mainnet",
     themeColor: "#ffffff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/oneledger.webp",
@@ -92720,7 +93506,7 @@ export const evmNetworks = [
   {
     id: "58",
     isTestnet: false,
-    sortIndex: 432,
+    sortIndex: 428,
     name: "Ontology Mainnet",
     themeColor: "#31198e",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/ontology.webp",
@@ -92759,7 +93545,7 @@ export const evmNetworks = [
   {
     id: "1975",
     isTestnet: false,
-    sortIndex: 433,
+    sortIndex: 429,
     name: "ONUS Chain Mainnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -92789,7 +93575,7 @@ export const evmNetworks = [
   {
     id: "972",
     isTestnet: false,
-    sortIndex: 434,
+    sortIndex: 430,
     name: "Oort Ascraeus",
     themeColor: "#ffffff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/oort.webp",
@@ -92818,7 +93604,7 @@ export const evmNetworks = [
   {
     id: "970",
     isTestnet: false,
-    sortIndex: 435,
+    sortIndex: 431,
     name: "Oort Mainnet",
     themeColor: "#ffffff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/oort.webp",
@@ -92835,7 +93621,7 @@ export const evmNetworks = [
       {
         moduleType: "evm-native",
         moduleConfig: {
-          symbol: "CCN",
+          symbol: "OORT",
           decimals: 18,
           logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/unknown.svg",
         },
@@ -92847,7 +93633,7 @@ export const evmNetworks = [
   {
     id: "9700",
     isTestnet: false,
-    sortIndex: 436,
+    sortIndex: 432,
     name: "Oort MainnetDev",
     themeColor: "#ffffff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/oort.webp",
@@ -92864,7 +93650,7 @@ export const evmNetworks = [
       {
         moduleType: "evm-native",
         moduleConfig: {
-          symbol: "CCN",
+          symbol: "OORT",
           decimals: 18,
           logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/unknown.svg",
         },
@@ -92876,7 +93662,7 @@ export const evmNetworks = [
   {
     id: "10",
     isTestnet: false,
-    sortIndex: 437,
+    sortIndex: 433,
     name: "OP Mainnet",
     themeColor: "#ff0420",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/10.svg",
@@ -92899,9 +93685,9 @@ export const evmNetworks = [
       {
         moduleType: "evm-native",
         moduleConfig: {
+          coingeckoId: "ethereum",
           symbol: "ETH",
           decimals: 18,
-          coingeckoId: "ethereum",
           logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/eth.svg",
         },
       },
@@ -92909,6 +93695,46 @@ export const evmNetworks = [
         moduleType: "evm-erc20",
         moduleConfig: {
           tokens: [
+            {
+              symbol: "USDbC",
+              coingeckoId: "bridged-usd-coin-optimism",
+              contractAddress: "0x7f5c764cbc14f9669b88837ca1490cca17c31607",
+              isDefault: true,
+              decimals: 6,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/bridged-usd-coin-optimism.webp",
+            },
+            {
+              symbol: "DAI",
+              coingeckoId: "dai",
+              contractAddress: "0xda10009cbd5d07dd0cecc66161fc93d7c9000da1",
+              isDefault: true,
+              decimals: 18,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/dai.webp",
+            },
+            {
+              symbol: "OP",
+              coingeckoId: "optimism",
+              contractAddress: "0x4200000000000000000000000000000000000042",
+              isDefault: true,
+              decimals: 18,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/optimism.webp",
+            },
+            {
+              symbol: "USDT",
+              coingeckoId: "tether",
+              contractAddress: "0x94b008aa00579c1307b0ef2c499ad98a8ce58e58",
+              isDefault: true,
+              decimals: 6,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/usdt.svg",
+            },
+            {
+              symbol: "USDC",
+              coingeckoId: "usd-coin",
+              contractAddress: "0x0b2c639c533813f4aa9d7837caf62653d097ff85",
+              isDefault: true,
+              decimals: 6,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/usd-coin.webp",
+            },
             {
               symbol: "AAVE",
               coingeckoId: "aave",
@@ -93158,6 +93984,14 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/ankreth.webp",
             },
             {
+              symbol: "AI",
+              coingeckoId: "any-inu",
+              contractAddress: "0x2598c30330d5771ae9f983979209486ae26de875",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/any-inu.webp",
+            },
+            {
               symbol: "AST",
               coingeckoId: "astrava",
               contractAddress: "0xb532178708814f0c174b29b991d2b355106afbc3",
@@ -93262,20 +94096,20 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/bob.webp",
             },
             {
+              symbol: "BOO",
+              coingeckoId: "boo-2",
+              contractAddress: "0x135c78d7f52aab6e9f17bcf4a9e8627aa233d050",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/boo-2.webp",
+            },
+            {
               symbol: "TUSD",
               coingeckoId: "bridged-trueusd",
               contractAddress: "0xcb59a0a753fdb7491d5f3d794316f1ade197b21e",
               decimals: 18,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/bridged-trueusd.webp",
-            },
-            {
-              symbol: "USDC",
-              coingeckoId: "bridged-usd-coin-optimism",
-              contractAddress: "0x7f5c764cbc14f9669b88837ca1490cca17c31607",
-              decimals: 6,
-              isDefault: false,
-              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/bridged-usd-coin-optimism.webp",
             },
             {
               symbol: "axl-wstETH",
@@ -93366,14 +94200,6 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/cyberconnect.webp",
             },
             {
-              symbol: "DAI",
-              coingeckoId: "dai",
-              contractAddress: "0xda10009cbd5d07dd0cecc66161fc93d7c9000da1",
-              decimals: 18,
-              isDefault: false,
-              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/dai.webp",
-            },
-            {
               symbol: "DUSD",
               coingeckoId: "davos-protocol",
               contractAddress: "0xb396b31599333739a97951b74652c117be86ee1d",
@@ -93430,6 +94256,14 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/equalizer.webp",
             },
             {
+              symbol: "OS",
+              coingeckoId: "ethereans",
+              contractAddress: "0x6af3cb766d6cd37449bfd321d961a61b0515c1bc",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/ethereans.webp",
+            },
+            {
               symbol: "ERN",
               coingeckoId: "ethos-reserve-note",
               contractAddress: "0xc5b001dc33727f8f26880b184090d3e252470d45",
@@ -93468,6 +94302,14 @@ export const evmNetworks = [
               decimals: 6,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/exactly-usdc.webp",
+            },
+            {
+              symbol: "exaWBTC",
+              coingeckoId: "exactly-wbtc",
+              contractAddress: "0x6f748fd65d7c71949ba6641b3248c4c191f3b322",
+              decimals: 8,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/unknown.svg",
             },
             {
               symbol: "exaWETH",
@@ -93566,6 +94408,14 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/hundred-finance.webp",
             },
             {
+              symbol: "ITP",
+              coingeckoId: "interport-token",
+              contractAddress: "0x2b1d36f5b61addaf7da7ebbd11b35fd8cfb0de31",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/interport-token.webp",
+            },
+            {
               symbol: "IB",
               coingeckoId: "iron-bank",
               contractAddress: "0x00a35fd824c717879bf370e70ac6868b95870dfb",
@@ -93588,14 +94438,6 @@ export const evmNetworks = [
               decimals: 9,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/jefe.webp",
-            },
-            {
-              symbol: "KOKO",
-              coingeckoId: "kokomo-finance",
-              contractAddress: "0x7da25bc4cfaed3f29414c6779676e53b19a356f5",
-              decimals: 18,
-              isDefault: false,
-              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/kokomo-finance.webp",
             },
             {
               symbol: "KROM",
@@ -93660,6 +94502,14 @@ export const evmNetworks = [
               decimals: 18,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/lyra-finance.webp",
+            },
+            {
+              symbol: "TUX",
+              coingeckoId: "magicaltux",
+              contractAddress: "0x17aabf6838a6303fc6e9c5a227dc1eb6d95c829a",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/magicaltux.webp",
             },
             {
               symbol: "MIM",
@@ -93766,6 +94616,14 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/oath.webp",
             },
             {
+              symbol: "OCEAN",
+              coingeckoId: "ocean-protocol",
+              contractAddress: "0x2561aa2bb1d2eb6629edd7b0938d7679b8b49f9e",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/ocean-protocol.webp",
+            },
+            {
               symbol: "OK",
               coingeckoId: "okcash",
               contractAddress: "0xd3ac016b1b8c80eeadde4d186a9138c9324e4189",
@@ -93796,14 +94654,6 @@ export const evmNetworks = [
               decimals: 18,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/openxswap-gov-token.webp",
-            },
-            {
-              symbol: "OP",
-              coingeckoId: "optimism",
-              contractAddress: "0x4200000000000000000000000000000000000042",
-              decimals: 18,
-              isDefault: false,
-              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/optimism.webp",
             },
             {
               symbol: "OPX",
@@ -94118,14 +94968,6 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/tempest.webp",
             },
             {
-              symbol: "USDT",
-              coingeckoId: "tether",
-              contractAddress: "0x94b008aa00579c1307b0ef2c499ad98a8ce58e58",
-              decimals: 6,
-              isDefault: false,
-              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/usdt.svg",
-            },
-            {
               symbol: "THALES",
               coingeckoId: "thales",
               contractAddress: "0x217d47011b23bb961eb6d93ca9945b7501a5bb11",
@@ -94148,6 +94990,14 @@ export const evmNetworks = [
               decimals: 18,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/token-dforce-usd.webp",
+            },
+            {
+              symbol: "TEC",
+              coingeckoId: "token-engineering-commons",
+              contractAddress: "0x8fc7c1109c08904160d6ae36482b79814d45eb78",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/token-engineering-commons.webp",
             },
             {
               symbol: "UNIDX",
@@ -94182,14 +95032,6 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/usd.webp",
             },
             {
-              symbol: "USDC",
-              coingeckoId: "usd-coin",
-              contractAddress: "0x0b2c639c533813f4aa9d7837caf62653d097ff85",
-              decimals: 6,
-              isDefault: false,
-              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/usd-coin.webp",
-            },
-            {
               symbol: "VELO",
               coingeckoId: "velodrome-finance",
               contractAddress: "0x9560e827af36c94d2ac33a39bce1fe78631088db",
@@ -94206,12 +95048,28 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/verified-usd-foundation-usdv.webp",
             },
             {
+              symbol: "VMEX",
+              coingeckoId: "vmex",
+              contractAddress: "0x6d2e5b8841a6aa5f0f973436357f75d3eeb93312",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/vmex.webp",
+            },
+            {
               symbol: "WAGMI",
               coingeckoId: "wagmi-2",
               contractAddress: "0xaf20f5f19698f1d19351028cd7103b63d30de7d7",
               decimals: 18,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/wagmi-2.webp",
+            },
+            {
+              symbol: "GBL",
+              coingeckoId: "waweswaps-global-token",
+              contractAddress: "0x181d739a0c016bd0b32bd6e47cbca70d3a0e69d7",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/waweswaps-global-token.webp",
             },
             {
               symbol: "WPC",
@@ -94301,17 +95159,25 @@ export const evmNetworks = [
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/zipswap.webp",
             },
+            {
+              symbol: "xZOOMER",
+              coingeckoId: "zoomer",
+              contractAddress: "0xb962150760f9a3bb00e3e9cf48297ee20ada4a33",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/zoomer.webp",
+            },
           ],
         },
       },
     ],
     balancesMetadata: [],
-    isDefault: false,
+    isDefault: true,
   },
   {
     id: "204",
     isTestnet: false,
-    sortIndex: 438,
+    sortIndex: 434,
     name: "opBNB Mainnet",
     themeColor: "#f1b90a",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/bnbchain.webp",
@@ -94404,6 +95270,14 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/derp.webp",
             },
             {
+              symbol: "ITP",
+              coingeckoId: "interport-token",
+              contractAddress: "0x2b1d36f5b61addaf7da7ebbd11b35fd8cfb0de31",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/interport-token.webp",
+            },
+            {
               symbol: "LUIGI",
               coingeckoId: "luigiswap",
               contractAddress: "0x196ad5a70279fc112db4f8baf6f5022c9b1cf0a5",
@@ -94436,6 +95310,14 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/opvoid.webp",
             },
             {
+              symbol: "THE",
+              coingeckoId: "thena",
+              contractAddress: "0x9d94a7ff461e83f161c8c040e78557e31d8cba72",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/thena.webp",
+            },
+            {
               symbol: "USDT",
               coingeckoId: "unstablestabledependabletoken",
               contractAddress: "0x340324c45b2dfdbff2542529ec2a6364e56c4c84",
@@ -94461,7 +95343,7 @@ export const evmNetworks = [
   {
     id: "474142",
     isTestnet: false,
-    sortIndex: 439,
+    sortIndex: 435,
     name: "OpenChain Mainnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -94488,96 +95370,9 @@ export const evmNetworks = [
     isDefault: false,
   },
   {
-    id: "54",
-    isTestnet: false,
-    sortIndex: 440,
-    name: "Openpiece Mainnet",
-    themeColor: "#d4d1c6",
-    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/openpiece.webp",
-    nativeToken: null,
-    tokens: [],
-    explorerUrl: "https://bellyscan.com",
-    rpcs: [
-      {
-        url: "https://mainnet.openpiece.io",
-      },
-    ],
-    substrateChain: null,
-    balancesConfig: [
-      {
-        moduleType: "evm-native",
-        moduleConfig: {
-          symbol: "BELLY",
-          decimals: 18,
-          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/unknown.svg",
-        },
-      },
-    ],
-    balancesMetadata: [],
-    isDefault: false,
-  },
-  {
-    id: "7355310",
-    isTestnet: false,
-    sortIndex: 441,
-    name: "OpenVessel",
-    themeColor: "#278bff",
-    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/vsl.webp",
-    nativeToken: null,
-    tokens: [],
-    explorerUrl: "https://mainnet-explorer.openvessel.io",
-    rpcs: [
-      {
-        url: "https://mainnet-external.openvessel.io",
-      },
-    ],
-    substrateChain: null,
-    balancesConfig: [
-      {
-        moduleType: "evm-native",
-        moduleConfig: {
-          symbol: "VETH",
-          decimals: 18,
-          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/unknown.svg",
-        },
-      },
-    ],
-    balancesMetadata: [],
-    isDefault: false,
-  },
-  {
-    id: "41500",
-    isTestnet: false,
-    sortIndex: 442,
-    name: "Opulent-X BETA",
-    themeColor: "#505050",
-    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
-    nativeToken: null,
-    tokens: [],
-    explorerUrl: "https://explorer.opulent-x.com",
-    rpcs: [
-      {
-        url: "https://connect.opulent-x.com",
-      },
-    ],
-    substrateChain: null,
-    balancesConfig: [
-      {
-        moduleType: "evm-native",
-        moduleConfig: {
-          symbol: "OXYN",
-          decimals: 18,
-          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/unknown.svg",
-        },
-      },
-    ],
-    balancesMetadata: [],
-    isDefault: false,
-  },
-  {
     id: "291",
     isTestnet: false,
-    sortIndex: 443,
+    sortIndex: 438,
     name: "Orderly Mainnet",
     themeColor: "#644989",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/orderly.webp",
@@ -94610,7 +95405,7 @@ export const evmNetworks = [
   {
     id: "2043",
     isTestnet: false,
-    sortIndex: 445,
+    sortIndex: 440,
     name: "OriginTrail Parachain",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -94638,38 +95433,9 @@ export const evmNetworks = [
     isDefault: false,
   },
   {
-    id: "126",
-    isTestnet: false,
-    sortIndex: 446,
-    name: "OYchain Mainnet",
-    themeColor: "#f21b2b",
-    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/oychain.webp",
-    nativeToken: null,
-    tokens: [],
-    explorerUrl: "https://explorer.oychain.io",
-    rpcs: [
-      {
-        url: "https://rpc.mainnet.oychain.io",
-      },
-    ],
-    substrateChain: null,
-    balancesConfig: [
-      {
-        moduleType: "evm-native",
-        moduleConfig: {
-          symbol: "OY",
-          decimals: 18,
-          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/unknown.svg",
-        },
-      },
-    ],
-    balancesMetadata: [],
-    isDefault: false,
-  },
-  {
     id: "4000",
     isTestnet: false,
-    sortIndex: 447,
+    sortIndex: 442,
     name: "Ozone Chain Mainnet",
     themeColor: "#a4e303",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/ozonechain.webp",
@@ -94699,7 +95465,7 @@ export const evmNetworks = [
   {
     id: "20736",
     isTestnet: false,
-    sortIndex: 448,
+    sortIndex: 443,
     name: "P12 Chain",
     themeColor: "#3ed693",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/p12.webp",
@@ -94728,7 +95494,7 @@ export const evmNetworks = [
   {
     id: "1718",
     isTestnet: false,
-    sortIndex: 449,
+    sortIndex: 444,
     name: "Palette Chain Mainnet",
     themeColor: "#009fcb",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/PLT.webp",
@@ -94758,7 +95524,7 @@ export const evmNetworks = [
   {
     id: "3601",
     isTestnet: false,
-    sortIndex: 450,
+    sortIndex: 445,
     name: "PandoProject Mainnet",
     themeColor: "#01e1da",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/pando.webp",
@@ -94788,7 +95554,7 @@ export const evmNetworks = [
   {
     id: "3400",
     isTestnet: false,
-    sortIndex: 453,
+    sortIndex: 448,
     name: "Paribu Net Mainnet",
     themeColor: "#95a925",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/prb.webp",
@@ -94816,38 +95582,9 @@ export const evmNetworks = [
     isDefault: false,
   },
   {
-    id: "1773",
-    isTestnet: false,
-    sortIndex: 454,
-    name: "PartyChain",
-    themeColor: "#ffeea7",
-    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/grams.webp",
-    nativeToken: null,
-    tokens: [],
-    explorerUrl: "https://partyexplorer.co",
-    rpcs: [
-      {
-        url: "https://tea.mining4people.com/rpc",
-      },
-    ],
-    substrateChain: null,
-    balancesConfig: [
-      {
-        moduleType: "evm-native",
-        moduleConfig: {
-          symbol: "GRAMS",
-          decimals: 18,
-          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/unknown.svg",
-        },
-      },
-    ],
-    balancesMetadata: [],
-    isDefault: false,
-  },
-  {
     id: "789",
     isTestnet: false,
-    sortIndex: 455,
+    sortIndex: 450,
     name: "Patex",
     themeColor: "#909092",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/patex.webp",
@@ -94876,7 +95613,7 @@ export const evmNetworks = [
   {
     id: "666301171999",
     isTestnet: false,
-    sortIndex: 456,
+    sortIndex: 451,
     name: "PDC Mainnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -94905,7 +95642,7 @@ export const evmNetworks = [
   {
     id: "6502",
     isTestnet: false,
-    sortIndex: 457,
+    sortIndex: 452,
     name: "Peerpay",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -94934,7 +95671,7 @@ export const evmNetworks = [
   {
     id: "20201022",
     isTestnet: false,
-    sortIndex: 458,
+    sortIndex: 453,
     name: "Pego Network",
     themeColor: "#ff9e00",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/pego.webp",
@@ -94971,96 +95708,9 @@ export const evmNetworks = [
     isDefault: false,
   },
   {
-    id: "13371337",
-    isTestnet: false,
-    sortIndex: 460,
-    name: "PepChain Churchill",
-    themeColor: "#505050",
-    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
-    nativeToken: null,
-    tokens: [],
-    explorerUrl: null,
-    rpcs: [
-      {
-        url: "https://churchill-rpc.pepchain.io",
-      },
-    ],
-    substrateChain: null,
-    balancesConfig: [
-      {
-        moduleType: "evm-native",
-        moduleConfig: {
-          symbol: "TPEP",
-          decimals: 18,
-          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/unknown.svg",
-        },
-      },
-    ],
-    balancesMetadata: [],
-    isDefault: false,
-  },
-  {
-    id: "411",
-    isTestnet: false,
-    sortIndex: 461,
-    name: "Pepe Chain Mainnet",
-    themeColor: "#32f526",
-    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/pepechain.webp",
-    nativeToken: null,
-    tokens: [],
-    explorerUrl: "https://explorer.pepe-chain.vip",
-    rpcs: [
-      {
-        url: "https://rpc.pepe-chain.vip",
-      },
-    ],
-    substrateChain: null,
-    balancesConfig: [
-      {
-        moduleType: "evm-native",
-        moduleConfig: {
-          symbol: "PEPE",
-          decimals: 18,
-          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/unknown.svg",
-        },
-      },
-    ],
-    balancesMetadata: [],
-    isDefault: false,
-  },
-  {
-    id: "9779",
-    isTestnet: false,
-    sortIndex: 462,
-    name: "PepeNetwork Mainnet",
-    themeColor: "#4b8200",
-    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/pepenetwork.webp",
-    nativeToken: null,
-    tokens: [],
-    explorerUrl: "https://explorer.pepenetwork.io",
-    rpcs: [
-      {
-        url: "https://rpc-mainnet.pepenetwork.io",
-      },
-    ],
-    substrateChain: null,
-    balancesConfig: [
-      {
-        moduleType: "evm-native",
-        moduleConfig: {
-          symbol: "WPEPE",
-          decimals: 18,
-          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/unknown.svg",
-        },
-      },
-    ],
-    balancesMetadata: [],
-    isDefault: false,
-  },
-  {
     id: "424",
     isTestnet: false,
-    sortIndex: 463,
+    sortIndex: 457,
     name: "PGN (Public Goods Network)",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -95088,41 +95738,9 @@ export const evmNetworks = [
     isDefault: false,
   },
   {
-    id: "4181",
-    isTestnet: false,
-    sortIndex: 465,
-    name: "PHI Network V1",
-    themeColor: "#feff25",
-    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/phi.webp",
-    nativeToken: null,
-    tokens: [],
-    explorerUrl: "https://explorer.phi.network",
-    rpcs: [
-      {
-        url: "https://rpc1.phi.network",
-      },
-      {
-        url: "https://rpc2.phi.network",
-      },
-    ],
-    substrateChain: null,
-    balancesConfig: [
-      {
-        moduleType: "evm-native",
-        moduleConfig: {
-          symbol: "Φ",
-          decimals: 18,
-          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/unknown.svg",
-        },
-      },
-    ],
-    balancesMetadata: [],
-    isDefault: false,
-  },
-  {
     id: "144",
     isTestnet: false,
-    sortIndex: 466,
+    sortIndex: 459,
     name: "PHI Network v2",
     themeColor: "#feff25",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/phi.webp",
@@ -95151,7 +95769,7 @@ export const evmNetworks = [
   {
     id: "13381",
     isTestnet: false,
-    sortIndex: 467,
+    sortIndex: 460,
     name: "Phoenix Mainnet",
     themeColor: "#f4852d",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/phoenix.webp",
@@ -95179,38 +95797,9 @@ export const evmNetworks = [
     isDefault: false,
   },
   {
-    id: "3125659152",
-    isTestnet: false,
-    sortIndex: 470,
-    name: "Pirl",
-    themeColor: "#505050",
-    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
-    nativeToken: null,
-    tokens: [],
-    explorerUrl: null,
-    rpcs: [
-      {
-        url: "https://wallrpc.pirl.io",
-      },
-    ],
-    substrateChain: null,
-    balancesConfig: [
-      {
-        moduleType: "evm-native",
-        moduleConfig: {
-          symbol: "PIRL",
-          decimals: 18,
-          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/unknown.svg",
-        },
-      },
-    ],
-    balancesMetadata: [],
-    isDefault: false,
-  },
-  {
     id: "6626",
     isTestnet: false,
-    sortIndex: 471,
+    sortIndex: 463,
     name: "Pixie Chain Mainnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -95240,7 +95829,7 @@ export const evmNetworks = [
   {
     id: "7070",
     isTestnet: false,
-    sortIndex: 472,
+    sortIndex: 464,
     name: "Planq Mainnet",
     themeColor: "#3d587a",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/planq.webp",
@@ -95270,7 +95859,7 @@ export const evmNetworks = [
   {
     id: "210425",
     isTestnet: false,
-    sortIndex: 473,
+    sortIndex: 465,
     name: "PlatON Mainnet",
     themeColor: "#f8f9fd",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/platon.webp",
@@ -95300,7 +95889,7 @@ export const evmNetworks = [
   {
     id: "3011",
     isTestnet: false,
-    sortIndex: 474,
+    sortIndex: 466,
     name: "PLAYA3ULL GAMES",
     themeColor: "#47a067",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/playa3ull.webp",
@@ -95330,7 +95919,7 @@ export const evmNetworks = [
   {
     id: "2099156",
     isTestnet: false,
-    sortIndex: 475,
+    sortIndex: 467,
     name: "Plian Mainnet Main",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -95360,7 +95949,7 @@ export const evmNetworks = [
   {
     id: "8007736",
     isTestnet: false,
-    sortIndex: 476,
+    sortIndex: 468,
     name: "Plian Mainnet Subchain 1",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -95387,103 +95976,9 @@ export const evmNetworks = [
     isDefault: false,
   },
   {
-    id: "242",
-    isTestnet: false,
-    sortIndex: 477,
-    name: "Plinga Mainnet",
-    themeColor: "#ffffff",
-    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/plinga.svg",
-    nativeToken: null,
-    tokens: [],
-    explorerUrl: "https://www.plgscan.com",
-    rpcs: [
-      {
-        url: "https://rpcurl.mainnet.plgchain.com",
-      },
-      {
-        url: "https://rpcurl.plgchain.blockchain.evmnode.online",
-      },
-      {
-        url: "https://rpcurl.mainnet.plgchain.plinga.technology",
-      },
-    ],
-    substrateChain: null,
-    balancesConfig: [
-      {
-        moduleType: "evm-native",
-        moduleConfig: {
-          symbol: "PLINGA",
-          decimals: 18,
-          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/unknown.svg",
-        },
-      },
-    ],
-    balancesMetadata: [],
-    isDefault: false,
-  },
-  {
-    id: "99",
-    isTestnet: false,
-    sortIndex: 478,
-    name: "POA Network Core",
-    themeColor: "#505050",
-    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
-    nativeToken: null,
-    tokens: [],
-    explorerUrl: "https://blockscout.com/poa/core",
-    rpcs: [
-      {
-        url: "https://core.poa.network",
-      },
-    ],
-    substrateChain: null,
-    balancesConfig: [
-      {
-        moduleType: "evm-native",
-        moduleConfig: {
-          symbol: "POA",
-          decimals: 18,
-          coingeckoId: "poa-network",
-          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/poa-network.webp",
-        },
-      },
-    ],
-    balancesMetadata: [],
-    isDefault: false,
-  },
-  {
-    id: "77",
-    isTestnet: false,
-    sortIndex: 479,
-    name: "POA Network Sokol",
-    themeColor: "#505050",
-    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
-    nativeToken: null,
-    tokens: [],
-    explorerUrl: "https://blockscout.com/poa/sokol",
-    rpcs: [
-      {
-        url: "https://sokol.poa.network",
-      },
-    ],
-    substrateChain: null,
-    balancesConfig: [
-      {
-        moduleType: "evm-native",
-        moduleConfig: {
-          symbol: "SPOA",
-          decimals: 18,
-          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/unknown.svg",
-        },
-      },
-    ],
-    balancesMetadata: [],
-    isDefault: false,
-  },
-  {
     id: "2606",
     isTestnet: false,
-    sortIndex: 480,
+    sortIndex: 471,
     name: "PoCRNet",
     themeColor: "#91b265",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/pocr.webp",
@@ -95512,7 +96007,7 @@ export const evmNetworks = [
   {
     id: "137",
     isTestnet: false,
-    sortIndex: 485,
+    sortIndex: 477,
     name: "Polygon",
     themeColor: "#8f5ae8",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/137.svg",
@@ -95594,6 +96089,14 @@ export const evmNetworks = [
               decimals: 18,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/0xmonero.webp",
+            },
+            {
+              symbol: "16DAO",
+              coingeckoId: "16dao",
+              contractAddress: "0x4a5599a249fdc53bd4746e7d9078edb7543bd0a9",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/16dao.webp",
             },
             {
               symbol: "1INCH",
@@ -95908,12 +96411,28 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/abcmeta.webp",
             },
             {
+              symbol: "ABOND",
+              coingeckoId: "abond",
+              contractAddress: "0xe6828d65bf5023ae1851d90d8783cc821ba7eee1",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/abond.webp",
+            },
+            {
               symbol: "AWT",
               coingeckoId: "abyss-world",
               contractAddress: "0x0c705862f56cd8ec70337f5f5184fea4158a3c00",
               decimals: 18,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/abyss-world.webp",
+            },
+            {
+              symbol: "ACM",
+              coingeckoId: "acmfinance",
+              contractAddress: "0x1bd9abf284e893705104e64b564b414620b722f1",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/acmfinance.webp",
             },
             {
               symbol: "ACX",
@@ -96012,12 +96531,12 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/airtnt.webp",
             },
             {
-              symbol: "aCRV",
-              coingeckoId: "aladdin-cvxcrv",
-              contractAddress: "0x89c90e480a39fbe3886bb5bd53ba5b1acc69d4fb",
+              symbol: "AKI",
+              coingeckoId: "aki-protocol",
+              contractAddress: "0x1a7e49125a6595588c9556f07a4c006461b24545",
               decimals: 18,
               isDefault: false,
-              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/aladdin-cvxcrv.webp",
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/aki-protocol.webp",
             },
             {
               symbol: "ALI",
@@ -96268,6 +96787,14 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/ares3-network.webp",
             },
             {
+              symbol: "AGC",
+              coingeckoId: "argocoin",
+              contractAddress: "0x2ad2934d5bfb7912304754479dd1f096d5c807da",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/argocoin.webp",
+            },
+            {
               symbol: "ARIA20",
               coingeckoId: "arianee",
               contractAddress: "0x46f48fbdedaa6f5500993bede9539ef85f4bee8e",
@@ -96444,6 +96971,14 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/autonio.webp",
             },
             {
+              symbol: "OLAS",
+              coingeckoId: "autonolas",
+              contractAddress: "0xfef5d947472e72efbb2e388c730b7428406f2f95",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/autonolas.webp",
+            },
+            {
               symbol: "AutoS",
               coingeckoId: "autosingle",
               contractAddress: "0x925fadb35b73720238cc78777d02ed4dd3100816",
@@ -96594,22 +97129,6 @@ export const evmNetworks = [
               decimals: 18,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/balancer.webp",
-            },
-            {
-              symbol: "bb-a-WMATIC",
-              coingeckoId: "balancer-aave-boosted-wmatic",
-              contractAddress: "0xe4885ed2818cc9e840a25f94f9b2a28169d1aea7",
-              decimals: 18,
-              isDefault: false,
-              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/balancer-aave-boosted-wmatic.webp",
-            },
-            {
-              symbol: "MaticX-bb-a-WMATIC-BPT",
-              coingeckoId: "balancer-maticx-boosted-aave-wmatic",
-              contractAddress: "0xe78b25c06db117fdf8f98583cdaaa6c92b79e917",
-              decimals: 18,
-              isDefault: false,
-              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/balancer-maticx-boosted-aave-wmatic.webp",
             },
             {
               symbol: "BALL",
@@ -96778,6 +97297,14 @@ export const evmNetworks = [
               decimals: 18,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/bitmarkets-token.webp",
+            },
+            {
+              symbol: "BITS",
+              coingeckoId: "bitstarters",
+              contractAddress: "0x5f5f7ca63a9d2c5200bc03ca3335a975d8f771d9",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/bitstarters.webp",
             },
             {
               symbol: "BITT",
@@ -97116,6 +97643,14 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/cargox.webp",
             },
             {
+              symbol: "CARR",
+              coingeckoId: "carnomaly",
+              contractAddress: "0x9b765735c82bb00085e9dbf194f20e3fa754258e",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/carnomaly.webp",
+            },
+            {
               symbol: "CVTX",
               coingeckoId: "carrieverse",
               contractAddress: "0x40f97ec376ac1c503e755433bf57f21e3a49f440",
@@ -97290,6 +97825,14 @@ export const evmNetworks = [
               decimals: 18,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/claystack-staked-matic.webp",
+            },
+            {
+              symbol: "CLEO",
+              coingeckoId: "cleo-tech",
+              contractAddress: "0xfc2d761544c335df930ef9863c671cfe953e4ea4",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/cleo-tech.webp",
             },
             {
               symbol: "cLFi",
@@ -97588,14 +98131,6 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/crypto-royale.webp",
             },
             {
-              symbol: "CVOL",
-              coingeckoId: "crypto-volatility-token",
-              contractAddress: "0x9cd552551ec130b50c1421649c8d11e76ac821e1",
-              decimals: 18,
-              isDefault: false,
-              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/crypto-volatility-token.webp",
-            },
-            {
               symbol: "CRYSTL",
               coingeckoId: "crystl-finance",
               contractAddress: "0x76bf0c28e604cc3fe9967c83b3c3f31c213cfe64",
@@ -97674,6 +98209,14 @@ export const evmNetworks = [
               decimals: 18,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/dao-invest.webp",
+            },
+            {
+              symbol: "RADAR",
+              coingeckoId: "dappradar",
+              contractAddress: "0xdcb72ae4d5dc6ae274461d57e65db8d50d0a33ad",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/dappradar.webp",
             },
             {
               symbol: "DMAGIC",
@@ -97844,6 +98387,14 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/defit.webp",
             },
             {
+              symbol: "DWC",
+              coingeckoId: "defi-world",
+              contractAddress: "0x96f0a7167ab7ba6e59ffb68707c9d1b049524b0f",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/defi-world.webp",
+            },
+            {
               symbol: "DEFY",
               coingeckoId: "defy",
               contractAddress: "0xbf9f916bbda29a7f990f5f55c7607d94d7c3a60b",
@@ -97866,14 +98417,6 @@ export const evmNetworks = [
               decimals: 18,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/dehive.webp",
-            },
-            {
-              symbol: "DELOT",
-              coingeckoId: "delot-io",
-              contractAddress: "0x86a298581388bc199e61bfecdca8ea22cf6c0da3",
-              decimals: 18,
-              isDefault: false,
-              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/delot-io.webp",
             },
             {
               symbol: "DHC",
@@ -98141,6 +98684,14 @@ export const evmNetworks = [
             },
             {
               symbol: "dQUICK",
+              coingeckoId: "dragon-s-quick",
+              contractAddress: "0x958d208cdf087843e9ad98d23823d32e17d723a1",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/dragon-s-quick.webp",
+            },
+            {
+              symbol: "dQUICK",
               coingeckoId: "dragons-quick",
               contractAddress: "0xf28164a485b0b2c90639e47b0f377b4a438a16b1",
               decimals: 18,
@@ -98286,7 +98837,7 @@ export const evmNetworks = [
             {
               symbol: "EDG",
               coingeckoId: "edgeware",
-              contractAddress: "0x6e7118b82fb9608342c288a90eeb5e614aaee2e9",
+              contractAddress: "0x4e0da40b9063dc48364c1c0ffb4ae9d091fc2270",
               decimals: 18,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/edgeware.webp",
@@ -98306,6 +98857,14 @@ export const evmNetworks = [
               decimals: 18,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/edu-coin.webp",
+            },
+            {
+              symbol: "ELE",
+              coingeckoId: "elefant",
+              contractAddress: "0xc4a206a306f0db88f98a3591419bc14832536862",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/elefant.webp",
             },
             {
               symbol: "GoC",
@@ -99036,6 +99595,14 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/goldpesa-option.webp",
             },
             {
+              symbol: "GONE",
+              coingeckoId: "gone",
+              contractAddress: "0x162539172b53e9a93b7d98fb6c41682de558a320",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/gone.webp",
+            },
+            {
               symbol: "GOO",
               coingeckoId: "gooeys",
               contractAddress: "0x6f3cc27e17a0f2e52d8e7693ff0d892cea1854bf",
@@ -99068,6 +99635,22 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/grabcoinclub.webp",
             },
             {
+              symbol: "GRAMG",
+              coingeckoId: "gram-gold",
+              contractAddress: "0xae55ab6a966863cb4c774ba8e6c0a37cfbea01f9",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/gram-gold.webp",
+            },
+            {
+              symbol: "GRAMP",
+              coingeckoId: "gram-platinum",
+              contractAddress: "0xe229b734251dd48dda27bb908d90329f229c3531",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/gram-platinum.webp",
+            },
+            {
               symbol: "GFI",
               coingeckoId: "gravity-finance",
               contractAddress: "0x874e178a2f3f3f9d34db862453cd756e7eab0381",
@@ -99076,12 +99659,28 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/gravity-finance.webp",
             },
             {
+              symbol: "GNC",
+              coingeckoId: "greenercoin",
+              contractAddress: "0x36ec6622b5227e3a7e4d085f1dfc1dc8f5192289",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/greenercoin.webp",
+            },
+            {
               symbol: "GREENGOLD",
               coingeckoId: "greengold",
               contractAddress: "0x21a00838e6b2d4aa3ac4bbc11111be011e1ca111",
               decimals: 6,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/greengold.webp",
+            },
+            {
+              symbol: "G",
+              coingeckoId: "grn-grid",
+              contractAddress: "0x1b8cf8045262663d3e1d7e5cc59cc861fd034bb4",
+              decimals: 8,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/grn-grid.webp",
             },
             {
               symbol: "GUARD",
@@ -99154,6 +99753,14 @@ export const evmNetworks = [
               decimals: 18,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/holyheld-2.webp",
+            },
+            {
+              symbol: "HOM",
+              coingeckoId: "hom",
+              contractAddress: "0x12a4cebf81f8671faf1ab0acea4e3429e42869e7",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/hom.webp",
             },
             {
               symbol: "HOP",
@@ -99242,14 +99849,6 @@ export const evmNetworks = [
               decimals: 18,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/ifarm.webp",
-            },
-            {
-              symbol: "IGG",
-              coingeckoId: "ig-gold",
-              contractAddress: "0xe6fc6c7cb6d2c31b359a49a33ef08ab87f4de7ce",
-              decimals: 6,
-              isDefault: false,
-              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/ig-gold.webp",
             },
             {
               symbol: "LIME",
@@ -99370,6 +99969,14 @@ export const evmNetworks = [
               decimals: 18,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/internet-of-energy-network.webp",
+            },
+            {
+              symbol: "ITP",
+              coingeckoId: "interport-token",
+              contractAddress: "0x2b1d36f5b61addaf7da7ebbd11b35fd8cfb0de31",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/interport-token.webp",
             },
             {
               symbol: "IOI",
@@ -99548,6 +100155,14 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/jpy-coin.webp",
             },
             {
+              symbol: "JUGNI",
+              coingeckoId: "jugni",
+              contractAddress: "0xe313bcb77dba15f39ff0b9ceabe140cedd0953cb",
+              decimals: 9,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/jugni.webp",
+            },
+            {
               symbol: "JMPT",
               coingeckoId: "jumptoken",
               contractAddress: "0x03cf5d93ca7c70ce0a21a09f4d70779d2c66b25a",
@@ -99698,6 +100313,14 @@ export const evmNetworks = [
               decimals: 9,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/kogecoin.webp",
+            },
+            {
+              symbol: "KEN",
+              coingeckoId: "kohenoor",
+              contractAddress: "0x0835cdd017ea7bc4cc187c6e0f8ea2dbe0fea0dd",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/kohenoor.webp",
             },
             {
               symbol: "KOLnet",
@@ -99858,6 +100481,14 @@ export const evmNetworks = [
               decimals: 18,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/lif3-lshare-new.webp",
+            },
+            {
+              symbol: "LFT",
+              coingeckoId: "lifti",
+              contractAddress: "0x7fb09e55d55ccd89929e31ba77f64931087c09cb",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/lifti.webp",
             },
             {
               symbol: "axlLqdr",
@@ -100548,6 +101179,14 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/mt-token.webp",
             },
             {
+              symbol: "MUBI",
+              coingeckoId: "multibit",
+              contractAddress: "0xb1a91036e4a3c144efed953e0b6cc5f6b98ad256",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/multibit.webp",
+            },
+            {
               symbol: "multiBTC",
               coingeckoId: "multibtc",
               contractAddress: "0xf5b9b4a0534cf508ab9953c64c5310dfa0b303a1",
@@ -100642,6 +101281,14 @@ export const evmNetworks = [
               decimals: 18,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/neopin.webp",
+            },
+            {
+              symbol: "NPM",
+              coingeckoId: "neptune-mutual",
+              contractAddress: "0x57f12fe6a4e5fe819eec699fadf9db2d06606bb4",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/neptune-mutual.webp",
             },
             {
               symbol: "NTVRK",
@@ -100746,6 +101393,14 @@ export const evmNetworks = [
               decimals: 18,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/nfty-token.webp",
+            },
+            {
+              symbol: "NKO",
+              coingeckoId: "niko-2",
+              contractAddress: "0xca3c652e994d88740b8ab3b33b4935592ab1dfba",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/niko-2.webp",
             },
             {
               symbol: "NWT",
@@ -100884,6 +101539,14 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/ommniverse.webp",
             },
             {
+              symbol: "OMNI",
+              coingeckoId: "omnicat",
+              contractAddress: "0x9e20461bc2c4c980f62f1b279d71734207a6a356",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/omnicat.webp",
+            },
+            {
               symbol: "OSEA",
               coingeckoId: "omnisea",
               contractAddress: "0xd57f8b6f3e5d1e0ab85118f5e0dd893a08c43346",
@@ -100980,12 +101643,28 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/orion-money.webp",
             },
             {
+              symbol: "OSS",
+              coingeckoId: "osschain",
+              contractAddress: "0x655304e9cc103b47f0afa0825767d6cce426717c",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/unknown.svg",
+            },
+            {
               symbol: "OUSG",
               coingeckoId: "ousg",
               contractAddress: "0xba11c5effa33c4d6f8f593cfa394241cfe925811",
               decimals: 18,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/ousg.webp",
+            },
+            {
+              symbol: "OVL3",
+              coingeckoId: "oval3",
+              contractAddress: "0x7c6c69bafbe40b2c76a25dcdf9854c77f086e2c6",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/oval3.webp",
             },
             {
               symbol: "OVR",
@@ -101058,6 +101737,14 @@ export const evmNetworks = [
               decimals: 18,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/par-stablecoin.webp",
+            },
+            {
+              symbol: "PPY",
+              coingeckoId: "patriot-pay",
+              contractAddress: "0xfd55e4a6767ff7ffc0b8105262a8cdaabe7fbf3f",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/unknown.svg",
             },
             {
               symbol: "PAW",
@@ -101564,6 +102251,14 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/port3-network.webp",
             },
             {
+              symbol: "Pory",
+              coingeckoId: "porygon",
+              contractAddress: "0xf86df9b91f002cfeb2aed0e6d05c4c4eaef7cf02",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/porygon.webp",
+            },
+            {
               symbol: "POT",
               coingeckoId: "potcoin",
               contractAddress: "0xd7c8469c7ec40f853da5f651de81b45aed47e5ab",
@@ -101748,6 +102443,14 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/rainbow-token-2.webp",
             },
             {
+              symbol: "RAIN",
+              coingeckoId: "rain-coin",
+              contractAddress: "0x8e677ca17065ed74675bc27bcabadb7eef10a292",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/rain-coin.webp",
+            },
+            {
               symbol: "RAMP",
               coingeckoId: "ramp",
               contractAddress: "0xaecebfcf604ad245eaf0d5bd68459c3a7a6399c2",
@@ -101882,6 +102585,14 @@ export const evmNetworks = [
               decimals: 18,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/retro-finance.webp",
+            },
+            {
+              symbol: "oRETRO",
+              coingeckoId: "retro-finance-oretro",
+              contractAddress: "0x3a29cab2e124919d14a6f735b6033a3aad2b260f",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/retro-finance-oretro.webp",
             },
             {
               symbol: "RVLT",
@@ -102340,6 +103051,14 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/sportzchain.webp",
             },
             {
+              symbol: "SCOMP",
+              coingeckoId: "stablecomp",
+              contractAddress: "0xd94a8f9caed25e63ecc90edfefaf3635ea1e182a",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/stablecomp.webp",
+            },
+            {
               symbol: "CASH",
               coingeckoId: "stabl-fi",
               contractAddress: "0x5d066d022ede10efa2717ed3d79f22f949f8c175",
@@ -102516,6 +103235,14 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/superfarm.webp",
             },
             {
+              symbol: "BOARD",
+              coingeckoId: "surfboard",
+              contractAddress: "0xd8513c22dd61161ba3872859a6d10eb1612df742",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/surfboard.webp",
+            },
+            {
               symbol: "SUSHI",
               coingeckoId: "sushi",
               contractAddress: "0x0b3f868e0be5597d5db7feb59e1cadbb0fdda50a",
@@ -102598,8 +103325,8 @@ export const evmNetworks = [
             {
               symbol: "TAKI",
               coingeckoId: "taki",
-              contractAddress: "0xd872b7ffca41a67eda85b04a9185c6b270006b58",
-              decimals: 9,
+              contractAddress: "0xe78aee6ccb05471a69677fb74da80f5d251c042b",
+              decimals: 18,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/taki.webp",
             },
@@ -102866,14 +103593,6 @@ export const evmNetworks = [
               decimals: 18,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/tomb.webp",
-            },
-            {
-              symbol: "TORA",
-              coingeckoId: "tora",
-              contractAddress: "0xd0b3a0e0ea080a0882d6e048cae8558f010ce81f",
-              decimals: 18,
-              isDefault: false,
-              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/tora.webp",
             },
             {
               symbol: "TORG",
@@ -103204,6 +103923,14 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/vent-finance.webp",
             },
             {
+              symbol: "USDV",
+              coingeckoId: "verified-usd-foundation-usdv",
+              contractAddress: "0x323665443cef804a3b5206103304bd4872ea4253",
+              decimals: 6,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/verified-usd-foundation-usdv.webp",
+            },
+            {
               symbol: "VERSA",
               coingeckoId: "versagames",
               contractAddress: "0x8497842420cfdbc97896c2353d75d89fc8d5be5d",
@@ -103266,6 +103993,14 @@ export const evmNetworks = [
               decimals: 18,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/vita-inu.webp",
+            },
+            {
+              symbol: "VTC",
+              coingeckoId: "vitnixx",
+              contractAddress: "0x7d24903b4c4c81456cf9bf66b73ce95dc6914950",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/vitnixx.webp",
             },
             {
               symbol: "VEUR",
@@ -103388,6 +104123,14 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/waves-ducks.webp",
             },
             {
+              symbol: "GBL",
+              coingeckoId: "waweswaps-global-token",
+              contractAddress: "0xc14a7747cfec02cfea62e72bb93538de6b2078e6",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/waweswaps-global-token.webp",
+            },
+            {
               symbol: "WRX",
               coingeckoId: "wazirx",
               contractAddress: "0x72d6066f486bd0052eefb9114b66ae40e0a6031a",
@@ -103402,6 +104145,14 @@ export const evmNetworks = [
               decimals: 18,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/wbnb.webp",
+            },
+            {
+              symbol: "WGT",
+              coingeckoId: "web3games-com-token",
+              contractAddress: "0x8f15330737184643473348004ef70c1c57c2966d",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/web3games-com-token.webp",
             },
             {
               symbol: "WET",
@@ -103612,6 +104363,14 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/wrapped-thunderpokt.webp",
             },
             {
+              symbol: "wUSDM",
+              coingeckoId: "wrapped-usdm",
+              contractAddress: "0x57f5e098cad7a3d1eed53991d4d66c45c9af7812",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/wrapped-usdm.webp",
+            },
+            {
               symbol: "wUSDR",
               coingeckoId: "wrapped-usdr",
               contractAddress: "0x00e8c0e92eb3ad88189e7125ec8825edc03ab265",
@@ -103804,6 +104563,14 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/yvs-finance.webp",
             },
             {
+              symbol: "DPLAT",
+              coingeckoId: "zbyte",
+              contractAddress: "0xbe7702dc9c3fb80b96b7ad894cc012f6405e54ce",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/zbyte.webp",
+            },
+            {
               symbol: "ZED",
               coingeckoId: "zed-run",
               contractAddress: "0x5ec03c1f7fa7ff05ec476d19e34a22eddb48acdc",
@@ -103852,6 +104619,14 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/zexicon.webp",
             },
             {
+              symbol: "ZIG",
+              coingeckoId: "zignaly",
+              contractAddress: "0x7bebd226154e865954a87650faefa8f485d36081",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/zignaly.webp",
+            },
+            {
               symbol: "ZIV4",
               coingeckoId: "ziv4-labs",
               contractAddress: "0xe003632d97edd30f87c45b2820fc741af55b2fcd",
@@ -103874,6 +104649,14 @@ export const evmNetworks = [
               decimals: 18,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/zoocoin.webp",
+            },
+            {
+              symbol: "xZOOMER",
+              coingeckoId: "zoomer",
+              contractAddress: "0xb962150760f9a3bb00e3e9cf48297ee20ada4a33",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/zoomer.webp",
             },
             {
               symbol: "ZPT",
@@ -103909,7 +104692,7 @@ export const evmNetworks = [
   {
     id: "11891",
     isTestnet: false,
-    sortIndex: 486,
+    sortIndex: 478,
     name: "Polygon Supernet Arianee",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -103939,7 +104722,7 @@ export const evmNetworks = [
   {
     id: "1101",
     isTestnet: false,
-    sortIndex: 487,
+    sortIndex: 479,
     name: "Polygon zkEVM",
     themeColor: "#8a37d7",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/zkevm.webp",
@@ -104047,6 +104830,14 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/frax-share.webp",
             },
             {
+              symbol: "ITP",
+              coingeckoId: "interport-token",
+              contractAddress: "0x2b1d36f5b61addaf7da7ebbd11b35fd8cfb0de31",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/interport-token.webp",
+            },
+            {
               symbol: "KOKOS",
               coingeckoId: "kokonut-swap",
               contractAddress: "0xf329bc8e21da7f278ce806e04c2266974edb1386",
@@ -104069,14 +104860,6 @@ export const evmNetworks = [
               decimals: 18,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/lido-staked-matic.webp",
-            },
-            {
-              symbol: "MANGO",
-              coingeckoId: "mango-farmers-club",
-              contractAddress: "0x1fa03edb1b8839a5319a7d2c1ae6aae492342bad",
-              decimals: 18,
-              isDefault: false,
-              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/mango-farmers-club.webp",
             },
             {
               symbol: "MAI",
@@ -104144,7 +104927,7 @@ export const evmNetworks = [
   {
     id: "6999",
     isTestnet: false,
-    sortIndex: 489,
+    sortIndex: 481,
     name: "PolySmartChain",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -104179,7 +104962,7 @@ export const evmNetworks = [
   {
     id: "1213",
     isTestnet: false,
-    sortIndex: 490,
+    sortIndex: 482,
     name: "Popcateum Mainnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -104208,7 +104991,7 @@ export const evmNetworks = [
   {
     id: "900000",
     isTestnet: false,
-    sortIndex: 491,
+    sortIndex: 483,
     name: "Posichain Mainnet Shard 0",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -104240,7 +105023,7 @@ export const evmNetworks = [
   {
     id: "78",
     isTestnet: false,
-    sortIndex: 492,
+    sortIndex: 484,
     name: "PrimusChain mainnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -104267,76 +105050,9 @@ export const evmNetworks = [
     isDefault: false,
   },
   {
-    id: "18159",
-    isTestnet: false,
-    sortIndex: 493,
-    name: "Proof Of Memes",
-    themeColor: "#6969ff",
-    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/pom.webp",
-    nativeToken: null,
-    tokens: [],
-    explorerUrl: "https://memescan.io",
-    rpcs: [
-      {
-        url: "https://mainnet-rpc.memescan.io",
-      },
-      {
-        url: "https://mainnet-rpc2.memescan.io",
-      },
-      {
-        url: "https://mainnet-rpc3.memescan.io",
-      },
-      {
-        url: "https://mainnet-rpc4.memescan.io",
-      },
-    ],
-    substrateChain: null,
-    balancesConfig: [
-      {
-        moduleType: "evm-native",
-        moduleConfig: {
-          symbol: "POM",
-          decimals: 18,
-          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/unknown.svg",
-        },
-      },
-    ],
-    balancesMetadata: [],
-    isDefault: false,
-  },
-  {
-    id: "2018",
-    isTestnet: false,
-    sortIndex: 494,
-    name: "PublicMint Devnet",
-    themeColor: "#505050",
-    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
-    nativeToken: null,
-    tokens: [],
-    explorerUrl: "https://explorer.dev.publicmint.io",
-    rpcs: [
-      {
-        url: "https://rpc.dev.publicmint.io:8545",
-      },
-    ],
-    substrateChain: null,
-    balancesConfig: [
-      {
-        moduleType: "evm-native",
-        moduleConfig: {
-          symbol: "USD",
-          decimals: 18,
-          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/unknown.svg",
-        },
-      },
-    ],
-    balancesMetadata: [],
-    isDefault: false,
-  },
-  {
     id: "2020",
     isTestnet: false,
-    sortIndex: 495,
+    sortIndex: 486,
     name: "PublicMint Mainnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -104365,7 +105081,7 @@ export const evmNetworks = [
   {
     id: "369",
     isTestnet: false,
-    sortIndex: 496,
+    sortIndex: 487,
     name: "PulseChain",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -104401,7 +105117,7 @@ export const evmNetworks = [
   {
     id: "35441",
     isTestnet: false,
-    sortIndex: 497,
+    sortIndex: 488,
     name: "Q Mainnet",
     themeColor: "#0a2545",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/q.webp",
@@ -104430,7 +105146,7 @@ export const evmNetworks = [
   {
     id: "813",
     isTestnet: false,
-    sortIndex: 498,
+    sortIndex: 489,
     name: "Qitmeer",
     themeColor: "#58e7a2",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/meer.webp",
@@ -104449,12 +105165,6 @@ export const evmNetworks = [
       },
       {
         url: "https://evm-dataseed.meerscan.com",
-      },
-      {
-        url: "https://evm-dataseed1.meerscan.com",
-      },
-      {
-        url: "https://evm-dataseed2.meerscan.com",
       },
       {
         url: "https://qng.rpc.qitmeer.io",
@@ -104485,39 +105195,9 @@ export const evmNetworks = [
     isDefault: false,
   },
   {
-    id: "766",
-    isTestnet: false,
-    sortIndex: 499,
-    name: "QL1",
-    themeColor: "#fbfdff",
-    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/qom.webp",
-    nativeToken: null,
-    tokens: [],
-    explorerUrl: "https://mainnet.qom.one",
-    rpcs: [
-      {
-        url: "https://rpc.qom.one",
-      },
-    ],
-    substrateChain: null,
-    balancesConfig: [
-      {
-        moduleType: "evm-native",
-        moduleConfig: {
-          symbol: "QOM",
-          decimals: 18,
-          coingeckoId: "shiba-predator",
-          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/shiba-predator.webp",
-        },
-      },
-    ],
-    balancesMetadata: [],
-    isDefault: false,
-  },
-  {
     id: "10946",
     isTestnet: false,
-    sortIndex: 500,
+    sortIndex: 491,
     name: "Quadrans Blockchain",
     themeColor: "#13fbc8",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/quadrans.webp",
@@ -104552,7 +105232,7 @@ export const evmNetworks = [
   {
     id: "81720",
     isTestnet: false,
-    sortIndex: 501,
+    sortIndex: 492,
     name: "Quantum Chain Mainnet",
     themeColor: "#8f7bbb",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/qnet.webp",
@@ -104581,7 +105261,7 @@ export const evmNetworks = [
   {
     id: "20181205",
     isTestnet: false,
-    sortIndex: 503,
+    sortIndex: 494,
     name: "quarkblockchain",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -104591,9 +105271,6 @@ export const evmNetworks = [
     rpcs: [
       {
         url: "https://hz.rpc.qkiscan.cn",
-      },
-      {
-        url: "https://jp.rpc.qkiscan.io",
       },
       {
         url: "https://rpc1.qkiscan.io",
@@ -104622,7 +105299,7 @@ export const evmNetworks = [
   {
     id: "110001",
     isTestnet: false,
-    sortIndex: 504,
+    sortIndex: 495,
     name: "QuarkChain Devnet Shard 0",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -104651,7 +105328,7 @@ export const evmNetworks = [
   {
     id: "110002",
     isTestnet: false,
-    sortIndex: 505,
+    sortIndex: 496,
     name: "QuarkChain Devnet Shard 1",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -104680,7 +105357,7 @@ export const evmNetworks = [
   {
     id: "110003",
     isTestnet: false,
-    sortIndex: 506,
+    sortIndex: 497,
     name: "QuarkChain Devnet Shard 2",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -104709,7 +105386,7 @@ export const evmNetworks = [
   {
     id: "110004",
     isTestnet: false,
-    sortIndex: 507,
+    sortIndex: 498,
     name: "QuarkChain Devnet Shard 3",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -104738,7 +105415,7 @@ export const evmNetworks = [
   {
     id: "110005",
     isTestnet: false,
-    sortIndex: 508,
+    sortIndex: 499,
     name: "QuarkChain Devnet Shard 4",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -104767,7 +105444,7 @@ export const evmNetworks = [
   {
     id: "110006",
     isTestnet: false,
-    sortIndex: 509,
+    sortIndex: 500,
     name: "QuarkChain Devnet Shard 5",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -104796,7 +105473,7 @@ export const evmNetworks = [
   {
     id: "110007",
     isTestnet: false,
-    sortIndex: 510,
+    sortIndex: 501,
     name: "QuarkChain Devnet Shard 6",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -104825,7 +105502,7 @@ export const evmNetworks = [
   {
     id: "110008",
     isTestnet: false,
-    sortIndex: 511,
+    sortIndex: 502,
     name: "QuarkChain Devnet Shard 7",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -104854,7 +105531,7 @@ export const evmNetworks = [
   {
     id: "100001",
     isTestnet: false,
-    sortIndex: 512,
+    sortIndex: 503,
     name: "QuarkChain Mainnet Shard 0",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -104883,7 +105560,7 @@ export const evmNetworks = [
   {
     id: "100002",
     isTestnet: false,
-    sortIndex: 513,
+    sortIndex: 504,
     name: "QuarkChain Mainnet Shard 1",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -104912,7 +105589,7 @@ export const evmNetworks = [
   {
     id: "100003",
     isTestnet: false,
-    sortIndex: 514,
+    sortIndex: 505,
     name: "QuarkChain Mainnet Shard 2",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -104941,7 +105618,7 @@ export const evmNetworks = [
   {
     id: "100004",
     isTestnet: false,
-    sortIndex: 515,
+    sortIndex: 506,
     name: "QuarkChain Mainnet Shard 3",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -104970,7 +105647,7 @@ export const evmNetworks = [
   {
     id: "100005",
     isTestnet: false,
-    sortIndex: 516,
+    sortIndex: 507,
     name: "QuarkChain Mainnet Shard 4",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -104999,7 +105676,7 @@ export const evmNetworks = [
   {
     id: "100006",
     isTestnet: false,
-    sortIndex: 517,
+    sortIndex: 508,
     name: "QuarkChain Mainnet Shard 5",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -105028,7 +105705,7 @@ export const evmNetworks = [
   {
     id: "100007",
     isTestnet: false,
-    sortIndex: 518,
+    sortIndex: 509,
     name: "QuarkChain Mainnet Shard 6",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -105057,7 +105734,7 @@ export const evmNetworks = [
   {
     id: "100008",
     isTestnet: false,
-    sortIndex: 519,
+    sortIndex: 510,
     name: "QuarkChain Mainnet Shard 7",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -105086,7 +105763,7 @@ export const evmNetworks = [
   {
     id: "8881",
     isTestnet: false,
-    sortIndex: 521,
+    sortIndex: 512,
     name: "Quartz by Unique",
     themeColor: "#ff4d6a",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/quartz.svg",
@@ -105098,9 +105775,6 @@ export const evmNetworks = [
         url: "https://rpc-quartz.unique.network",
       },
       {
-        url: "https://quartz.api.onfinality.io/public-ws",
-      },
-      {
         url: "https://eu-rpc-quartz.unique.network",
       },
       {
@@ -105108,6 +105782,9 @@ export const evmNetworks = [
       },
       {
         url: "https://us-rpc-quartz.unique.network",
+      },
+      {
+        url: "https://quartz.api.onfinality.io/public-ws",
       },
     ],
     substrateChain: null,
@@ -105126,38 +105803,9 @@ export const evmNetworks = [
     isDefault: false,
   },
   {
-    id: "2077",
-    isTestnet: false,
-    sortIndex: 522,
-    name: "Quokkacoin Mainnet",
-    themeColor: "#505050",
-    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
-    nativeToken: null,
-    tokens: [],
-    explorerUrl: "https://explorer.qkacoin.org",
-    rpcs: [
-      {
-        url: "https://rpc.qkacoin.org",
-      },
-    ],
-    substrateChain: null,
-    balancesConfig: [
-      {
-        moduleType: "evm-native",
-        moduleConfig: {
-          symbol: "QKA",
-          decimals: 18,
-          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/unknown.svg",
-        },
-      },
-    ],
-    balancesMetadata: [],
-    isDefault: false,
-  },
-  {
     id: "7484",
     isTestnet: false,
-    sortIndex: 523,
+    sortIndex: 514,
     name: "Raba Network Mainnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -105186,7 +105834,7 @@ export const evmNetworks = [
   {
     id: "2025",
     isTestnet: false,
-    sortIndex: 524,
+    sortIndex: 515,
     name: "Rangers Protocol Mainnet",
     themeColor: "#fbca12",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/rangers.webp",
@@ -105214,38 +105862,9 @@ export const evmNetworks = [
     isDefault: false,
   },
   {
-    id: "1380996178",
-    isTestnet: false,
-    sortIndex: 525,
-    name: "RaptorChain",
-    themeColor: "#80c7b6",
-    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/raptorchain.webp",
-    nativeToken: null,
-    tokens: [],
-    explorerUrl: "https://explorer.raptorchain.io",
-    rpcs: [
-      {
-        url: "https://rpc.raptorchain.io/web3",
-      },
-    ],
-    substrateChain: null,
-    balancesConfig: [
-      {
-        moduleType: "evm-native",
-        moduleConfig: {
-          symbol: "RPTR",
-          decimals: 18,
-          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/unknown.svg",
-        },
-      },
-    ],
-    balancesMetadata: [],
-    isDefault: false,
-  },
-  {
     id: "121",
     isTestnet: false,
-    sortIndex: 526,
+    sortIndex: 516,
     name: "Realchain Mainnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -105254,16 +105873,7 @@ export const evmNetworks = [
     explorerUrl: "https://rclscan.com",
     rpcs: [
       {
-        url: "https://rcl-dataseed1.rclsidechain.com",
-      },
-      {
-        url: "https://rcl-dataseed2.rclsidechain.com",
-      },
-      {
         url: "https://rcl-dataseed3.rclsidechain.com",
-      },
-      {
-        url: "https://rcl-dataseed4.rclsidechain.com",
       },
     ],
     substrateChain: null,
@@ -105283,7 +105893,7 @@ export const evmNetworks = [
   {
     id: "221230",
     isTestnet: false,
-    sortIndex: 527,
+    sortIndex: 517,
     name: "Reapchain Mainnet",
     themeColor: "#6bc8f2",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/reapchain.webp",
@@ -105311,9 +105921,38 @@ export const evmNetworks = [
     isDefault: false,
   },
   {
+    id: "1972",
+    isTestnet: false,
+    sortIndex: 518,
+    name: "RedeCoin",
+    themeColor: "#505050",
+    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
+    nativeToken: null,
+    tokens: [],
+    explorerUrl: "https://explorer3.redecoin.eu",
+    rpcs: [
+      {
+        url: "https://rpc2.redecoin.eu",
+      },
+    ],
+    substrateChain: null,
+    balancesConfig: [
+      {
+        moduleType: "evm-native",
+        moduleConfig: {
+          symbol: "REDEV2",
+          decimals: 18,
+          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/unknown.svg",
+        },
+      },
+    ],
+    balancesMetadata: [],
+    isDefault: false,
+  },
+  {
     id: "2611",
     isTestnet: false,
-    sortIndex: 528,
+    sortIndex: 519,
     name: "Redlight Chain Mainnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -105342,7 +105981,7 @@ export const evmNetworks = [
   {
     id: "47805",
     isTestnet: false,
-    sortIndex: 529,
+    sortIndex: 520,
     name: "REI Network",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -105370,38 +106009,9 @@ export const evmNetworks = [
     isDefault: false,
   },
   {
-    id: "1433",
-    isTestnet: false,
-    sortIndex: 530,
-    name: "Rikeza Network Mainnet",
-    themeColor: "#ffffff",
-    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/rikeza.webp",
-    nativeToken: null,
-    tokens: [],
-    explorerUrl: "https://rikscan.com",
-    rpcs: [
-      {
-        url: "https://rpc.rikscan.com",
-      },
-    ],
-    substrateChain: null,
-    balancesConfig: [
-      {
-        moduleType: "evm-native",
-        moduleConfig: {
-          symbol: "RIK",
-          decimals: 18,
-          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/unknown.svg",
-        },
-      },
-    ],
-    balancesMetadata: [],
-    isDefault: false,
-  },
-  {
     id: "30",
     isTestnet: false,
-    sortIndex: 532,
+    sortIndex: 522,
     name: "Rootstock Mainnet",
     themeColor: "#ff941d",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/rootstock.webp",
@@ -105503,9 +106113,41 @@ export const evmNetworks = [
     isDefault: false,
   },
   {
+    id: "1821",
+    isTestnet: false,
+    sortIndex: 523,
+    name: "Ruby Smart Chain MAINNET",
+    themeColor: "#505050",
+    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
+    nativeToken: null,
+    tokens: [],
+    explorerUrl: "https://rubyscan.net",
+    rpcs: [
+      {
+        url: "https://mainnet-data.rubychain.io/",
+      },
+      {
+        url: "https://mainnet.rubychain.io/",
+      },
+    ],
+    substrateChain: null,
+    balancesConfig: [
+      {
+        moduleType: "evm-native",
+        moduleConfig: {
+          symbol: "RUBY",
+          decimals: 18,
+          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/unknown.svg",
+        },
+      },
+    ],
+    balancesMetadata: [],
+    isDefault: false,
+  },
+  {
     id: "7225878",
     isTestnet: false,
-    sortIndex: 533,
+    sortIndex: 524,
     name: "Saakuru Mainnet",
     themeColor: "#e131b3",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/saakuru.webp",
@@ -105532,38 +106174,9 @@ export const evmNetworks = [
     isDefault: false,
   },
   {
-    id: "11888",
-    isTestnet: false,
-    sortIndex: 535,
-    name: "SanR Chain",
-    themeColor: "#84888b",
-    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/sanrchain.webp",
-    nativeToken: null,
-    tokens: [],
-    explorerUrl: "https://sanrchain-explorer.santiment.net",
-    rpcs: [
-      {
-        url: "https://sanrchain-node.santiment.net",
-      },
-    ],
-    substrateChain: null,
-    balancesConfig: [
-      {
-        moduleType: "evm-native",
-        moduleConfig: {
-          symbol: "nSAN",
-          decimals: 18,
-          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/unknown.svg",
-        },
-      },
-    ],
-    balancesMetadata: [],
-    isDefault: false,
-  },
-  {
     id: "8883",
     isTestnet: false,
-    sortIndex: 536,
+    sortIndex: 526,
     name: "Sapphire by Unique",
     themeColor: "#5d59ff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/sapphire.svg",
@@ -105599,18 +106212,18 @@ export const evmNetworks = [
     isDefault: false,
   },
   {
-    id: "12009",
+    id: "1911",
     isTestnet: false,
-    sortIndex: 537,
-    name: "SatoshiChain Mainnet",
-    themeColor: "#f28d14",
-    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/satoshichain.webp",
+    sortIndex: 527,
+    name: "Scalind",
+    themeColor: "#ffffff",
+    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/scalind.webp",
     nativeToken: null,
     tokens: [],
-    explorerUrl: "https://satoshiscan.io",
+    explorerUrl: "https://explorer.scalind.com",
     rpcs: [
       {
-        url: "https://mainnet-rpc.satoshichain.io",
+        url: "https://rpc.scalind.com",
       },
     ],
     substrateChain: null,
@@ -105618,9 +106231,9 @@ export const evmNetworks = [
       {
         moduleType: "evm-native",
         moduleConfig: {
-          symbol: "SATS",
+          symbol: "ETH",
           decimals: 18,
-          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/unknown.svg",
+          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/eth.svg",
         },
       },
     ],
@@ -105630,7 +106243,7 @@ export const evmNetworks = [
   {
     id: "65450",
     isTestnet: false,
-    sortIndex: 538,
+    sortIndex: 528,
     name: "Scolcoin Mainnet",
     themeColor: "#e8580b",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/scolcoin.webp",
@@ -105659,7 +106272,7 @@ export const evmNetworks = [
   {
     id: "534352",
     isTestnet: false,
-    sortIndex: 539,
+    sortIndex: 529,
     name: "Scroll",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -105697,7 +106310,7 @@ export const evmNetworks = [
   {
     id: "186",
     isTestnet: false,
-    sortIndex: 540,
+    sortIndex: 530,
     name: "Seele Mainnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -105727,7 +106340,7 @@ export const evmNetworks = [
   {
     id: "58008",
     isTestnet: false,
-    sortIndex: 541,
+    sortIndex: 531,
     name: "Sepolia PGN (Public Goods Network)",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -105754,38 +106367,9 @@ export const evmNetworks = [
     isDefault: false,
   },
   {
-    id: "1506",
-    isTestnet: false,
-    sortIndex: 542,
-    name: "Sherpax Mainnet",
-    themeColor: "#505050",
-    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
-    nativeToken: null,
-    tokens: [],
-    explorerUrl: "https://evm.sherpax.io",
-    rpcs: [
-      {
-        url: "https://mainnet.sherpax.io/rpc",
-      },
-    ],
-    substrateChain: null,
-    balancesConfig: [
-      {
-        moduleType: "evm-native",
-        moduleConfig: {
-          symbol: "KSX",
-          decimals: 18,
-          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/unknown.svg",
-        },
-      },
-    ],
-    balancesMetadata: [],
-    isDefault: false,
-  },
-  {
     id: "27",
     isTestnet: false,
-    sortIndex: 543,
+    sortIndex: 533,
     name: "ShibaChain",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -105815,7 +106399,7 @@ export const evmNetworks = [
   {
     id: "109",
     isTestnet: false,
-    sortIndex: 544,
+    sortIndex: 534,
     name: "Shibarium",
     themeColor: "#f48d3e",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/shibarium.webp",
@@ -105844,7 +106428,7 @@ export const evmNetworks = [
   {
     id: "719",
     isTestnet: false,
-    sortIndex: 545,
+    sortIndex: 535,
     name: "Shibarium Beta",
     themeColor: "#f48d3e",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/shibarium.webp",
@@ -105873,7 +106457,7 @@ export const evmNetworks = [
   {
     id: "336",
     isTestnet: false,
-    sortIndex: 547,
+    sortIndex: 537,
     name: "Shiden",
     themeColor: "#bba5e1",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/shiden-kusama.svg",
@@ -105906,13 +106490,13 @@ export const evmNetworks = [
       },
     ],
     balancesMetadata: [],
-    isDefault: true,
+    isDefault: false,
   },
   {
     id: "148",
     isTestnet: false,
-    sortIndex: 548,
-    name: "ShimmerEVM Mainnet",
+    sortIndex: 538,
+    name: "ShimmerEVM",
     themeColor: "#ffffff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/shimmerevm.webp",
     nativeToken: null,
@@ -105995,6 +106579,22 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/shimmersea-lum.webp",
             },
             {
+              symbol: "VOID",
+              coingeckoId: "tangleswap-void",
+              contractAddress: "0xe5f3dcc241dd008e3c308e57cf4f7880ea9210f8",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/tangleswap-void.webp",
+            },
+            {
+              symbol: "WEN",
+              coingeckoId: "wen-3",
+              contractAddress: "0x4259b21ad6d95d747dda908e9617443a530cd20d",
+              decimals: 0,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/wen-3.webp",
+            },
+            {
               symbol: "ZERO",
               coingeckoId: "zeroswapnft",
               contractAddress: "0x5c09ef80efb7aefd0a25289715e0a164c98ac713",
@@ -106012,7 +106612,7 @@ export const evmNetworks = [
   {
     id: "214",
     isTestnet: false,
-    sortIndex: 549,
+    sortIndex: 539,
     name: "Shinarium Mainnet",
     themeColor: "#fef2bf",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/shinarium.webp",
@@ -106041,7 +106641,7 @@ export const evmNetworks = [
   {
     id: "2044",
     isTestnet: false,
-    sortIndex: 550,
+    sortIndex: 540,
     name: "Shrapnel Subnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -106070,7 +106670,7 @@ export const evmNetworks = [
   {
     id: "7341",
     isTestnet: false,
-    sortIndex: 551,
+    sortIndex: 541,
     name: "Shyft Mainnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -106100,7 +106700,7 @@ export const evmNetworks = [
   {
     id: "111111",
     isTestnet: false,
-    sortIndex: 552,
+    sortIndex: 542,
     name: "Siberium Network",
     themeColor: "#00e458",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/siberium.svg",
@@ -106132,7 +106732,7 @@ export const evmNetworks = [
   {
     id: "111000",
     isTestnet: false,
-    sortIndex: 553,
+    sortIndex: 543,
     name: "Siberium Test Network",
     themeColor: "#00e458",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/siberium.svg",
@@ -106161,7 +106761,7 @@ export const evmNetworks = [
   {
     id: "217",
     isTestnet: false,
-    sortIndex: 554,
+    sortIndex: 544,
     name: "SiriusNet V2",
     themeColor: "#1ea2a1",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/siriusnet.webp",
@@ -106190,7 +106790,7 @@ export const evmNetworks = [
   {
     id: "98",
     isTestnet: false,
-    sortIndex: 555,
+    sortIndex: 545,
     name: "Six Protocol",
     themeColor: "#3cb7f8",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/six.webp",
@@ -106220,7 +106820,7 @@ export const evmNetworks = [
   {
     id: "10000",
     isTestnet: false,
-    sortIndex: 556,
+    sortIndex: 546,
     name: "Smart Bitcoin Cash",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -106232,13 +106832,10 @@ export const evmNetworks = [
         url: "https://smartbch.greyh.at",
       },
       {
-        url: "https://rpc-mainnet.smartbch.org",
-      },
-      {
         url: "https://smartbch.fountainhead.cash/mainnet",
       },
       {
-        url: "https://smartbch.devops.cash/mainnet",
+        url: "https://rpc-mainnet.smartbch.org",
       },
     ],
     substrateChain: null,
@@ -106335,9 +106932,38 @@ export const evmNetworks = [
     isDefault: false,
   },
   {
+    id: "5169",
+    isTestnet: false,
+    sortIndex: 547,
+    name: "Smart Layer Network",
+    themeColor: "#505050",
+    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
+    nativeToken: null,
+    tokens: [],
+    explorerUrl: "https://explorer.main.smartlayer.network",
+    rpcs: [
+      {
+        url: "https://rpc.main.smartlayer.network",
+      },
+    ],
+    substrateChain: null,
+    balancesConfig: [
+      {
+        moduleType: "evm-native",
+        moduleConfig: {
+          symbol: "SU",
+          decimals: 18,
+          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/unknown.svg",
+        },
+      },
+    ],
+    balancesMetadata: [],
+    isDefault: false,
+  },
+  {
     id: "18122",
     isTestnet: false,
-    sortIndex: 557,
+    sortIndex: 548,
     name: "Smart Trade Networks",
     themeColor: "#c29056",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/stn.webp",
@@ -106366,7 +106992,7 @@ export const evmNetworks = [
   {
     id: "20180430",
     isTestnet: false,
-    sortIndex: 558,
+    sortIndex: 549,
     name: "SmartMesh Mainnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -106396,7 +107022,7 @@ export const evmNetworks = [
   {
     id: "281121",
     isTestnet: false,
-    sortIndex: 559,
+    sortIndex: 550,
     name: "Social Smart Chain Mainnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -106425,7 +107051,7 @@ export const evmNetworks = [
   {
     id: "19",
     isTestnet: false,
-    sortIndex: 560,
+    sortIndex: 551,
     name: "Songbird Canary-Network",
     themeColor: "#5382a4",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/songbird.webp",
@@ -106438,12 +107064,6 @@ export const evmNetworks = [
       },
       {
         url: "https://sgb.ftso.com.au/ext/bc/C/rpc",
-      },
-      {
-        url: "https://sgb.lightft.so/rpc",
-      },
-      {
-        url: "https://sgb-rpc.ftso.eu",
       },
       {
         url: "https://rpc.ftso.au/songbird",
@@ -106527,38 +107147,9 @@ export const evmNetworks = [
     isDefault: false,
   },
   {
-    id: "68",
-    isTestnet: false,
-    sortIndex: 563,
-    name: "SoterOne Mainnet",
-    themeColor: "#505050",
-    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
-    nativeToken: null,
-    tokens: [],
-    explorerUrl: null,
-    rpcs: [
-      {
-        url: "https://rpc.soter.one",
-      },
-    ],
-    substrateChain: null,
-    balancesConfig: [
-      {
-        moduleType: "evm-native",
-        moduleConfig: {
-          symbol: "SOTER",
-          decimals: 18,
-          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/unknown.svg",
-        },
-      },
-    ],
-    balancesMetadata: [],
-    isDefault: false,
-  },
-  {
     id: "1904",
     isTestnet: false,
-    sortIndex: 564,
+    sortIndex: 555,
     name: "Sports Chain Network",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -106585,38 +107176,9 @@ export const evmNetworks = [
     isDefault: false,
   },
   {
-    id: "13000",
-    isTestnet: false,
-    sortIndex: 565,
-    name: "SPS",
-    themeColor: "#505050",
-    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
-    nativeToken: null,
-    tokens: [],
-    explorerUrl: "http://spsscan.ssquad.games",
-    rpcs: [
-      {
-        url: "https://rpc.ssquad.games",
-      },
-    ],
-    substrateChain: null,
-    balancesConfig: [
-      {
-        moduleType: "evm-native",
-        moduleConfig: {
-          symbol: "ECG",
-          decimals: 18,
-          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/unknown.svg",
-        },
-      },
-    ],
-    balancesMetadata: [],
-    isDefault: false,
-  },
-  {
     id: "1234",
     isTestnet: false,
-    sortIndex: 566,
+    sortIndex: 557,
     name: "Step Network",
     themeColor: "#ffffff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/step.webp",
@@ -106644,9 +107206,38 @@ export const evmNetworks = [
     isDefault: false,
   },
   {
+    id: "8726",
+    isTestnet: false,
+    sortIndex: 558,
+    name: "Storagechain Mainnet",
+    themeColor: "#ffa600",
+    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/storagechain.webp",
+    nativeToken: null,
+    tokens: [],
+    explorerUrl: "https://explorer-storagechain.invo.zone/?network=StorageChain",
+    rpcs: [
+      {
+        url: "https://mainnet-validator.storagechain.io",
+      },
+    ],
+    substrateChain: null,
+    balancesConfig: [
+      {
+        moduleType: "evm-native",
+        moduleConfig: {
+          symbol: "STOR",
+          decimals: 18,
+          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/unknown.svg",
+        },
+      },
+    ],
+    balancesMetadata: [],
+    isDefault: false,
+  },
+  {
     id: "2048",
     isTestnet: false,
-    sortIndex: 567,
+    sortIndex: 559,
     name: "Stratos",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -106674,96 +107265,9 @@ export const evmNetworks = [
     isDefault: false,
   },
   {
-    id: "8098",
-    isTestnet: false,
-    sortIndex: 568,
-    name: "StreamuX Blockchain",
-    themeColor: "#505050",
-    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
-    nativeToken: null,
-    tokens: [],
-    explorerUrl: null,
-    rpcs: [
-      {
-        url: "https://u0ma6t6heb:KDNwOsRDGcyM2Oeui1p431Bteb4rvcWkuPgQNHwB4FM@u0xy4x6x82-u0e2mg517m-rpc.us0-aws.kaleido.io/",
-      },
-    ],
-    substrateChain: null,
-    balancesConfig: [
-      {
-        moduleType: "evm-native",
-        moduleConfig: {
-          symbol: "SmuX",
-          decimals: 18,
-          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/unknown.svg",
-        },
-      },
-    ],
-    balancesMetadata: [],
-    isDefault: false,
-  },
-  {
-    id: "208",
-    isTestnet: false,
-    sortIndex: 569,
-    name: "Structx Mainnet",
-    themeColor: "#505050",
-    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
-    nativeToken: null,
-    tokens: [],
-    explorerUrl: null,
-    rpcs: [
-      {
-        url: "https://mainnet.structx.io",
-      },
-    ],
-    substrateChain: null,
-    balancesConfig: [
-      {
-        moduleType: "evm-native",
-        moduleConfig: {
-          symbol: "utx",
-          decimals: 18,
-          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/unknown.svg",
-        },
-      },
-    ],
-    balancesMetadata: [],
-    isDefault: false,
-  },
-  {
-    id: "1970",
-    isTestnet: false,
-    sortIndex: 573,
-    name: "Super Smart Chain Mainnet",
-    themeColor: "#ffc72b",
-    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/super.webp",
-    nativeToken: null,
-    tokens: [],
-    explorerUrl: "https://scan.scschain.com",
-    rpcs: [
-      {
-        url: "https://rpc.scschain.com",
-      },
-    ],
-    substrateChain: null,
-    balancesConfig: [
-      {
-        moduleType: "evm-native",
-        moduleConfig: {
-          symbol: "SCS",
-          decimals: 18,
-          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/unknown.svg",
-        },
-      },
-    ],
-    balancesMetadata: [],
-    isDefault: false,
-  },
-  {
     id: "262",
     isTestnet: false,
-    sortIndex: 574,
+    sortIndex: 565,
     name: "SUR Blockchain Network",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -106790,67 +107294,9 @@ export const evmNetworks = [
     isDefault: false,
   },
   {
-    id: "13812",
-    isTestnet: false,
-    sortIndex: 575,
-    name: "Susono",
-    themeColor: "#505050",
-    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
-    nativeToken: null,
-    tokens: [],
-    explorerUrl: "http://explorer.opn.network",
-    rpcs: [
-      {
-        url: "https://gateway.opn.network/node/ext/bc/2VsZe5DstWw2bfgdx3YbjKcMsJnNDjni95sZorBEdk9L9Qr9Fr/rpc",
-      },
-    ],
-    substrateChain: null,
-    balancesConfig: [
-      {
-        moduleType: "evm-native",
-        moduleConfig: {
-          symbol: "OPN",
-          decimals: 18,
-          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/unknown.svg",
-        },
-      },
-    ],
-    balancesMetadata: [],
-    isDefault: false,
-  },
-  {
-    id: "230",
-    isTestnet: false,
-    sortIndex: 576,
-    name: "SwapDEX",
-    themeColor: "#505050",
-    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
-    nativeToken: null,
-    tokens: [],
-    explorerUrl: "https://evm.swapdex.network",
-    rpcs: [
-      {
-        url: "https://rpc.swapdex.network",
-      },
-    ],
-    substrateChain: null,
-    balancesConfig: [
-      {
-        moduleType: "evm-native",
-        moduleConfig: {
-          symbol: "SDX",
-          decimals: 18,
-          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/unknown.svg",
-        },
-      },
-    ],
-    balancesMetadata: [],
-    isDefault: false,
-  },
-  {
     id: "94",
     isTestnet: false,
-    sortIndex: 577,
+    sortIndex: 566,
     name: "SwissDLT",
     themeColor: "#0077fe",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/bcts.webp",
@@ -106879,7 +107325,7 @@ export const evmNetworks = [
   {
     id: "416",
     isTestnet: false,
-    sortIndex: 578,
+    sortIndex: 567,
     name: "SX Network Mainnet",
     themeColor: "#bcf8e6",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/SX.webp",
@@ -106909,7 +107355,7 @@ export const evmNetworks = [
   {
     id: "1149",
     isTestnet: false,
-    sortIndex: 579,
+    sortIndex: 568,
     name: "Symplexia Smart Chain",
     themeColor: "#fcae19",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/plexchain.webp",
@@ -106938,7 +107384,7 @@ export const evmNetworks = [
   {
     id: "1004",
     isTestnet: false,
-    sortIndex: 580,
+    sortIndex: 569,
     name: "T-EKTA",
     themeColor: "#dd5f55",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/ekta.webp",
@@ -106967,7 +107413,7 @@ export const evmNetworks = [
   {
     id: "88888888",
     isTestnet: false,
-    sortIndex: 581,
+    sortIndex: 570,
     name: "T.E.A.M Blockchain",
     themeColor: "#2aff2f",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/team.webp",
@@ -106994,105 +107440,18 @@ export const evmNetworks = [
     isDefault: false,
   },
   {
-    id: "224168",
+    id: "167008",
     isTestnet: false,
-    sortIndex: 584,
-    name: "Taf ECO Chain Mainnet",
-    themeColor: "#ffc400",
-    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/taf.webp",
-    nativeToken: null,
-    tokens: [],
-    explorerUrl: "https://ecoscan.tafchain.com",
-    rpcs: [
-      {
-        url: "https://mainnet.tafchain.com/v1",
-      },
-    ],
-    substrateChain: null,
-    balancesConfig: [
-      {
-        moduleType: "evm-native",
-        moduleConfig: {
-          symbol: "TAFECO",
-          decimals: 18,
-          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/unknown.svg",
-        },
-      },
-    ],
-    balancesMetadata: [],
-    isDefault: false,
-  },
-  {
-    id: "167006",
-    isTestnet: false,
-    sortIndex: 585,
-    name: "Taiko Eldfell L3",
+    sortIndex: 574,
+    name: "Taiko Katla L2",
     themeColor: "#e8189a",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/taiko.webp",
     nativeToken: null,
     tokens: [],
-    explorerUrl: "https://explorer.l3test.taiko.xyz",
+    explorerUrl: "https://explorer.katla.taiko.xyz",
     rpcs: [
       {
-        url: "https://rpc.l3test.taiko.xyz",
-      },
-    ],
-    substrateChain: null,
-    balancesConfig: [
-      {
-        moduleType: "evm-native",
-        moduleConfig: {
-          symbol: "ETH",
-          decimals: 18,
-          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/eth.svg",
-        },
-      },
-    ],
-    balancesMetadata: [],
-    isDefault: false,
-  },
-  {
-    id: "167005",
-    isTestnet: false,
-    sortIndex: 586,
-    name: "Taiko Grimsvotn L2",
-    themeColor: "#e8189a",
-    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/taiko.webp",
-    nativeToken: null,
-    tokens: [],
-    explorerUrl: "https://explorer.test.taiko.xyz",
-    rpcs: [
-      {
-        url: "https://rpc.test.taiko.xyz",
-      },
-    ],
-    substrateChain: null,
-    balancesConfig: [
-      {
-        moduleType: "evm-native",
-        moduleConfig: {
-          symbol: "ETH",
-          decimals: 18,
-          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/eth.svg",
-        },
-      },
-    ],
-    balancesMetadata: [],
-    isDefault: false,
-  },
-  {
-    id: "167007",
-    isTestnet: false,
-    sortIndex: 587,
-    name: "Taiko Jolnir L2",
-    themeColor: "#e8189a",
-    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/taiko.webp",
-    nativeToken: null,
-    tokens: [],
-    explorerUrl: "https://explorer.jolnir.taiko.xyz",
-    rpcs: [
-      {
-        url: "https://rpc.jolnir.taiko.xyz",
+        url: "https://rpc.katla.taiko.xyz",
       },
     ],
     substrateChain: null,
@@ -107112,7 +107471,7 @@ export const evmNetworks = [
   {
     id: "5678",
     isTestnet: false,
-    sortIndex: 588,
+    sortIndex: 575,
     name: "Tanssi EVM ContainerChain",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -107141,7 +107500,7 @@ export const evmNetworks = [
   {
     id: "841",
     isTestnet: false,
-    sortIndex: 589,
+    sortIndex: 576,
     name: "Taraxa Mainnet",
     themeColor: "#25d477",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/taraxa.webp",
@@ -107171,7 +107530,7 @@ export const evmNetworks = [
   {
     id: "22023",
     isTestnet: false,
-    sortIndex: 590,
+    sortIndex: 577,
     name: "Taycan",
     themeColor: "#08c8ce",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/shuffle.webp",
@@ -107200,7 +107559,7 @@ export const evmNetworks = [
   {
     id: "1707",
     isTestnet: false,
-    sortIndex: 591,
+    sortIndex: 578,
     name: "TBSI Mainnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -107227,38 +107586,9 @@ export const evmNetworks = [
     isDefault: false,
   },
   {
-    id: "35",
-    isTestnet: false,
-    sortIndex: 592,
-    name: "TBWG Chain",
-    themeColor: "#505050",
-    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
-    nativeToken: null,
-    tokens: [],
-    explorerUrl: null,
-    rpcs: [
-      {
-        url: "https://rpc.tbwg.io",
-      },
-    ],
-    substrateChain: null,
-    balancesConfig: [
-      {
-        moduleType: "evm-native",
-        moduleConfig: {
-          symbol: "TBG",
-          decimals: 18,
-          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/unknown.svg",
-        },
-      },
-    ],
-    balancesMetadata: [],
-    isDefault: false,
-  },
-  {
     id: "2400",
     isTestnet: false,
-    sortIndex: 593,
+    sortIndex: 580,
     name: "TCG Verse Mainnet",
     themeColor: "#f0ed85",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/tcg_verse.webp",
@@ -107285,38 +107615,9 @@ export const evmNetworks = [
     isDefault: false,
   },
   {
-    id: "2569",
-    isTestnet: false,
-    sortIndex: 594,
-    name: "TechPay Mainnet",
-    themeColor: "#191818",
-    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/techpay.svg",
-    nativeToken: null,
-    tokens: [],
-    explorerUrl: "https://tpcscan.com",
-    rpcs: [
-      {
-        url: "https://api.techpay.io/",
-      },
-    ],
-    substrateChain: null,
-    balancesConfig: [
-      {
-        moduleType: "evm-native",
-        moduleConfig: {
-          symbol: "TPC",
-          decimals: 18,
-          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/unknown.svg",
-        },
-      },
-    ],
-    balancesMetadata: [],
-    isDefault: false,
-  },
-  {
     id: "1003",
     isTestnet: false,
-    sortIndex: 595,
+    sortIndex: 582,
     name: "Tectum Emission Token",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -107343,38 +107644,9 @@ export const evmNetworks = [
     isDefault: false,
   },
   {
-    id: "8000",
-    isTestnet: false,
-    sortIndex: 596,
-    name: "Teleport",
-    themeColor: "#505050",
-    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
-    nativeToken: null,
-    tokens: [],
-    explorerUrl: "https://evm-explorer.teleport.network",
-    rpcs: [
-      {
-        url: "https://evm-rpc.teleport.network",
-      },
-    ],
-    substrateChain: null,
-    balancesConfig: [
-      {
-        moduleType: "evm-native",
-        moduleConfig: {
-          symbol: "TELE",
-          decimals: 18,
-          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/unknown.svg",
-        },
-      },
-    ],
-    balancesMetadata: [],
-    isDefault: false,
-  },
-  {
     id: "40",
     isTestnet: false,
-    sortIndex: 597,
+    sortIndex: 584,
     name: "Telos EVM Mainnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -107404,7 +107676,7 @@ export const evmNetworks = [
   {
     id: "1559",
     isTestnet: false,
-    sortIndex: 598,
+    sortIndex: 585,
     name: "Tenet",
     themeColor: "#ffffff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/tenet.svg",
@@ -107450,38 +107722,9 @@ export const evmNetworks = [
     isDefault: false,
   },
   {
-    id: "1856",
-    isTestnet: false,
-    sortIndex: 600,
-    name: "Teslafunds",
-    themeColor: "#505050",
-    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
-    nativeToken: null,
-    tokens: [],
-    explorerUrl: null,
-    rpcs: [
-      {
-        url: "https://tsfapi.europool.me",
-      },
-    ],
-    substrateChain: null,
-    balancesConfig: [
-      {
-        moduleType: "evm-native",
-        moduleConfig: {
-          symbol: "TSF",
-          decimals: 18,
-          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/unknown.svg",
-        },
-      },
-    ],
-    balancesMetadata: [],
-    isDefault: false,
-  },
-  {
     id: "7",
     isTestnet: false,
-    sortIndex: 601,
+    sortIndex: 588,
     name: "ThaiChain",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -107511,38 +107754,9 @@ export const evmNetworks = [
     isDefault: false,
   },
   {
-    id: "17",
-    isTestnet: false,
-    sortIndex: 602,
-    name: "ThaiChain 2.0 ThaiFi",
-    themeColor: "#505050",
-    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
-    nativeToken: null,
-    tokens: [],
-    explorerUrl: null,
-    rpcs: [
-      {
-        url: "https://rpc.thaifi.com",
-      },
-    ],
-    substrateChain: null,
-    balancesConfig: [
-      {
-        moduleType: "evm-native",
-        moduleConfig: {
-          symbol: "TFI",
-          decimals: 18,
-          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/unknown.svg",
-        },
-      },
-    ],
-    balancesMetadata: [],
-    isDefault: false,
-  },
-  {
     id: "7668",
     isTestnet: false,
-    sortIndex: 604,
+    sortIndex: 591,
     name: "The Root Network - Mainnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -107571,7 +107785,7 @@ export const evmNetworks = [
   {
     id: "361",
     isTestnet: false,
-    sortIndex: 605,
+    sortIndex: 592,
     name: "Theta Mainnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -107662,38 +107876,9 @@ export const evmNetworks = [
     isDefault: false,
   },
   {
-    id: "70000",
-    isTestnet: false,
-    sortIndex: 606,
-    name: "Thinkium Mainnet Chain 0",
-    themeColor: "#505050",
-    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
-    nativeToken: null,
-    tokens: [],
-    explorerUrl: "https://chain0.thinkiumscan.net",
-    rpcs: [
-      {
-        url: "https://proxy.thinkiumrpc.net/",
-      },
-    ],
-    substrateChain: null,
-    balancesConfig: [
-      {
-        moduleType: "evm-native",
-        moduleConfig: {
-          symbol: "TKM",
-          decimals: 18,
-          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/unknown.svg",
-        },
-      },
-    ],
-    balancesMetadata: [],
-    isDefault: false,
-  },
-  {
     id: "70001",
     isTestnet: false,
-    sortIndex: 607,
+    sortIndex: 594,
     name: "Thinkium Mainnet Chain 1",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -107722,7 +107907,7 @@ export const evmNetworks = [
   {
     id: "70103",
     isTestnet: false,
-    sortIndex: 608,
+    sortIndex: 595,
     name: "Thinkium Mainnet Chain 103",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -107751,7 +107936,7 @@ export const evmNetworks = [
   {
     id: "70002",
     isTestnet: false,
-    sortIndex: 609,
+    sortIndex: 596,
     name: "Thinkium Mainnet Chain 2",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -107780,7 +107965,7 @@ export const evmNetworks = [
   {
     id: "108",
     isTestnet: false,
-    sortIndex: 610,
+    sortIndex: 597,
     name: "ThunderCore Mainnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -107887,7 +108072,7 @@ export const evmNetworks = [
   {
     id: "55004",
     isTestnet: false,
-    sortIndex: 611,
+    sortIndex: 598,
     name: "Titan",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -107916,7 +108101,7 @@ export const evmNetworks = [
   {
     id: "5177",
     isTestnet: false,
-    sortIndex: 612,
+    sortIndex: 599,
     name: "TLChain Network Mainnet",
     themeColor: "#17a29e",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/tlc.webp",
@@ -107943,38 +108128,9 @@ export const evmNetworks = [
     isDefault: false,
   },
   {
-    id: "8654",
-    isTestnet: false,
-    sortIndex: 613,
-    name: "Toki Network",
-    themeColor: "#f9f5ef",
-    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/toki.svg",
-    nativeToken: null,
-    tokens: [],
-    explorerUrl: null,
-    rpcs: [
-      {
-        url: "https://mainnet.buildwithtoki.com/v0/rpc",
-      },
-    ],
-    substrateChain: null,
-    balancesConfig: [
-      {
-        moduleType: "evm-native",
-        moduleConfig: {
-          symbol: "TOKI",
-          decimals: 18,
-          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/unknown.svg",
-        },
-      },
-    ],
-    balancesMetadata: [],
-    isDefault: false,
-  },
-  {
     id: "6969",
     isTestnet: false,
-    sortIndex: 614,
+    sortIndex: 601,
     name: "Tomb Chain Mainnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -108003,7 +108159,7 @@ export const evmNetworks = [
   {
     id: "88",
     isTestnet: false,
-    sortIndex: 615,
+    sortIndex: 602,
     name: "TomoChain",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -108079,6 +108235,14 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/serum.webp",
             },
             {
+              symbol: "CUSD",
+              coingeckoId: "stably-cusd",
+              contractAddress: "0xb3008e7156ae2312b49b5200c3e1c3e80e529feb",
+              decimals: 6,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/stably-cusd.webp",
+            },
+            {
               symbol: "TAB",
               coingeckoId: "tabank",
               contractAddress: "0x8103bb77ed2035b5da9a3a65d9c313cb6ee41dbd",
@@ -108101,6 +108265,14 @@ export const evmNetworks = [
               decimals: 6,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/usd-coin.webp",
+            },
+            {
+              symbol: "USDV",
+              coingeckoId: "verified-usd-foundation-usdv",
+              contractAddress: "0x323665443cef804a3b5206103304bd4872ea4253",
+              decimals: 6,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/verified-usd-foundation-usdv.webp",
             },
             {
               symbol: "ETH",
@@ -108142,38 +108314,9 @@ export const evmNetworks = [
     isDefault: false,
   },
   {
-    id: "8723",
-    isTestnet: false,
-    sortIndex: 616,
-    name: "TOOL Global Mainnet",
-    themeColor: "#505050",
-    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
-    nativeToken: null,
-    tokens: [],
-    explorerUrl: "https://www.olo.network",
-    rpcs: [
-      {
-        url: "https://mainnet-web3.wolot.io",
-      },
-    ],
-    substrateChain: null,
-    balancesConfig: [
-      {
-        moduleType: "evm-native",
-        moduleConfig: {
-          symbol: "OLO",
-          decimals: 18,
-          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/unknown.svg",
-        },
-      },
-    ],
-    balancesMetadata: [],
-    isDefault: false,
-  },
-  {
     id: "980",
     isTestnet: false,
-    sortIndex: 617,
+    sortIndex: 604,
     name: "TOP Mainnet EVM",
     themeColor: "#f9d02c",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/top.webp",
@@ -108202,7 +108345,7 @@ export const evmNetworks = [
   {
     id: "8192",
     isTestnet: false,
-    sortIndex: 618,
+    sortIndex: 605,
     name: "Torus Mainnet",
     themeColor: "#4c3b5c",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/torus.webp",
@@ -108231,7 +108374,7 @@ export const evmNetworks = [
   {
     id: "5002",
     isTestnet: false,
-    sortIndex: 619,
+    sortIndex: 606,
     name: "Treasurenet Mainnet Alpha",
     themeColor: "#215bfb",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/treasurenet.webp",
@@ -108269,7 +108412,7 @@ export const evmNetworks = [
   {
     id: "6066",
     isTestnet: false,
-    sortIndex: 620,
+    sortIndex: 607,
     name: "Tres Mainnet",
     themeColor: "#d3b16d",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/tresleches.webp",
@@ -108302,7 +108445,7 @@ export const evmNetworks = [
   {
     id: "39",
     isTestnet: false,
-    sortIndex: 622,
+    sortIndex: 610,
     name: "U2U Solaris Mainnet",
     themeColor: "#fcffff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/u2u.webp",
@@ -108331,7 +108474,7 @@ export const evmNetworks = [
   {
     id: "99999",
     isTestnet: false,
-    sortIndex: 623,
+    sortIndex: 611,
     name: "UB Smart Chain",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -108360,7 +108503,7 @@ export const evmNetworks = [
   {
     id: "8",
     isTestnet: false,
-    sortIndex: 624,
+    sortIndex: 612,
     name: "Ubiq",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -108391,9 +108534,38 @@ export const evmNetworks = [
     isDefault: false,
   },
   {
+    id: "473861",
+    isTestnet: false,
+    sortIndex: 613,
+    name: "Ultra Pro Mainnet",
+    themeColor: "#ffcc00",
+    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/ultrapro.webp",
+    nativeToken: null,
+    tokens: [],
+    explorerUrl: "https://ultraproscan.io",
+    rpcs: [
+      {
+        url: "https://mainnet-rpc.ultraproscan.io",
+      },
+    ],
+    substrateChain: null,
+    balancesConfig: [
+      {
+        moduleType: "evm-native",
+        moduleConfig: {
+          symbol: "UPRO",
+          decimals: 18,
+          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/unknown.svg",
+        },
+      },
+    ],
+    balancesMetadata: [],
+    isDefault: false,
+  },
+  {
     id: "1231",
     isTestnet: false,
-    sortIndex: 625,
+    sortIndex: 614,
     name: "Ultron Mainnet",
     themeColor: "#ffffff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/ultron.webp",
@@ -108423,7 +108595,7 @@ export const evmNetworks = [
   {
     id: "8880",
     isTestnet: false,
-    sortIndex: 627,
+    sortIndex: 616,
     name: "Unique",
     themeColor: "#00bfff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/unique.svg",
@@ -108462,7 +108634,7 @@ export const evmNetworks = [
   {
     id: "117",
     isTestnet: false,
-    sortIndex: 628,
+    sortIndex: 617,
     name: "Uptick Mainnet",
     themeColor: "#fbf7ff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/uptick.webp",
@@ -108489,155 +108661,9 @@ export const evmNetworks = [
     isDefault: false,
   },
   {
-    id: "6119",
-    isTestnet: false,
-    sortIndex: 629,
-    name: "UPTN",
-    themeColor: "#6046ff",
-    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/uptn.webp",
-    nativeToken: null,
-    tokens: [],
-    explorerUrl: "https://explorer.uptn.io",
-    rpcs: [
-      {
-        url: "https://node-api.uptn.io/v1/ext/rpc",
-      },
-    ],
-    substrateChain: null,
-    balancesConfig: [
-      {
-        moduleType: "evm-native",
-        moduleConfig: {
-          symbol: "UPTN",
-          decimals: 18,
-          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/unknown.svg",
-        },
-      },
-    ],
-    balancesMetadata: [],
-    isDefault: false,
-  },
-  {
-    id: "5315",
-    isTestnet: false,
-    sortIndex: 630,
-    name: "Uzmi Network Mainnet",
-    themeColor: "#505050",
-    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
-    nativeToken: null,
-    tokens: [],
-    explorerUrl: null,
-    rpcs: [
-      {
-        url: "https://network.uzmigames.com.br/",
-      },
-    ],
-    substrateChain: null,
-    balancesConfig: [
-      {
-        moduleType: "evm-native",
-        moduleConfig: {
-          symbol: "UZMI",
-          decimals: 18,
-          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/unknown.svg",
-        },
-      },
-    ],
-    balancesMetadata: [],
-    isDefault: false,
-  },
-  {
-    id: "38",
-    isTestnet: false,
-    sortIndex: 631,
-    name: "Valorbit",
-    themeColor: "#505050",
-    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
-    nativeToken: null,
-    tokens: [],
-    explorerUrl: null,
-    rpcs: [
-      {
-        url: "https://rpc.valorbit.com/v2",
-      },
-    ],
-    substrateChain: null,
-    balancesConfig: [
-      {
-        moduleType: "evm-native",
-        moduleConfig: {
-          symbol: "VAL",
-          decimals: 18,
-          coingeckoId: "xpla",
-          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/xpla.webp",
-        },
-      },
-    ],
-    balancesMetadata: [],
-    isDefault: false,
-  },
-  {
-    id: "2223",
-    isTestnet: false,
-    sortIndex: 633,
-    name: "VChain Mainnet",
-    themeColor: "#505050",
-    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
-    nativeToken: null,
-    tokens: [],
-    explorerUrl: "https://scan.vcex.xyz",
-    rpcs: [
-      {
-        url: "https://bc.vcex.xyz",
-      },
-    ],
-    substrateChain: null,
-    balancesConfig: [
-      {
-        moduleType: "evm-native",
-        moduleConfig: {
-          symbol: "VNDT",
-          decimals: 18,
-          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/unknown.svg",
-        },
-      },
-    ],
-    balancesMetadata: [],
-    isDefault: false,
-  },
-  {
-    id: "555",
-    isTestnet: false,
-    sortIndex: 634,
-    name: "Vela1 Chain Mainnet",
-    themeColor: "#505050",
-    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
-    nativeToken: null,
-    tokens: [],
-    explorerUrl: "https://exp.velaverse.io",
-    rpcs: [
-      {
-        url: "https://rpc.velaverse.io",
-      },
-    ],
-    substrateChain: null,
-    balancesConfig: [
-      {
-        moduleType: "evm-native",
-        moduleConfig: {
-          symbol: "CLASS",
-          decimals: 18,
-          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/unknown.svg",
-        },
-      },
-    ],
-    balancesMetadata: [],
-    isDefault: false,
-  },
-  {
     id: "106",
     isTestnet: false,
-    sortIndex: 635,
+    sortIndex: 623,
     name: "Velas EVM Mainnet",
     themeColor: "#0037c2",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/velas.webp",
@@ -108813,7 +108839,7 @@ export const evmNetworks = [
   {
     id: "4919",
     isTestnet: false,
-    sortIndex: 636,
+    sortIndex: 624,
     name: "Venidium Mainnet",
     themeColor: "#ffffff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/venidium.webp",
@@ -108842,7 +108868,7 @@ export const evmNetworks = [
   {
     id: "207",
     isTestnet: false,
-    sortIndex: 637,
+    sortIndex: 625,
     name: "VinuChain Network",
     themeColor: "#ffffff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/vitainu.webp",
@@ -108871,7 +108897,7 @@ export const evmNetworks = [
   {
     id: "888888",
     isTestnet: false,
-    sortIndex: 638,
+    sortIndex: 626,
     name: "Vision - Mainnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -108901,7 +108927,7 @@ export const evmNetworks = [
   {
     id: "3102",
     isTestnet: false,
-    sortIndex: 639,
+    sortIndex: 627,
     name: "Vulture EVM Beta",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -108930,7 +108956,7 @@ export const evmNetworks = [
   {
     id: "8889",
     isTestnet: false,
-    sortIndex: 640,
+    sortIndex: 628,
     name: "Vyvo Smart Chain",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -108960,7 +108986,7 @@ export const evmNetworks = [
   {
     id: "888",
     isTestnet: false,
-    sortIndex: 641,
+    sortIndex: 629,
     name: "Wanchain",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -108988,38 +109014,9 @@ export const evmNetworks = [
     isDefault: false,
   },
   {
-    id: "105",
-    isTestnet: false,
-    sortIndex: 643,
-    name: "Web3Games Devnet",
-    themeColor: "#ffffff",
-    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/web3games.webp",
-    nativeToken: null,
-    tokens: [],
-    explorerUrl: "https://explorer-devnet.web3games.org",
-    rpcs: [
-      {
-        url: "https://devnet.web3games.org/evm",
-      },
-    ],
-    substrateChain: null,
-    balancesConfig: [
-      {
-        moduleType: "evm-native",
-        moduleConfig: {
-          symbol: "W3G",
-          decimals: 18,
-          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/unknown.svg",
-        },
-      },
-    ],
-    balancesMetadata: [],
-    isDefault: false,
-  },
-  {
     id: "3334",
     isTestnet: false,
-    sortIndex: 644,
+    sortIndex: 631,
     name: "Web3Q Galileo",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -109046,38 +109043,9 @@ export const evmNetworks = [
     isDefault: false,
   },
   {
-    id: "333",
-    isTestnet: false,
-    sortIndex: 645,
-    name: "Web3Q Mainnet",
-    themeColor: "#505050",
-    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
-    nativeToken: null,
-    tokens: [],
-    explorerUrl: "https://explorer.mainnet.web3q.io",
-    rpcs: [
-      {
-        url: "https://mainnet.web3q.io:8545",
-      },
-    ],
-    substrateChain: null,
-    balancesConfig: [
-      {
-        moduleType: "evm-native",
-        moduleConfig: {
-          symbol: "W3Q",
-          decimals: 18,
-          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/unknown.svg",
-        },
-      },
-    ],
-    balancesMetadata: [],
-    isDefault: false,
-  },
-  {
     id: "5869",
     isTestnet: false,
-    sortIndex: 646,
+    sortIndex: 633,
     name: "Wegochain Rubidium Mainnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -109107,7 +109075,7 @@ export const evmNetworks = [
   {
     id: "1111",
     isTestnet: false,
-    sortIndex: 647,
+    sortIndex: 634,
     name: "WEMIX3.0 Mainnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -109137,7 +109105,7 @@ export const evmNetworks = [
   {
     id: "1875",
     isTestnet: false,
-    sortIndex: 648,
+    sortIndex: 635,
     name: "WhiteBIT Network",
     themeColor: "#efc25d",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/whitebit.webp",
@@ -109167,7 +109135,7 @@ export const evmNetworks = [
   {
     id: "139",
     isTestnet: false,
-    sortIndex: 649,
+    sortIndex: 636,
     name: "WoopChain Mainnet",
     themeColor: "#9319ab",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/woopchain.webp",
@@ -109194,38 +109162,9 @@ export const evmNetworks = [
     isDefault: false,
   },
   {
-    id: "1202",
-    isTestnet: false,
-    sortIndex: 650,
-    name: "World Trade Technical Chain Mainnet",
-    themeColor: "#505050",
-    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
-    nativeToken: null,
-    tokens: [],
-    explorerUrl: "https://explorer.cadaut.com",
-    rpcs: [
-      {
-        url: "https://rpc.cadaut.com",
-      },
-    ],
-    substrateChain: null,
-    balancesConfig: [
-      {
-        moduleType: "evm-native",
-        moduleConfig: {
-          symbol: "WTT",
-          decimals: 18,
-          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/unknown.svg",
-        },
-      },
-    ],
-    balancesMetadata: [],
-    isDefault: false,
-  },
-  {
     id: "103",
     isTestnet: false,
-    sortIndex: 651,
+    sortIndex: 638,
     name: "Worldland Mainnet",
     themeColor: "#e2312b",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/worldland.webp",
@@ -109242,7 +109181,7 @@ export const evmNetworks = [
       {
         moduleType: "evm-native",
         moduleConfig: {
-          symbol: "WL",
+          symbol: "WLC",
           decimals: 18,
           logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/unknown.svg",
         },
@@ -109252,38 +109191,9 @@ export const evmNetworks = [
     isDefault: false,
   },
   {
-    id: "4281033",
-    isTestnet: false,
-    sortIndex: 652,
-    name: "Worlds Caldera",
-    themeColor: "#ffffff",
-    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/ethereum.webp",
-    nativeToken: null,
-    tokens: [],
-    explorerUrl: null,
-    rpcs: [
-      {
-        url: "https://worlds-test.calderachain.xyz/http",
-      },
-    ],
-    substrateChain: null,
-    balancesConfig: [
-      {
-        moduleType: "evm-native",
-        moduleConfig: {
-          symbol: "ETH",
-          decimals: 18,
-          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/eth.svg",
-        },
-      },
-    ],
-    balancesMetadata: [],
-    isDefault: false,
-  },
-  {
     id: "202212",
     isTestnet: false,
-    sortIndex: 653,
+    sortIndex: 640,
     name: "X1 Devnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -109312,7 +109222,7 @@ export const evmNetworks = [
   {
     id: "4003",
     isTestnet: false,
-    sortIndex: 654,
+    sortIndex: 641,
     name: "X1 Fastnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -109341,7 +109251,7 @@ export const evmNetworks = [
   {
     id: "8888",
     isTestnet: false,
-    sortIndex: 655,
+    sortIndex: 642,
     name: "XANAChain",
     themeColor: "#fe27ff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/xeta.webp",
@@ -109371,7 +109281,7 @@ export const evmNetworks = [
   {
     id: "9322252",
     isTestnet: false,
-    sortIndex: 656,
+    sortIndex: 643,
     name: "XCAP",
     themeColor: "#7c8393",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/xcap.webp",
@@ -109400,7 +109310,7 @@ export const evmNetworks = [
   {
     id: "50",
     isTestnet: false,
-    sortIndex: 657,
+    sortIndex: 644,
     name: "XDC Network",
     themeColor: "#b7b7b5",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/xdc.webp",
@@ -109439,7 +109349,7 @@ export const evmNetworks = [
   {
     id: "1313500",
     isTestnet: false,
-    sortIndex: 658,
+    sortIndex: 645,
     name: "Xerom",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -109468,7 +109378,7 @@ export const evmNetworks = [
   {
     id: "2415",
     isTestnet: false,
-    sortIndex: 659,
+    sortIndex: 646,
     name: "XODEX",
     themeColor: "#01eba9",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/xodex.webp",
@@ -109501,7 +109411,7 @@ export const evmNetworks = [
   {
     id: "37",
     isTestnet: false,
-    sortIndex: 660,
+    sortIndex: 647,
     name: "Xpla Mainnet",
     themeColor: "#fdffff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/xpla.webp",
@@ -109531,7 +109441,7 @@ export const evmNetworks = [
   {
     id: "927",
     isTestnet: false,
-    sortIndex: 661,
+    sortIndex: 648,
     name: "Yidark Chain Mainnet",
     themeColor: "#42ec8e",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/ydk.webp",
@@ -109560,7 +109470,7 @@ export const evmNetworks = [
   {
     id: "50005",
     isTestnet: false,
-    sortIndex: 662,
+    sortIndex: 649,
     name: "Yooldo Verse Mainnet",
     themeColor: "#838b9d",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/yooldo_verse.webp",
@@ -109589,7 +109499,7 @@ export const evmNetworks = [
   {
     id: "3999",
     isTestnet: false,
-    sortIndex: 663,
+    sortIndex: 650,
     name: "YuanChain Mainnet",
     themeColor: "#579df2",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/ycc.webp",
@@ -109617,96 +109527,9 @@ export const evmNetworks = [
     isDefault: false,
   },
   {
-    id: "1369",
-    isTestnet: false,
-    sortIndex: 664,
-    name: "Zafirium Mainnet",
-    themeColor: "#538f44",
-    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/zafirium.webp",
-    nativeToken: null,
-    tokens: [],
-    explorerUrl: "https://explorer.zakumi.io",
-    rpcs: [
-      {
-        url: "https://mainnet.zakumi.io",
-      },
-    ],
-    substrateChain: null,
-    balancesConfig: [
-      {
-        moduleType: "evm-native",
-        moduleConfig: {
-          symbol: "ZAFIC",
-          decimals: 18,
-          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/unknown.svg",
-        },
-      },
-    ],
-    balancesMetadata: [],
-    isDefault: false,
-  },
-  {
-    id: "427",
-    isTestnet: false,
-    sortIndex: 665,
-    name: "Zeeth Chain",
-    themeColor: "#505050",
-    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
-    nativeToken: null,
-    tokens: [],
-    explorerUrl: "https://explorer.zeeth.io",
-    rpcs: [
-      {
-        url: "https://rpc.zeeth.io",
-      },
-    ],
-    substrateChain: null,
-    balancesConfig: [
-      {
-        moduleType: "evm-native",
-        moduleConfig: {
-          symbol: "ZTH",
-          decimals: 18,
-          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/unknown.svg",
-        },
-      },
-    ],
-    balancesMetadata: [],
-    isDefault: false,
-  },
-  {
-    id: "859",
-    isTestnet: false,
-    sortIndex: 666,
-    name: "Zeeth Chain Dev",
-    themeColor: "#505050",
-    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
-    nativeToken: null,
-    tokens: [],
-    explorerUrl: "https://explorer.dev.zeeth.io",
-    rpcs: [
-      {
-        url: "https://rpc.dev.zeeth.io",
-      },
-    ],
-    substrateChain: null,
-    balancesConfig: [
-      {
-        moduleType: "evm-native",
-        moduleConfig: {
-          symbol: "ZTH",
-          decimals: 18,
-          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/unknown.svg",
-        },
-      },
-    ],
-    balancesMetadata: [],
-    isDefault: false,
-  },
-  {
     id: "79",
     isTestnet: false,
-    sortIndex: 668,
+    sortIndex: 654,
     name: "Zenith Mainnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -109752,38 +109575,9 @@ export const evmNetworks = [
     isDefault: false,
   },
   {
-    id: "7000",
-    isTestnet: false,
-    sortIndex: 669,
-    name: "ZetaChain Mainnet",
-    themeColor: "#005740",
-    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/zetachain.webp",
-    nativeToken: null,
-    tokens: [],
-    explorerUrl: "https://explorer.mainnet.zetachain.com",
-    rpcs: [
-      {
-        url: "https://api.mainnet.zetachain.com/evm",
-      },
-    ],
-    substrateChain: null,
-    balancesConfig: [
-      {
-        moduleType: "evm-native",
-        moduleConfig: {
-          symbol: "ZETA",
-          decimals: 18,
-          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/unknown.svg",
-        },
-      },
-    ],
-    balancesMetadata: [],
-    isDefault: false,
-  },
-  {
     id: "32769",
     isTestnet: false,
-    sortIndex: 670,
+    sortIndex: 656,
     name: "Zilliqa EVM",
     themeColor: "#ffffff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/zilliqa.webp",
@@ -109811,21 +109605,18 @@ export const evmNetworks = [
     isDefault: false,
   },
   {
-    id: "1261120",
+    id: "42766",
     isTestnet: false,
-    sortIndex: 671,
-    name: "zKatana",
-    themeColor: "#0be3ff",
-    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/astarzk.webp",
+    sortIndex: 657,
+    name: "ZKFair Mainnet",
+    themeColor: "#ffffff",
+    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/zkfair.webp",
     nativeToken: null,
     tokens: [],
-    explorerUrl: "https://zkatana.blockscout.com",
+    explorerUrl: "https://scan.zkfair.io",
     rpcs: [
       {
-        url: "https://rpc.zkatana.gelato.digital",
-      },
-      {
-        url: "https://rpc.startale.com/zkatana",
+        url: "https://rpc.zkfair.io",
       },
     ],
     substrateChain: null,
@@ -109833,9 +109624,9 @@ export const evmNetworks = [
       {
         moduleType: "evm-native",
         moduleConfig: {
-          symbol: "ETH",
+          symbol: "USDC",
           decimals: 18,
-          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/eth.svg",
+          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/unknown.svg",
         },
       },
     ],
@@ -109845,7 +109636,7 @@ export const evmNetworks = [
   {
     id: "324",
     isTestnet: false,
-    sortIndex: 672,
+    sortIndex: 658,
     name: "zkSync Mainnet",
     themeColor: "#ffffff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/zksync-era.svg",
@@ -110039,6 +109830,14 @@ export const evmNetworks = [
               decimals: 18,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/impermax-2.webp",
+            },
+            {
+              symbol: "ITP",
+              coingeckoId: "interport-token",
+              contractAddress: "0xd03465338226ea0178337f4abb16fdd6df529f57",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/interport-token.webp",
             },
             {
               symbol: "iZi",
@@ -110281,6 +110080,14 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/tiusd.webp",
             },
             {
+              symbol: "TFT",
+              coingeckoId: "touchfan",
+              contractAddress: "0x14acccd04393f26ba155e5402aa6fddbb8e2254a",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/touchfan.webp",
+            },
+            {
               symbol: "unkMav",
               coingeckoId: "unlock-maverick",
               contractAddress: "0x81fe5d73a48336129888d71bf164209cf646540f",
@@ -110377,6 +110184,22 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/wrapped-bitcoin.webp",
             },
             {
+              symbol: "MEOW",
+              coingeckoId: "zeek-coin",
+              contractAddress: "0x79db8c67d0c33203da4efb58f7d325e1e0d4d692",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/zeek-coin.webp",
+            },
+            {
+              symbol: "ZPET",
+              coingeckoId: "zino-pet",
+              contractAddress: "0x0c6eaaab86e8374a91e3f42c726b6fd1abacb54c",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/zino-pet.webp",
+            },
+            {
               symbol: "ZAT",
               coingeckoId: "zkapes-token",
               contractAddress: "0x47ef4a5641992a72cfd57b9406c9d9cefee8e0c4",
@@ -110399,6 +110222,22 @@ export const evmNetworks = [
               decimals: 18,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/zkdoge.webp",
+            },
+            {
+              symbol: "ZKE",
+              coingeckoId: "zkera-finance",
+              contractAddress: "0x7b3e1236c39ddd2e61cf6da6ac6d11193238ccb0",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/zkera-finance.webp",
+            },
+            {
+              symbol: "ZKGROK",
+              coingeckoId: "zkgrok",
+              contractAddress: "0x75c568a970e54a075b2a5475264cfcff672d2b89",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/zkgrok.webp",
             },
             {
               symbol: "$ZKINU",
@@ -110465,6 +110304,14 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/zksync-id.webp",
             },
             {
+              symbol: "ZORRO",
+              coingeckoId: "zorro",
+              contractAddress: "0x244c238325fc1bdf6eded726ee1b47d55895d944",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/zorro.webp",
+            },
+            {
               symbol: "ZYN",
               coingeckoId: "zynergy",
               contractAddress: "0x0231b3de40b6b3bdd28dcef037f1b7a3fcf5a95a",
@@ -110482,7 +110329,7 @@ export const evmNetworks = [
   {
     id: "7777777",
     isTestnet: false,
-    sortIndex: 673,
+    sortIndex: 659,
     name: "Zora",
     themeColor: "#ceb3ea",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/zora.webp",
@@ -110511,7 +110358,7 @@ export const evmNetworks = [
   {
     id: "55",
     isTestnet: false,
-    sortIndex: 674,
+    sortIndex: 660,
     name: "Zyx Mainnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -110526,9 +110373,6 @@ export const evmNetworks = [
         url: "https://rpc-2.zyx.network/",
       },
       {
-        url: "https://rpc-3.zyx.network/",
-      },
-      {
         url: "https://rpc-4.zyx.network/",
       },
       {
@@ -110536,6 +110380,9 @@ export const evmNetworks = [
       },
       {
         url: "https://rpc-6.zyx.network/",
+      },
+      {
+        url: "https://rpc-3.zyx.network/",
       },
     ],
     substrateChain: null,
@@ -110556,7 +110403,7 @@ export const evmNetworks = [
   {
     id: "997",
     isTestnet: true,
-    sortIndex: 677,
+    sortIndex: 663,
     name: "5ireChain Thunder",
     themeColor: "#010b3a",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/5ireChain.svg",
@@ -110585,7 +110432,7 @@ export const evmNetworks = [
   {
     id: "597",
     isTestnet: true,
-    sortIndex: 678,
+    sortIndex: 664,
     name: "Acala Network Testnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -110614,7 +110461,7 @@ export const evmNetworks = [
   {
     id: "7575",
     isTestnet: true,
-    sortIndex: 680,
+    sortIndex: 666,
     name: "ADIL Testnet",
     themeColor: "#ffcc00",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/adil.webp",
@@ -110641,38 +110488,9 @@ export const evmNetworks = [
     isDefault: false,
   },
   {
-    id: "788",
-    isTestnet: true,
-    sortIndex: 681,
-    name: "Aerochain Testnet",
-    themeColor: "#505050",
-    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
-    nativeToken: null,
-    tokens: [],
-    explorerUrl: "https://testnet.aeroscan.id",
-    rpcs: [
-      {
-        url: "https://testnet-rpc.aerochain.id/",
-      },
-    ],
-    substrateChain: null,
-    balancesConfig: [
-      {
-        moduleType: "evm-native",
-        moduleConfig: {
-          symbol: "TAero",
-          decimals: 18,
-          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/unknown.svg",
-        },
-      },
-    ],
-    balancesMetadata: [],
-    isDefault: false,
-  },
-  {
     id: "1320",
     isTestnet: true,
-    sortIndex: 682,
+    sortIndex: 668,
     name: "AIA Testnet",
     themeColor: "#2261e6",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/aia.webp",
@@ -110701,7 +110519,7 @@ export const evmNetworks = [
   {
     id: "4102",
     isTestnet: true,
-    sortIndex: 683,
+    sortIndex: 669,
     name: "AIOZ Network Testnet",
     themeColor: "#27201e",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/aioz.webp",
@@ -110731,7 +110549,7 @@ export const evmNetworks = [
   {
     id: "22040",
     isTestnet: true,
-    sortIndex: 684,
+    sortIndex: 670,
     name: "AirDAO Testnet",
     themeColor: "#ffffff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/airdao.webp",
@@ -110758,38 +110576,9 @@ export const evmNetworks = [
     isDefault: false,
   },
   {
-    id: "201030",
-    isTestnet: true,
-    sortIndex: 686,
-    name: "Alaya Dev Testnet",
-    themeColor: "#84699d",
-    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/alaya.webp",
-    nativeToken: null,
-    tokens: [],
-    explorerUrl: "https://devnetscan.alaya.network",
-    rpcs: [
-      {
-        url: "https://devnetopenapi.alaya.network/rpc",
-      },
-    ],
-    substrateChain: null,
-    balancesConfig: [
-      {
-        moduleType: "evm-native",
-        moduleConfig: {
-          symbol: "atp",
-          decimals: 18,
-          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/unknown.svg",
-        },
-      },
-    ],
-    balancesMetadata: [],
-    isDefault: false,
-  },
-  {
     id: "420692",
     isTestnet: true,
-    sortIndex: 688,
+    sortIndex: 674,
     name: "Alterium L2 Testnet",
     themeColor: "#08e0e2",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/alterium.webp",
@@ -110818,7 +110607,7 @@ export const evmNetworks = [
   {
     id: "9997",
     isTestnet: true,
-    sortIndex: 689,
+    sortIndex: 675,
     name: "AltLayer Testnet",
     themeColor: "#6767ab",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/altlayer.webp",
@@ -110847,7 +110636,7 @@ export const evmNetworks = [
   {
     id: "135",
     isTestnet: true,
-    sortIndex: 690,
+    sortIndex: 676,
     name: "Alyx Chain Testnet",
     themeColor: "#70abf7",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/alyx.webp",
@@ -110876,7 +110665,7 @@ export const evmNetworks = [
   {
     id: "78430",
     isTestnet: true,
-    sortIndex: 691,
+    sortIndex: 677,
     name: "Amplify Subnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -110905,7 +110694,7 @@ export const evmNetworks = [
   {
     id: "1138",
     isTestnet: true,
-    sortIndex: 693,
+    sortIndex: 679,
     name: "AmStar Testnet",
     themeColor: "#23bfca",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/amstar.webp",
@@ -110934,7 +110723,7 @@ export const evmNetworks = [
   {
     id: "2863311531",
     isTestnet: true,
-    sortIndex: 694,
+    sortIndex: 680,
     name: "Ancient8 Testnet",
     themeColor: "#66cc33",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/ancient8.webp",
@@ -110963,7 +110752,7 @@ export const evmNetworks = [
   {
     id: "2202",
     isTestnet: true,
-    sortIndex: 695,
+    sortIndex: 681,
     name: "Antofy Mainnet",
     themeColor: "#875795",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/antofy.webp",
@@ -110992,7 +110781,7 @@ export const evmNetworks = [
   {
     id: "23006",
     isTestnet: true,
-    sortIndex: 696,
+    sortIndex: 682,
     name: "Antofy Testnet",
     themeColor: "#875795",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/antofy.webp",
@@ -111019,38 +110808,9 @@ export const evmNetworks = [
     isDefault: false,
   },
   {
-    id: "1701",
-    isTestnet: true,
-    sortIndex: 697,
-    name: "Anytype EVM Chain",
-    themeColor: "#ffffff",
-    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/any.webp",
-    nativeToken: null,
-    tokens: [],
-    explorerUrl: "https://explorer.anytype.io",
-    rpcs: [
-      {
-        url: "https://geth.anytype.io",
-      },
-    ],
-    substrateChain: null,
-    balancesConfig: [
-      {
-        moduleType: "evm-native",
-        moduleConfig: {
-          symbol: "ANY",
-          decimals: 18,
-          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/unknown.svg",
-        },
-      },
-    ],
-    balancesMetadata: [],
-    isDefault: false,
-  },
-  {
     id: "61717561",
     isTestnet: true,
-    sortIndex: 698,
+    sortIndex: 684,
     name: "Aquachain",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -111081,38 +110841,9 @@ export const evmNetworks = [
     isDefault: false,
   },
   {
-    id: "421611",
-    isTestnet: true,
-    sortIndex: 699,
-    name: "Arbitrum Rinkeby",
-    themeColor: "#505050",
-    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
-    nativeToken: null,
-    tokens: [],
-    explorerUrl: "https://testnet.arbiscan.io",
-    rpcs: [
-      {
-        url: "https://rinkeby.arbitrum.io/rpc",
-      },
-    ],
-    substrateChain: null,
-    balancesConfig: [
-      {
-        moduleType: "evm-native",
-        moduleConfig: {
-          symbol: "ETH",
-          decimals: 18,
-          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/eth.svg",
-        },
-      },
-    ],
-    balancesMetadata: [],
-    isDefault: false,
-  },
-  {
     id: "1244",
     isTestnet: true,
-    sortIndex: 700,
+    sortIndex: 686,
     name: "ARC Testnet",
     themeColor: "#fde3a0",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/arc.webp",
@@ -111141,7 +110872,7 @@ export const evmNetworks = [
   {
     id: "118",
     isTestnet: true,
-    sortIndex: 701,
+    sortIndex: 687,
     name: "Arcology Testnet",
     themeColor: "#ffffff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/acolicon.webp",
@@ -111170,7 +110901,7 @@ export const evmNetworks = [
   {
     id: "7895",
     isTestnet: true,
-    sortIndex: 702,
+    sortIndex: 688,
     name: "ARDENIUM Athena",
     themeColor: "#1f1969",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/ard.webp",
@@ -111199,7 +110930,7 @@ export const evmNetworks = [
   {
     id: "462",
     isTestnet: true,
-    sortIndex: 703,
+    sortIndex: 689,
     name: "Areon Network Testnet",
     themeColor: "#ffffff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/areon.webp",
@@ -111209,6 +110940,18 @@ export const evmNetworks = [
     rpcs: [
       {
         url: "https://testnet-rpc.areon.network",
+      },
+      {
+        url: "https://testnet-rpc2.areon.network",
+      },
+      {
+        url: "https://testnet-rpc3.areon.network",
+      },
+      {
+        url: "https://testnet-rpc4.areon.network",
+      },
+      {
+        url: "https://testnet-rpc5.areon.network",
       },
     ],
     substrateChain: null,
@@ -111228,7 +110971,7 @@ export const evmNetworks = [
   {
     id: "161",
     isTestnet: true,
-    sortIndex: 704,
+    sortIndex: 690,
     name: "Armonia Eva Chain Testnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -111257,7 +111000,7 @@ export const evmNetworks = [
   {
     id: "10243",
     isTestnet: true,
-    sortIndex: 705,
+    sortIndex: 691,
     name: "Arthera Testnet",
     themeColor: "#5171e1",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/arthera.webp",
@@ -111286,7 +111029,7 @@ export const evmNetworks = [
   {
     id: "246785",
     isTestnet: true,
-    sortIndex: 706,
+    sortIndex: 692,
     name: "ARTIS Testnet tau1",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -111313,38 +111056,9 @@ export const evmNetworks = [
     isDefault: false,
   },
   {
-    id: "11115",
-    isTestnet: true,
-    sortIndex: 707,
-    name: "Astra Testnet",
-    themeColor: "#ff434c",
-    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/astra.webp",
-    nativeToken: null,
-    tokens: [],
-    explorerUrl: "https://explorer.astranaut.dev",
-    rpcs: [
-      {
-        url: "https://rpc.astranaut.dev",
-      },
-    ],
-    substrateChain: null,
-    balancesConfig: [
-      {
-        moduleType: "evm-native",
-        moduleConfig: {
-          symbol: "tASA",
-          decimals: 18,
-          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/unknown.svg",
-        },
-      },
-    ],
-    balancesMetadata: [],
-    isDefault: false,
-  },
-  {
     id: "912559",
     isTestnet: true,
-    sortIndex: 708,
+    sortIndex: 694,
     name: "Astria EVM Dusknet",
     themeColor: "#ffffff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/astria.webp",
@@ -111373,7 +111087,7 @@ export const evmNetworks = [
   {
     id: "43110",
     isTestnet: true,
-    sortIndex: 709,
+    sortIndex: 695,
     name: "Athereum",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -111402,7 +111116,7 @@ export const evmNetworks = [
   {
     id: "167",
     isTestnet: true,
-    sortIndex: 710,
+    sortIndex: 696,
     name: "Atoshi Testnet",
     themeColor: "#1b3160",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/atoshi.webp",
@@ -111431,7 +111145,7 @@ export const evmNetworks = [
   {
     id: "1313161555",
     isTestnet: true,
-    sortIndex: 711,
+    sortIndex: 697,
     name: "Aurora Testnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -111460,7 +111174,7 @@ export const evmNetworks = [
   {
     id: "65010001",
     isTestnet: true,
-    sortIndex: 713,
+    sortIndex: 699,
     name: "Autonity Bakerloo (Barada) Testnet",
     themeColor: "#ffffff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/autonity.webp",
@@ -111489,7 +111203,7 @@ export const evmNetworks = [
   {
     id: "65100001",
     isTestnet: true,
-    sortIndex: 714,
+    sortIndex: 700,
     name: "Autonity Piccadilly (Barada) Testnet",
     themeColor: "#ffffff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/autonity.webp",
@@ -111518,7 +111232,7 @@ export const evmNetworks = [
   {
     id: "43113",
     isTestnet: true,
-    sortIndex: 715,
+    sortIndex: 702,
     name: "Avalanche Fuji Testnet",
     themeColor: "#e84143",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/avax.webp",
@@ -111550,7 +111264,7 @@ export const evmNetworks = [
   {
     id: "333331",
     isTestnet: true,
-    sortIndex: 717,
+    sortIndex: 704,
     name: "Aves Testnet",
     themeColor: "#ffffff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/aves.webp",
@@ -111579,7 +111293,7 @@ export const evmNetworks = [
   {
     id: "84531",
     isTestnet: true,
-    sortIndex: 719,
+    sortIndex: 706,
     name: "Base Goerli Testnet",
     themeColor: "#0051fe",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/baseTestnet.webp",
@@ -111614,7 +111328,7 @@ export const evmNetworks = [
   {
     id: "84532",
     isTestnet: true,
-    sortIndex: 720,
+    sortIndex: 707,
     name: "Base Sepolia Testnet",
     themeColor: "#0051fe",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/baseTestnet.webp",
@@ -111643,7 +111357,7 @@ export const evmNetworks = [
   {
     id: "1515",
     isTestnet: true,
-    sortIndex: 722,
+    sortIndex: 709,
     name: "Beagle Messaging Chain",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -111672,7 +111386,7 @@ export const evmNetworks = [
   {
     id: "4337",
     isTestnet: true,
-    sortIndex: 723,
+    sortIndex: 710,
     name: "Beam",
     themeColor: "#bbfeca",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/beam.webp",
@@ -111716,6 +111430,22 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/beam-bridged-usdc-beam.webp",
             },
             {
+              symbol: "BCAT",
+              coingeckoId: "beamcat",
+              contractAddress: "0x61b24c2755371e0aaffd5f7fc75a3bc074f9a56e",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/beamcat.webp",
+            },
+            {
+              symbol: "GOB",
+              coingeckoId: "goons-of-balatroon",
+              contractAddress: "0x7fb5a9921cf98362aa425e42f66bf3484c2c2b5f",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/goons-of-balatroon.webp",
+            },
+            {
               symbol: "RST",
               coingeckoId: "raini-studios-token",
               contractAddress: "0xe338aa35d844d5c1a4e052380dbfa939e0cce13f",
@@ -111741,7 +111471,7 @@ export const evmNetworks = [
   {
     id: "13337",
     isTestnet: true,
-    sortIndex: 724,
+    sortIndex: 711,
     name: "Beam Testnet",
     themeColor: "#bbfeca",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/beam.webp",
@@ -111770,7 +111500,7 @@ export const evmNetworks = [
   {
     id: "751230",
     isTestnet: true,
-    sortIndex: 725,
+    sortIndex: 712,
     name: "Bear Network Chain Testnet",
     themeColor: "#ffc437",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/brnkc.webp",
@@ -111799,7 +111529,7 @@ export const evmNetworks = [
   {
     id: "2022",
     isTestnet: true,
-    sortIndex: 726,
+    sortIndex: 713,
     name: "Beresheet BereEVM Testnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -111826,67 +111556,9 @@ export const evmNetworks = [
     isDefault: false,
   },
   {
-    id: "9012",
-    isTestnet: true,
-    sortIndex: 727,
-    name: "BerylBit Mainnet",
-    themeColor: "#2dc8e8",
-    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/berylbit.webp",
-    nativeToken: null,
-    tokens: [],
-    explorerUrl: "https://explorer.berylbit.io",
-    rpcs: [
-      {
-        url: "https://mainnet.berylbit.io",
-      },
-    ],
-    substrateChain: null,
-    balancesConfig: [
-      {
-        moduleType: "evm-native",
-        moduleConfig: {
-          symbol: "BRB",
-          decimals: 18,
-          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/unknown.svg",
-        },
-      },
-    ],
-    balancesMetadata: [],
-    isDefault: false,
-  },
-  {
-    id: "90210",
-    isTestnet: true,
-    sortIndex: 728,
-    name: "Beverly Hills",
-    themeColor: "#505050",
-    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
-    nativeToken: null,
-    tokens: [],
-    explorerUrl: "https://explorer.beverlyhills.ethdevops.io",
-    rpcs: [
-      {
-        url: "https://rpc.beverlyhills.ethdevops.io:8545",
-      },
-    ],
-    substrateChain: null,
-    balancesConfig: [
-      {
-        moduleType: "evm-native",
-        moduleConfig: {
-          symbol: "BVE",
-          decimals: 18,
-          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/unknown.svg",
-        },
-      },
-    ],
-    balancesMetadata: [],
-    isDefault: false,
-  },
-  {
     id: "49088",
     isTestnet: true,
-    sortIndex: 730,
+    sortIndex: 716,
     name: "Bifrost Testnet",
     themeColor: "#ff484c",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/bifrost.webp",
@@ -111918,7 +111590,7 @@ export const evmNetworks = [
   {
     id: "1908",
     isTestnet: true,
-    sortIndex: 731,
+    sortIndex: 717,
     name: "Bitcichain Testnet",
     themeColor: "#ea5615",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/bitci.svg",
@@ -111947,7 +111619,7 @@ export const evmNetworks = [
   {
     id: "355113",
     isTestnet: true,
-    sortIndex: 732,
+    sortIndex: 718,
     name: "Bitfinity Network Testnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -111974,67 +111646,9 @@ export const evmNetworks = [
     isDefault: false,
   },
   {
-    id: "4099",
-    isTestnet: true,
-    sortIndex: 733,
-    name: "Bitindi Mainnet",
-    themeColor: "#e80272",
-    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/bitindi.webp",
-    nativeToken: null,
-    tokens: [],
-    explorerUrl: "https://bitindiscan.com",
-    rpcs: [
-      {
-        url: "https://mainnet-rpc.bitindi.org",
-      },
-    ],
-    substrateChain: null,
-    balancesConfig: [
-      {
-        moduleType: "evm-native",
-        moduleConfig: {
-          symbol: "$BNI",
-          decimals: 18,
-          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/unknown.svg",
-        },
-      },
-    ],
-    balancesMetadata: [],
-    isDefault: false,
-  },
-  {
-    id: "4096",
-    isTestnet: true,
-    sortIndex: 734,
-    name: "Bitindi Testnet",
-    themeColor: "#e80272",
-    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/bitindiTestnet.webp",
-    nativeToken: null,
-    tokens: [],
-    explorerUrl: "https://testnet.bitindiscan.com",
-    rpcs: [
-      {
-        url: "https://testnet-rpc.bitindi.org",
-      },
-    ],
-    substrateChain: null,
-    balancesConfig: [
-      {
-        moduleType: "evm-native",
-        moduleConfig: {
-          symbol: "$BNI",
-          decimals: 18,
-          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/unknown.svg",
-        },
-      },
-    ],
-    balancesMetadata: [],
-    isDefault: false,
-  },
-  {
     id: "25925",
     isTestnet: true,
-    sortIndex: 735,
+    sortIndex: 721,
     name: "Bitkub Chain Testnet",
     themeColor: "#01d866",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/bkc.webp",
@@ -112063,7 +111677,7 @@ export const evmNetworks = [
   {
     id: "7771",
     isTestnet: true,
-    sortIndex: 736,
+    sortIndex: 722,
     name: "Bitrock Testnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -112090,38 +111704,9 @@ export const evmNetworks = [
     isDefault: false,
   },
   {
-    id: "1028",
-    isTestnet: true,
-    sortIndex: 737,
-    name: "BitTorrent Chain Testnet",
-    themeColor: "#505050",
-    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
-    nativeToken: null,
-    tokens: [],
-    explorerUrl: "https://testscan.bittorrentchain.io",
-    rpcs: [
-      {
-        url: "https://testrpc.bittorrentchain.io/",
-      },
-    ],
-    substrateChain: null,
-    balancesConfig: [
-      {
-        moduleType: "evm-native",
-        moduleConfig: {
-          symbol: "BTT",
-          decimals: 18,
-          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/unknown.svg",
-        },
-      },
-    ],
-    balancesMetadata: [],
-    isDefault: false,
-  },
-  {
     id: "4777",
     isTestnet: true,
-    sortIndex: 738,
+    sortIndex: 724,
     name: "BlackFort Exchange Network Testnet",
     themeColor: "#14b9f8",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/bxn.webp",
@@ -112150,7 +111735,7 @@ export const evmNetworks = [
   {
     id: "12321",
     isTestnet: true,
-    sortIndex: 739,
+    sortIndex: 725,
     name: "BLG Testnet",
     themeColor: "#26a9e0",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/blg.svg",
@@ -112179,7 +111764,7 @@ export const evmNetworks = [
   {
     id: "1343",
     isTestnet: true,
-    sortIndex: 740,
+    sortIndex: 726,
     name: "Blitz Subnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -112206,68 +111791,9 @@ export const evmNetworks = [
     isDefault: false,
   },
   {
-    id: "708",
-    isTestnet: true,
-    sortIndex: 741,
-    name: "BlockChain Station Testnet",
-    themeColor: "#505050",
-    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
-    nativeToken: null,
-    tokens: [],
-    explorerUrl: "https://testnet.bcsdev.io",
-    rpcs: [
-      {
-        url: "https://rpc-testnet.bcsdev.io",
-      },
-    ],
-    substrateChain: null,
-    balancesConfig: [
-      {
-        moduleType: "evm-native",
-        moduleConfig: {
-          symbol: "tBCS",
-          decimals: 18,
-          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/unknown.svg",
-        },
-      },
-    ],
-    balancesMetadata: [],
-    isDefault: false,
-  },
-  {
-    id: "8272",
-    isTestnet: true,
-    sortIndex: 742,
-    name: "Blockton Blockchain",
-    themeColor: "#fce109",
-    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/bton.webp",
-    nativeToken: null,
-    tokens: [],
-    explorerUrl: "https://blocktonscan.com",
-    rpcs: [
-      {
-        url: "https://rpc.blocktonscan.com/",
-      },
-    ],
-    substrateChain: null,
-    balancesConfig: [
-      {
-        moduleType: "evm-native",
-        moduleConfig: {
-          symbol: "BTON",
-          decimals: 18,
-          coingeckoId: "blockton",
-          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/blockton.webp",
-        },
-      },
-    ],
-    balancesMetadata: [],
-    isDefault: false,
-  },
-  {
     id: "8995",
     isTestnet: true,
-    sortIndex: 743,
+    sortIndex: 729,
     name: "bloxberg",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -112296,7 +111822,7 @@ export const evmNetworks = [
   {
     id: "1107",
     isTestnet: true,
-    sortIndex: 744,
+    sortIndex: 730,
     name: "BLXq Testnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -112325,7 +111851,7 @@ export const evmNetworks = [
   {
     id: "189",
     isTestnet: true,
-    sortIndex: 745,
+    sortIndex: 731,
     name: "BMC Testnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -112354,7 +111880,7 @@ export const evmNetworks = [
   {
     id: "97",
     isTestnet: true,
-    sortIndex: 746,
+    sortIndex: 732,
     name: "BNB Smart Chain Testnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -112401,7 +111927,7 @@ export const evmNetworks = [
   {
     id: "9728",
     isTestnet: true,
-    sortIndex: 747,
+    sortIndex: 733,
     name: "Boba BNB Testnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -112436,7 +111962,7 @@ export const evmNetworks = [
   {
     id: "2888",
     isTestnet: true,
-    sortIndex: 748,
+    sortIndex: 734,
     name: "Boba Network Goerli Testnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -112463,163 +111989,9 @@ export const evmNetworks = [
     isDefault: false,
   },
   {
-    id: "28",
-    isTestnet: true,
-    sortIndex: 749,
-    name: "Boba Network Rinkeby Testnet",
-    themeColor: "#505050",
-    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
-    nativeToken: null,
-    tokens: [],
-    explorerUrl: "https://blockexplorer.rinkeby.boba.network",
-    rpcs: [
-      {
-        url: "https://rinkeby.boba.network/",
-      },
-    ],
-    substrateChain: null,
-    balancesConfig: [
-      {
-        moduleType: "evm-native",
-        moduleConfig: {
-          symbol: "ETH",
-          decimals: 18,
-          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/eth.svg",
-        },
-      },
-    ],
-    balancesMetadata: [],
-    isDefault: false,
-  },
-  {
-    id: "1297",
-    isTestnet: true,
-    sortIndex: 750,
-    name: "Bobabase Testnet",
-    themeColor: "#505050",
-    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
-    nativeToken: null,
-    tokens: [],
-    explorerUrl: "https://blockexplorer.bobabase.boba.network",
-    rpcs: [
-      {
-        url: "https://bobabase.boba.network",
-      },
-      {
-        url: "https://replica.bobabase.boba.network",
-      },
-    ],
-    substrateChain: null,
-    balancesConfig: [
-      {
-        moduleType: "evm-native",
-        moduleConfig: {
-          symbol: "BOBA",
-          decimals: 18,
-          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/unknown.svg",
-        },
-      },
-    ],
-    balancesMetadata: [],
-    isDefault: false,
-  },
-  {
-    id: "4328",
-    isTestnet: true,
-    sortIndex: 751,
-    name: "Bobafuji Testnet",
-    themeColor: "#505050",
-    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
-    nativeToken: null,
-    tokens: [],
-    explorerUrl: "https://blockexplorer.testnet.avax.boba.network",
-    rpcs: [
-      {
-        url: "https://testnet.avax.boba.network",
-      },
-      {
-        url: "https://replica.testnet.avax.boba.network",
-      },
-    ],
-    substrateChain: null,
-    balancesConfig: [
-      {
-        moduleType: "evm-native",
-        moduleConfig: {
-          symbol: "BOBA",
-          decimals: 18,
-          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/unknown.svg",
-        },
-      },
-    ],
-    balancesMetadata: [],
-    isDefault: false,
-  },
-  {
-    id: "4051",
-    isTestnet: true,
-    sortIndex: 752,
-    name: "Bobaopera Testnet",
-    themeColor: "#505050",
-    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
-    nativeToken: null,
-    tokens: [],
-    explorerUrl: "https://blockexplorer.testnet.bobaopera.boba.network",
-    rpcs: [
-      {
-        url: "https://testnet.bobaopera.boba.network",
-      },
-      {
-        url: "https://replica.testnet.bobaopera.boba.network",
-      },
-    ],
-    substrateChain: null,
-    balancesConfig: [
-      {
-        moduleType: "evm-native",
-        moduleConfig: {
-          symbol: "BOBA",
-          decimals: 18,
-          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/unknown.svg",
-        },
-      },
-    ],
-    balancesMetadata: [],
-    isDefault: false,
-  },
-  {
-    id: "2399",
-    isTestnet: true,
-    sortIndex: 753,
-    name: "BOMB Chain Testnet",
-    themeColor: "#ffd800",
-    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/bomb.webp",
-    nativeToken: null,
-    tokens: [],
-    explorerUrl: "https://explorer.bombchain-testnet.ankr.com",
-    rpcs: [
-      {
-        url: "https://bombchain-testnet.ankr.com/bas_full_rpc_1",
-      },
-    ],
-    substrateChain: null,
-    balancesConfig: [
-      {
-        moduleType: "evm-native",
-        moduleConfig: {
-          symbol: "tBOMB",
-          decimals: 18,
-          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/unknown.svg",
-        },
-      },
-    ],
-    balancesMetadata: [],
-    isDefault: false,
-  },
-  {
     id: "3637",
     isTestnet: true,
-    sortIndex: 754,
+    sortIndex: 739,
     name: "Botanix Mainnet",
     themeColor: "#ffffff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/botanix.webp",
@@ -112648,7 +112020,7 @@ export const evmNetworks = [
   {
     id: "3636",
     isTestnet: true,
-    sortIndex: 755,
+    sortIndex: 740,
     name: "Botanix Testnet",
     themeColor: "#ffffff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/botanix.webp",
@@ -112677,7 +112049,7 @@ export const evmNetworks = [
   {
     id: "12123",
     isTestnet: true,
-    sortIndex: 756,
+    sortIndex: 741,
     name: "BRC Chain Mainnet",
     themeColor: "#5773f9",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/brcchain.webp",
@@ -112704,38 +112076,9 @@ export const evmNetworks = [
     isDefault: false,
   },
   {
-    id: "1038",
-    isTestnet: true,
-    sortIndex: 757,
-    name: "Bronos Testnet",
-    themeColor: "#6d0f75",
-    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/bronos.webp",
-    nativeToken: null,
-    tokens: [],
-    explorerUrl: "https://tbroscan.bronos.org",
-    rpcs: [
-      {
-        url: "https://evm-testnet.bronos.org",
-      },
-    ],
-    substrateChain: null,
-    balancesConfig: [
-      {
-        moduleType: "evm-native",
-        moduleConfig: {
-          symbol: "tBRO",
-          decimals: 18,
-          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/unknown.svg",
-        },
-      },
-    ],
-    balancesMetadata: [],
-    isDefault: false,
-  },
-  {
     id: "78431",
     isTestnet: true,
-    sortIndex: 758,
+    sortIndex: 743,
     name: "Bulletin Subnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -112764,7 +112107,7 @@ export const evmNetworks = [
   {
     id: "20729",
     isTestnet: true,
-    sortIndex: 759,
+    sortIndex: 744,
     name: "Callisto Testnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -112793,7 +112136,7 @@ export const evmNetworks = [
   {
     id: "95",
     isTestnet: true,
-    sortIndex: 760,
+    sortIndex: 745,
     name: "CamDL Mainnet",
     themeColor: "#00937a",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/camdl.webp",
@@ -112822,7 +112165,7 @@ export const evmNetworks = [
   {
     id: "7701",
     isTestnet: true,
-    sortIndex: 761,
+    sortIndex: 746,
     name: "Canto Tesnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -112851,7 +112194,7 @@ export const evmNetworks = [
   {
     id: "9792",
     isTestnet: true,
-    sortIndex: 762,
+    sortIndex: 747,
     name: "Carbon EVM Testnet",
     themeColor: "#4ebbbf",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/carbon.webp",
@@ -112878,38 +112221,9 @@ export const evmNetworks = [
     isDefault: false,
   },
   {
-    id: "6102",
-    isTestnet: true,
-    sortIndex: 763,
-    name: "Cascadia Testnet",
-    themeColor: "#004a95",
-    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/cascadia.webp",
-    nativeToken: null,
-    tokens: [],
-    explorerUrl: "https://explorer.cascadia.foundation",
-    rpcs: [
-      {
-        url: "https://testnet.cascadia.foundation",
-      },
-    ],
-    substrateChain: null,
-    balancesConfig: [
-      {
-        moduleType: "evm-native",
-        moduleConfig: {
-          symbol: "tCC",
-          decimals: 18,
-          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/unknown.svg",
-        },
-      },
-    ],
-    balancesMetadata: [],
-    isDefault: false,
-  },
-  {
     id: "44787",
     isTestnet: true,
-    sortIndex: 764,
+    sortIndex: 749,
     name: "Celo Alfajores Testnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -112938,7 +112252,7 @@ export const evmNetworks = [
   {
     id: "62320",
     isTestnet: true,
-    sortIndex: 765,
+    sortIndex: 750,
     name: "Celo Baklava Testnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -112967,7 +112281,7 @@ export const evmNetworks = [
   {
     id: "3001",
     isTestnet: true,
-    sortIndex: 766,
+    sortIndex: 751,
     name: "CENNZnet Nikau",
     themeColor: "#ffffff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/cennz.svg",
@@ -112996,7 +112310,7 @@ export const evmNetworks = [
   {
     id: "30103",
     isTestnet: true,
-    sortIndex: 767,
+    sortIndex: 752,
     name: "Cerium Testnet",
     themeColor: "#4212ad",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/canxium.webp",
@@ -113025,7 +112339,7 @@ export const evmNetworks = [
   {
     id: "1351057110",
     isTestnet: true,
-    sortIndex: 769,
+    sortIndex: 754,
     name: "Chaos (SKALE Testnet)",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -113052,38 +112366,9 @@ export const evmNetworks = [
     isDefault: false,
   },
   {
-    id: "88880",
-    isTestnet: true,
-    sortIndex: 770,
-    name: "Chiliz Scoville Testnet",
-    themeColor: "#a7132c",
-    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/chiliz.webp",
-    nativeToken: null,
-    tokens: [],
-    explorerUrl: "https://scoville-explorer.chiliz.com",
-    rpcs: [
-      {
-        url: "https://scoville-rpc.chiliz.com",
-      },
-    ],
-    substrateChain: null,
-    balancesConfig: [
-      {
-        moduleType: "evm-native",
-        moduleConfig: {
-          symbol: "CHZ",
-          decimals: 18,
-          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/unknown.svg",
-        },
-      },
-    ],
-    balancesMetadata: [],
-    isDefault: false,
-  },
-  {
     id: "1252",
     isTestnet: true,
-    sortIndex: 771,
+    sortIndex: 756,
     name: "CIC Chain Testnet",
     themeColor: "#3cbdc4",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/cicchain.webp",
@@ -113112,7 +112397,7 @@ export const evmNetworks = [
   {
     id: "31224",
     isTestnet: true,
-    sortIndex: 772,
+    sortIndex: 757,
     name: "CloudTx Testnet",
     themeColor: "#3f51ea",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/cloudtx.webp",
@@ -113141,7 +112426,7 @@ export const evmNetworks = [
   {
     id: "512512",
     isTestnet: true,
-    sortIndex: 773,
+    sortIndex: 758,
     name: "CMP-Testnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -113170,7 +112455,7 @@ export const evmNetworks = [
   {
     id: "53",
     isTestnet: true,
-    sortIndex: 774,
+    sortIndex: 759,
     name: "CoinEx Smart Chain Testnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -113197,47 +112482,18 @@ export const evmNetworks = [
     isDefault: false,
   },
   {
-    id: "188881",
+    id: "91715",
     isTestnet: true,
-    sortIndex: 776,
-    name: "Condor Test Network",
-    themeColor: "#612687",
-    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/condor.webp",
-    nativeToken: null,
-    tokens: [],
-    explorerUrl: "https://explorer.condor.systems",
-    rpcs: [
-      {
-        url: "https://testnet.condor.systems/rpc",
-      },
-    ],
-    substrateChain: null,
-    balancesConfig: [
-      {
-        moduleType: "evm-native",
-        moduleConfig: {
-          symbol: "CONDOR",
-          decimals: 18,
-          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/unknown.svg",
-        },
-      },
-    ],
-    balancesMetadata: [],
-    isDefault: false,
-  },
-  {
-    id: "69420",
-    isTestnet: true,
-    sortIndex: 777,
-    name: "Condrieu",
+    sortIndex: 761,
+    name: "Combo Testnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
     nativeToken: null,
     tokens: [],
-    explorerUrl: "https://explorer.condrieu.ethdevops.io",
+    explorerUrl: "https://combotrace-testnet.nodereal.io",
     rpcs: [
       {
-        url: "https://rpc.condrieu.ethdevops.io:8545",
+        url: "https://test-rpc.combonetwork.io",
       },
     ],
     substrateChain: null,
@@ -113245,7 +112501,7 @@ export const evmNetworks = [
       {
         moduleType: "evm-native",
         moduleConfig: {
-          symbol: "CTE",
+          symbol: "tcBNB",
           decimals: 18,
           logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/unknown.svg",
         },
@@ -113257,7 +112513,7 @@ export const evmNetworks = [
   {
     id: "78432",
     isTestnet: true,
-    sortIndex: 778,
+    sortIndex: 764,
     name: "Conduit Subnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -113286,7 +112542,7 @@ export const evmNetworks = [
   {
     id: "71",
     isTestnet: true,
-    sortIndex: 779,
+    sortIndex: 766,
     name: "Conflux eSpace (Testnet)",
     themeColor: "#ffffff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/conflux.webp",
@@ -113315,7 +112571,7 @@ export const evmNetworks = [
   {
     id: "38401",
     isTestnet: true,
-    sortIndex: 780,
+    sortIndex: 767,
     name: "ConnectorManager Robin",
     themeColor: "#fbca12",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/rangers.webp",
@@ -113344,7 +112600,7 @@ export const evmNetworks = [
   {
     id: "371",
     isTestnet: true,
-    sortIndex: 781,
+    sortIndex: 768,
     name: "Consta Testnet",
     themeColor: "#ffffff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/constachain.webp",
@@ -113373,7 +112629,7 @@ export const evmNetworks = [
   {
     id: "1115",
     isTestnet: true,
-    sortIndex: 783,
+    sortIndex: 770,
     name: "Core Blockchain Testnet",
     themeColor: "#ffd402",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/core.webp",
@@ -113402,7 +112658,7 @@ export const evmNetworks = [
   {
     id: "338",
     isTestnet: true,
-    sortIndex: 785,
+    sortIndex: 772,
     name: "Cronos Testnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -113431,7 +112687,7 @@ export const evmNetworks = [
   {
     id: "3737",
     isTestnet: true,
-    sortIndex: 786,
+    sortIndex: 773,
     name: "Crossbell",
     themeColor: "#e7b75b",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/crossbell.svg",
@@ -113460,7 +112716,7 @@ export const evmNetworks = [
   {
     id: "1455",
     isTestnet: true,
-    sortIndex: 787,
+    sortIndex: 774,
     name: "Ctex Scan Blockchain",
     themeColor: "#ffde18",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/ctex.webp",
@@ -113489,7 +112745,7 @@ export const evmNetworks = [
   {
     id: "1819",
     isTestnet: true,
-    sortIndex: 788,
+    sortIndex: 775,
     name: "Cube Chain Testnet",
     themeColor: "#428f8e",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/cube.webp",
@@ -113525,9 +112781,38 @@ export const evmNetworks = [
     isDefault: false,
   },
   {
+    id: "6666",
+    isTestnet: true,
+    sortIndex: 776,
+    name: "Cybria Testnet",
+    themeColor: "#ffffff",
+    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/cybria.svg",
+    nativeToken: null,
+    tokens: [],
+    explorerUrl: "https://explorer.cybascan.io",
+    rpcs: [
+      {
+        url: "https://l2-rpc.cybascan.io",
+      },
+    ],
+    substrateChain: null,
+    balancesConfig: [
+      {
+        moduleType: "evm-native",
+        moduleConfig: {
+          symbol: "CYBA",
+          decimals: 18,
+          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/unknown.svg",
+        },
+      },
+    ],
+    balancesMetadata: [],
+    isDefault: false,
+  },
+  {
     id: "43",
     isTestnet: true,
-    sortIndex: 790,
+    sortIndex: 778,
     name: "Darwinia Pangolin Testnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -113556,7 +112841,7 @@ export const evmNetworks = [
   {
     id: "45",
     isTestnet: true,
-    sortIndex: 791,
+    sortIndex: 779,
     name: "Darwinia Pangoro Testnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -113585,7 +112870,7 @@ export const evmNetworks = [
   {
     id: "236",
     isTestnet: true,
-    sortIndex: 792,
+    sortIndex: 780,
     name: "Deamchain Testnet",
     themeColor: "#6bbe66",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/deam.svg",
@@ -113612,67 +112897,9 @@ export const evmNetworks = [
     isDefault: false,
   },
   {
-    id: "3306",
-    isTestnet: true,
-    sortIndex: 794,
-    name: "Debounce Subnet Testnet",
-    themeColor: "#ffffff",
-    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/debounce.webp",
-    nativeToken: null,
-    tokens: [],
-    explorerUrl: "https://explorer.debounce.network",
-    rpcs: [
-      {
-        url: "https://dev-rpc.debounce.network",
-      },
-    ],
-    substrateChain: null,
-    balancesConfig: [
-      {
-        moduleType: "evm-native",
-        moduleConfig: {
-          symbol: "DB",
-          decimals: 18,
-          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/unknown.svg",
-        },
-      },
-    ],
-    balancesMetadata: [],
-    isDefault: false,
-  },
-  {
-    id: "910",
-    isTestnet: true,
-    sortIndex: 795,
-    name: "DecentraBone Layer1 Testnet",
-    themeColor: "#505050",
-    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
-    nativeToken: null,
-    tokens: [],
-    explorerUrl: null,
-    rpcs: [
-      {
-        url: "https://layer1test.decentrabone.com",
-      },
-    ],
-    substrateChain: null,
-    balancesConfig: [
-      {
-        moduleType: "evm-native",
-        moduleConfig: {
-          symbol: "DBONE",
-          decimals: 18,
-          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/unknown.svg",
-        },
-      },
-    ],
-    balancesMetadata: [],
-    isDefault: false,
-  },
-  {
     id: "202020",
     isTestnet: true,
-    sortIndex: 796,
+    sortIndex: 783,
     name: "Decimal Smart Chain Testnet",
     themeColor: "#06d99b",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/dsc.webp",
@@ -113701,7 +112928,7 @@ export const evmNetworks = [
   {
     id: "2138",
     isTestnet: true,
-    sortIndex: 797,
+    sortIndex: 784,
     name: "Defi Oracle Meta Testnet",
     themeColor: "#5442f5",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/defioraclemeta.webp",
@@ -113730,14 +112957,17 @@ export const evmNetworks = [
   {
     id: "1133",
     isTestnet: true,
-    sortIndex: 798,
-    name: "DeFiMetaChain",
+    sortIndex: 785,
+    name: "DeFiMetaChain Changi Testnet",
     themeColor: "#ff00af",
-    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/changi.webp",
+    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/defichain-network.svg",
     nativeToken: null,
     tokens: [],
     explorerUrl: "https://meta.defiscan.live",
     rpcs: [
+      {
+        url: "https://dmc.mydefichain.com/changi",
+      },
       {
         url: "https://testnet-dmc.mydefichain.com:20551",
       },
@@ -113758,47 +112988,9 @@ export const evmNetworks = [
     isDefault: false,
   },
   {
-    id: "113",
-    isTestnet: true,
-    sortIndex: 799,
-    name: "Dehvo",
-    themeColor: "#505050",
-    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
-    nativeToken: null,
-    tokens: [],
-    explorerUrl: "https://explorer.dehvo.com",
-    rpcs: [
-      {
-        url: "https://connect.dehvo.com",
-      },
-      {
-        url: "https://rpc.dehvo.com",
-      },
-      {
-        url: "https://rpc1.dehvo.com",
-      },
-      {
-        url: "https://rpc2.dehvo.com",
-      },
-    ],
-    substrateChain: null,
-    balancesConfig: [
-      {
-        moduleType: "evm-native",
-        moduleConfig: {
-          symbol: "Deh",
-          decimals: 18,
-          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/unknown.svg",
-        },
-      },
-    ],
-    balancesMetadata: [],
-    isDefault: false,
-  },
-  {
     id: "432201",
     isTestnet: true,
-    sortIndex: 800,
+    sortIndex: 787,
     name: "Dexalot Subnet Testnet",
     themeColor: "#e71772",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/dexalot.webp",
@@ -113825,67 +113017,9 @@ export const evmNetworks = [
     isDefault: false,
   },
   {
-    id: "1954",
-    isTestnet: true,
-    sortIndex: 801,
-    name: "Dexilla Testnet",
-    themeColor: "#fec430",
-    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/dxz.webp",
-    nativeToken: null,
-    tokens: [],
-    explorerUrl: "https://exp.dexilla.com",
-    rpcs: [
-      {
-        url: "https://rpc.dexilla.com",
-      },
-    ],
-    substrateChain: null,
-    balancesConfig: [
-      {
-        moduleType: "evm-native",
-        moduleConfig: {
-          symbol: "DXZ",
-          decimals: 18,
-          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/unknown.svg",
-        },
-      },
-    ],
-    balancesMetadata: [],
-    isDefault: false,
-  },
-  {
-    id: "877",
-    isTestnet: true,
-    sortIndex: 802,
-    name: "Dexit Network",
-    themeColor: "#505050",
-    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
-    nativeToken: null,
-    tokens: [],
-    explorerUrl: "https://dxtscan.com",
-    rpcs: [
-      {
-        url: "https://dxt.dexit.network",
-      },
-    ],
-    substrateChain: null,
-    balancesConfig: [
-      {
-        moduleType: "evm-native",
-        moduleConfig: {
-          symbol: "DXT",
-          decimals: 18,
-          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/unknown.svg",
-        },
-      },
-    ],
-    balancesMetadata: [],
-    isDefault: false,
-  },
-  {
     id: "335",
     isTestnet: true,
-    sortIndex: 803,
+    sortIndex: 789,
     name: "DFK Chain Test",
     themeColor: "#fdc524",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/dfk.webp",
@@ -113915,7 +113049,7 @@ export const evmNetworks = [
   {
     id: "13",
     isTestnet: true,
-    sortIndex: 804,
+    sortIndex: 790,
     name: "Diode Testnet Staging",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -113942,68 +113076,9 @@ export const evmNetworks = [
     isDefault: false,
   },
   {
-    id: "1117",
-    isTestnet: true,
-    sortIndex: 805,
-    name: "Dogcoin Mainnet",
-    themeColor: "#fea818",
-    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/dogs.webp",
-    nativeToken: null,
-    tokens: [],
-    explorerUrl: "https://explorer.dogcoin.network",
-    rpcs: [
-      {
-        url: "https://mainnet-rpc.dogcoin.me",
-      },
-    ],
-    substrateChain: null,
-    balancesConfig: [
-      {
-        moduleType: "evm-native",
-        moduleConfig: {
-          symbol: "DOGS",
-          decimals: 18,
-          coingeckoId: "dogcoin",
-          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/dogcoin.webp",
-        },
-      },
-    ],
-    balancesMetadata: [],
-    isDefault: false,
-  },
-  {
-    id: "9339",
-    isTestnet: true,
-    sortIndex: 806,
-    name: "Dogcoin Testnet",
-    themeColor: "#fea818",
-    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/dogs.webp",
-    nativeToken: null,
-    tokens: [],
-    explorerUrl: "https://testnet.dogcoin.network",
-    rpcs: [
-      {
-        url: "https://testnet-rpc.dogcoin.me",
-      },
-    ],
-    substrateChain: null,
-    balancesConfig: [
-      {
-        moduleType: "evm-native",
-        moduleConfig: {
-          symbol: "DOGS",
-          decimals: 18,
-          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/unknown.svg",
-        },
-      },
-    ],
-    balancesMetadata: [],
-    isDefault: false,
-  },
-  {
     id: "568",
     isTestnet: true,
-    sortIndex: 807,
+    sortIndex: 793,
     name: "Dogechain Testnet",
     themeColor: "#786dbc",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/dogechain.webp",
@@ -114032,7 +113107,7 @@ export const evmNetworks = [
   {
     id: "513",
     isTestnet: true,
-    sortIndex: 808,
+    sortIndex: 794,
     name: "Double-A Chain Testnet",
     themeColor: "#fdcc04",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/aac.webp",
@@ -114061,7 +113136,7 @@ export const evmNetworks = [
   {
     id: "3912",
     isTestnet: true,
-    sortIndex: 809,
+    sortIndex: 795,
     name: "DRAC Network",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -114091,7 +113166,7 @@ export const evmNetworks = [
   {
     id: "3270",
     isTestnet: true,
-    sortIndex: 810,
+    sortIndex: 796,
     name: "Dubxcoin testnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -114118,38 +113193,9 @@ export const evmNetworks = [
     isDefault: false,
   },
   {
-    id: "72",
-    isTestnet: true,
-    sortIndex: 811,
-    name: "DxChain Testnet",
-    themeColor: "#505050",
-    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
-    nativeToken: null,
-    tokens: [],
-    explorerUrl: null,
-    rpcs: [
-      {
-        url: "https://testnet-http.dxchain.com",
-      },
-    ],
-    substrateChain: null,
-    balancesConfig: [
-      {
-        moduleType: "evm-native",
-        moduleConfig: {
-          symbol: "DX",
-          decimals: 18,
-          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/unknown.svg",
-        },
-      },
-    ],
-    balancesMetadata: [],
-    isDefault: false,
-  },
-  {
     id: "3966",
     isTestnet: true,
-    sortIndex: 812,
+    sortIndex: 798,
     name: "DYNO Mainnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -114176,38 +113222,9 @@ export const evmNetworks = [
     isDefault: false,
   },
   {
-    id: "3967",
-    isTestnet: true,
-    sortIndex: 813,
-    name: "DYNO Testnet",
-    themeColor: "#505050",
-    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
-    nativeToken: null,
-    tokens: [],
-    explorerUrl: "https://testnet.dynoscan.io",
-    rpcs: [
-      {
-        url: "https://tapi.dynoprotocol.com",
-      },
-    ],
-    substrateChain: null,
-    balancesConfig: [
-      {
-        moduleType: "evm-native",
-        moduleConfig: {
-          symbol: "tDYNO",
-          decimals: 18,
-          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/unknown.svg",
-        },
-      },
-    ],
-    balancesMetadata: [],
-    isDefault: false,
-  },
-  {
     id: "2101",
     isTestnet: true,
-    sortIndex: 814,
+    sortIndex: 800,
     name: "Ecoball Testnet Espuma",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -114236,7 +113253,7 @@ export const evmNetworks = [
   {
     id: "63001",
     isTestnet: true,
-    sortIndex: 815,
+    sortIndex: 801,
     name: "eCredits Testnet",
     themeColor: "#ffffff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/ecredits.webp",
@@ -114265,7 +113282,7 @@ export const evmNetworks = [
   {
     id: "1995",
     isTestnet: true,
-    sortIndex: 816,
+    sortIndex: 802,
     name: "edeXa Testnet",
     themeColor: "#015397",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/edexa.webp",
@@ -114297,7 +113314,7 @@ export const evmNetworks = [
   {
     id: "271",
     isTestnet: true,
-    sortIndex: 817,
+    sortIndex: 803,
     name: "EgonCoin Mainnet",
     themeColor: "#fb6a02",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/egonicon.webp",
@@ -114326,7 +113343,7 @@ export const evmNetworks = [
   {
     id: "271271",
     isTestnet: true,
-    sortIndex: 818,
+    sortIndex: 804,
     name: "EgonCoin Testnet",
     themeColor: "#fb6a02",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/egonicon.webp",
@@ -114355,7 +113372,7 @@ export const evmNetworks = [
   {
     id: "21",
     isTestnet: true,
-    sortIndex: 819,
+    sortIndex: 805,
     name: "Elastos Smart Chain Testnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -114384,7 +113401,7 @@ export const evmNetworks = [
   {
     id: "1967",
     isTestnet: true,
-    sortIndex: 820,
+    sortIndex: 806,
     name: "Eleanor",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -114411,38 +113428,9 @@ export const evmNetworks = [
     isDefault: false,
   },
   {
-    id: "5201420",
-    isTestnet: true,
-    sortIndex: 821,
-    name: "Electroneum Testnet",
-    themeColor: "#505050",
-    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
-    nativeToken: null,
-    tokens: [],
-    explorerUrl: "https://blockexplorer.thesecurityteam.rocks",
-    rpcs: [
-      {
-        url: "https://api.electroneum.com",
-      },
-    ],
-    substrateChain: null,
-    balancesConfig: [
-      {
-        moduleType: "evm-native",
-        moduleConfig: {
-          symbol: "ETN",
-          decimals: 18,
-          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/unknown.svg",
-        },
-      },
-    ],
-    balancesMetadata: [],
-    isDefault: false,
-  },
-  {
     id: "990",
     isTestnet: true,
-    sortIndex: 822,
+    sortIndex: 807,
     name: "eLiberty Mainnet",
     themeColor: "#d7bf2e",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/eLiberty.webp",
@@ -114471,7 +113459,7 @@ export const evmNetworks = [
   {
     id: "99099",
     isTestnet: true,
-    sortIndex: 823,
+    sortIndex: 808,
     name: "eLiberty Testnet",
     themeColor: "#d7bf2e",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/eLiberty.webp",
@@ -114500,7 +113488,7 @@ export const evmNetworks = [
   {
     id: "1338",
     isTestnet: true,
-    sortIndex: 824,
+    sortIndex: 809,
     name: "Elysium Testnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -114529,7 +113517,7 @@ export const evmNetworks = [
   {
     id: "49797",
     isTestnet: true,
-    sortIndex: 827,
+    sortIndex: 812,
     name: "Energi Testnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -114558,7 +113546,7 @@ export const evmNetworks = [
   {
     id: "73799",
     isTestnet: true,
-    sortIndex: 828,
+    sortIndex: 813,
     name: "Energy Web Volta Testnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -114585,18 +113573,21 @@ export const evmNetworks = [
     isDefault: false,
   },
   {
-    id: "49",
+    id: "131",
     isTestnet: true,
-    sortIndex: 831,
-    name: "Ennothem Testnet Pioneer",
+    sortIndex: 814,
+    name: "Engram Testnet",
     themeColor: "#ffffff",
-    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/etmp.webp",
+    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/engram.svg",
     nativeToken: null,
     tokens: [],
-    explorerUrl: "https://pioneer.etmscan.network",
+    explorerUrl: "https://tokioscan-v2.engram.tech",
     rpcs: [
       {
-        url: "https://rpc.pioneer.etm.network",
+        url: "https://tokioswift.engram.tech",
+      },
+      {
+        url: "https://tokio-archive.engram.tech",
       },
     ],
     substrateChain: null,
@@ -114604,7 +113595,7 @@ export const evmNetworks = [
       {
         moduleType: "evm-native",
         moduleConfig: {
-          symbol: "ETMP",
+          symbol: "tGRAM",
           decimals: 18,
           logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/unknown.svg",
         },
@@ -114616,7 +113607,7 @@ export const evmNetworks = [
   {
     id: "120",
     isTestnet: true,
-    sortIndex: 832,
+    sortIndex: 818,
     name: "ENULS Testnet",
     themeColor: "#01e385",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/enuls.svg",
@@ -114626,9 +113617,6 @@ export const evmNetworks = [
     rpcs: [
       {
         url: "https://beta.evmapi.nuls.io",
-      },
-      {
-        url: "https://beta.evmapi2.nuls.io",
       },
     ],
     substrateChain: null,
@@ -114648,7 +113636,7 @@ export const evmNetworks = [
   {
     id: "15557",
     isTestnet: true,
-    sortIndex: 833,
+    sortIndex: 819,
     name: "EOS EVM Network Testnet",
     themeColor: "#ffffff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/eos.webp",
@@ -114675,18 +113663,18 @@ export const evmNetworks = [
     isDefault: false,
   },
   {
-    id: "63",
+    id: "128123",
     isTestnet: true,
-    sortIndex: 834,
-    name: "Ethereum Classic Testnet Mordor",
-    themeColor: "#505050",
-    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
+    sortIndex: 820,
+    name: "Etherlink Testnet",
+    themeColor: "#b7ffdb",
+    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/etherlink.webp",
     nativeToken: null,
     tokens: [],
-    explorerUrl: "https://blockscout.com/etc/mordor",
+    explorerUrl: "https://testnet-explorer.etherlink.com",
     rpcs: [
       {
-        url: "https://rpc.mordor.etccooperative.org",
+        url: "https://node.ghostnet.etherlink.com",
       },
     ],
     substrateChain: null,
@@ -114694,7 +113682,7 @@ export const evmNetworks = [
       {
         moduleType: "evm-native",
         moduleConfig: {
-          symbol: "METC",
+          symbol: "XTZ",
           decimals: 18,
           logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/unknown.svg",
         },
@@ -114706,7 +113694,7 @@ export const evmNetworks = [
   {
     id: "111",
     isTestnet: true,
-    sortIndex: 835,
+    sortIndex: 821,
     name: "EtherLite Chain",
     themeColor: "#ffffff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/etherlite.webp",
@@ -114736,7 +113724,7 @@ export const evmNetworks = [
   {
     id: "61803",
     isTestnet: true,
-    sortIndex: 836,
+    sortIndex: 822,
     name: "Etica Mainnet",
     themeColor: "#31aaa8",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/etica.webp",
@@ -114766,38 +113754,9 @@ export const evmNetworks = [
     isDefault: false,
   },
   {
-    id: "1984",
-    isTestnet: true,
-    sortIndex: 837,
-    name: "Eurus Testnet",
-    themeColor: "#505050",
-    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
-    nativeToken: null,
-    tokens: [],
-    explorerUrl: "https://testnetexplorer.eurus.network",
-    rpcs: [
-      {
-        url: "https://testnet.eurus.network",
-      },
-    ],
-    substrateChain: null,
-    balancesConfig: [
-      {
-        moduleType: "evm-native",
-        moduleConfig: {
-          symbol: "EUN",
-          decimals: 18,
-          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/unknown.svg",
-        },
-      },
-    ],
-    balancesMetadata: [],
-    isDefault: false,
-  },
-  {
     id: "1201",
     isTestnet: true,
-    sortIndex: 838,
+    sortIndex: 824,
     name: "Evanesco Testnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -114826,7 +113785,7 @@ export const evmNetworks = [
   {
     id: "9000",
     isTestnet: true,
-    sortIndex: 839,
+    sortIndex: 825,
     name: "Evmos Testnet",
     themeColor: "#fbf2e5",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/evmos.webp",
@@ -114856,67 +113815,9 @@ export const evmNetworks = [
     isDefault: false,
   },
   {
-    id: "27082017",
-    isTestnet: true,
-    sortIndex: 840,
-    name: "Excoincial Chain Volta-Testnet",
-    themeColor: "#fc0403",
-    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/exl.webp",
-    nativeToken: null,
-    tokens: [],
-    explorerUrl: "https://testnet-explorer.exlscan.com",
-    rpcs: [
-      {
-        url: "https://testnet-rpc.exlscan.com",
-      },
-    ],
-    substrateChain: null,
-    balancesConfig: [
-      {
-        moduleType: "evm-native",
-        moduleConfig: {
-          symbol: "TEXL",
-          decimals: 18,
-          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/unknown.svg",
-        },
-      },
-    ],
-    balancesMetadata: [],
-    isDefault: false,
-  },
-  {
-    id: "2613",
-    isTestnet: true,
-    sortIndex: 841,
-    name: "EZChain C-Chain Testnet",
-    themeColor: "#fff9ff",
-    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/ezchain.webp",
-    nativeToken: null,
-    tokens: [],
-    explorerUrl: "https://testnet-cchain-explorer.ezchain.com",
-    rpcs: [
-      {
-        url: "https://testnet-api.ezchain.com/ext/bc/C/rpc",
-      },
-    ],
-    substrateChain: null,
-    balancesConfig: [
-      {
-        moduleType: "evm-native",
-        moduleConfig: {
-          symbol: "EZC",
-          decimals: 18,
-          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/unknown.svg",
-        },
-      },
-    ],
-    balancesMetadata: [],
-    isDefault: false,
-  },
-  {
     id: "4002",
     isTestnet: true,
-    sortIndex: 842,
+    sortIndex: 827,
     name: "Fantom Testnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -114948,7 +113849,7 @@ export const evmNetworks = [
   {
     id: "4090",
     isTestnet: true,
-    sortIndex: 843,
+    sortIndex: 828,
     name: "Fastex Chain (Bahamut) Oasis Testnet",
     themeColor: "#ff008c",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/bahamut.webp",
@@ -114975,38 +113876,9 @@ export const evmNetworks = [
     isDefault: false,
   },
   {
-    id: "424242",
-    isTestnet: true,
-    sortIndex: 844,
-    name: "Fastex Chain testnet",
-    themeColor: "#505050",
-    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
-    nativeToken: null,
-    tokens: [],
-    explorerUrl: "https://testnet.ftnscan.com",
-    rpcs: [
-      {
-        url: "https://rpc.testnet.fastexchain.com",
-      },
-    ],
-    substrateChain: null,
-    balancesConfig: [
-      {
-        moduleType: "evm-native",
-        moduleConfig: {
-          symbol: "FTN",
-          decimals: 18,
-          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/unknown.svg",
-        },
-      },
-    ],
-    balancesMetadata: [],
-    isDefault: false,
-  },
-  {
     id: "12306",
     isTestnet: true,
-    sortIndex: 845,
+    sortIndex: 829,
     name: "Fibonacci Mainnet",
     themeColor: "#ffffff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/fibonacci.webp",
@@ -115021,21 +113893,6 @@ export const evmNetworks = [
         url: "https://node2.fibo-api.asia",
       },
       {
-        url: "https://node3.fibo-api.asia",
-      },
-      {
-        url: "https://node4.fibo-api.asia",
-      },
-      {
-        url: "https://node5.fibo-api.asia",
-      },
-      {
-        url: "https://node6.fibo-api.asia",
-      },
-      {
-        url: "https://node7.fibo-api.asia",
-      },
-      {
         url: "https://node1.fibo-rpc.asia",
       },
       {
@@ -115043,18 +113900,6 @@ export const evmNetworks = [
       },
       {
         url: "https://node3.fibo-rpc.asia",
-      },
-      {
-        url: "https://node4.fibo-rpc.asia",
-      },
-      {
-        url: "https://node5.fibo-rpc.asia",
-      },
-      {
-        url: "https://node6.fibo-rpc.asia",
-      },
-      {
-        url: "https://node7.fibo-rpc.asia",
       },
     ],
     substrateChain: null,
@@ -115075,7 +113920,7 @@ export const evmNetworks = [
   {
     id: "314159",
     isTestnet: true,
-    sortIndex: 846,
+    sortIndex: 830,
     name: "Filecoin - Calibration testnet",
     themeColor: "#008ffe",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/filecoin.webp",
@@ -115088,9 +113933,6 @@ export const evmNetworks = [
       },
       {
         url: "https://rpc.ankr.com/filecoin_testnet",
-      },
-      {
-        url: "https://filecoin-calibration.chainstacklabs.com/rpc/v1",
       },
       {
         url: "https://filecoin-calibration.chainup.net/rpc/v1",
@@ -115116,7 +113958,7 @@ export const evmNetworks = [
   {
     id: "2153",
     isTestnet: true,
-    sortIndex: 847,
+    sortIndex: 831,
     name: "Findora Testnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -115145,7 +113987,7 @@ export const evmNetworks = [
   {
     id: "3885",
     isTestnet: true,
-    sortIndex: 848,
+    sortIndex: 832,
     name: "Firechain zkEVM Ghostrider",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -115174,7 +114016,7 @@ export const evmNetworks = [
   {
     id: "16",
     isTestnet: true,
-    sortIndex: 849,
+    sortIndex: 833,
     name: "Flare Testnet Coston",
     themeColor: "#ff9866",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/coston.webp",
@@ -115203,7 +114045,7 @@ export const evmNetworks = [
   {
     id: "114",
     isTestnet: true,
-    sortIndex: 850,
+    sortIndex: 834,
     name: "Flare Testnet Coston2",
     themeColor: "#ff9866",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/coston2.webp",
@@ -115232,7 +114074,7 @@ export const evmNetworks = [
   {
     id: "73",
     isTestnet: true,
-    sortIndex: 851,
+    sortIndex: 835,
     name: "FNCY",
     themeColor: "#52b7fb",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/fncy.webp",
@@ -115261,7 +114103,7 @@ export const evmNetworks = [
   {
     id: "923018",
     isTestnet: true,
-    sortIndex: 852,
+    sortIndex: 836,
     name: "FNCY Testnet",
     themeColor: "#52b7fb",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/fncy.webp",
@@ -115290,7 +114132,7 @@ export const evmNetworks = [
   {
     id: "77238",
     isTestnet: true,
-    sortIndex: 853,
+    sortIndex: 837,
     name: "Foundry Chain Testnet",
     themeColor: "#f3ffff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/fnc.webp",
@@ -115319,7 +114161,7 @@ export const evmNetworks = [
   {
     id: "6565",
     isTestnet: true,
-    sortIndex: 854,
+    sortIndex: 838,
     name: "Fox Testnet Network",
     themeColor: "#d9dbdd",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/fox.webp",
@@ -115354,7 +114196,7 @@ export const evmNetworks = [
   {
     id: "68840142",
     isTestnet: true,
-    sortIndex: 855,
+    sortIndex: 839,
     name: "Frame Testnet",
     themeColor: "#ffffff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/frameTestnet.webp",
@@ -115383,8 +114225,8 @@ export const evmNetworks = [
   {
     id: "2522",
     isTestnet: true,
-    sortIndex: 856,
-    name: "Fraxchain Testnet",
+    sortIndex: 840,
+    name: "Fraxtal Testnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
     nativeToken: null,
@@ -115412,7 +114254,7 @@ export const evmNetworks = [
   {
     id: "18000",
     isTestnet: true,
-    sortIndex: 858,
+    sortIndex: 842,
     name: "Frontier of Dreams Testnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -115441,7 +114283,7 @@ export const evmNetworks = [
   {
     id: "123",
     isTestnet: true,
-    sortIndex: 859,
+    sortIndex: 843,
     name: "Fuse Sparknet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -115470,7 +114312,7 @@ export const evmNetworks = [
   {
     id: "46688",
     isTestnet: true,
-    sortIndex: 860,
+    sortIndex: 844,
     name: "Fusion Testnet",
     themeColor: "#251d5b",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/fusion.svg",
@@ -115499,7 +114341,7 @@ export const evmNetworks = [
   {
     id: "17171",
     isTestnet: true,
-    sortIndex: 861,
+    sortIndex: 845,
     name: "G8Chain Mainnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -115528,7 +114370,7 @@ export const evmNetworks = [
   {
     id: "18181",
     isTestnet: true,
-    sortIndex: 862,
+    sortIndex: 846,
     name: "G8Chain Testnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -115557,7 +114399,7 @@ export const evmNetworks = [
   {
     id: "900",
     isTestnet: true,
-    sortIndex: 863,
+    sortIndex: 847,
     name: "Garizon Testnet Stage0",
     themeColor: "#b6ce4b",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/garizon.webp",
@@ -115586,7 +114428,7 @@ export const evmNetworks = [
   {
     id: "901",
     isTestnet: true,
-    sortIndex: 864,
+    sortIndex: 848,
     name: "Garizon Testnet Stage1",
     themeColor: "#b6ce4b",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/garizon.webp",
@@ -115615,7 +114457,7 @@ export const evmNetworks = [
   {
     id: "902",
     isTestnet: true,
-    sortIndex: 865,
+    sortIndex: 849,
     name: "Garizon Testnet Stage2",
     themeColor: "#b6ce4b",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/garizon.webp",
@@ -115644,7 +114486,7 @@ export const evmNetworks = [
   {
     id: "903",
     isTestnet: true,
-    sortIndex: 866,
+    sortIndex: 850,
     name: "Garizon Testnet Stage3",
     themeColor: "#b6ce4b",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/garizon.webp",
@@ -115673,7 +114515,7 @@ export const evmNetworks = [
   {
     id: "86",
     isTestnet: true,
-    sortIndex: 867,
+    sortIndex: 851,
     name: "GateChain Mainnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -115701,38 +114543,9 @@ export const evmNetworks = [
     isDefault: false,
   },
   {
-    id: "85",
-    isTestnet: true,
-    sortIndex: 868,
-    name: "GateChain Testnet",
-    themeColor: "#505050",
-    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
-    nativeToken: null,
-    tokens: [],
-    explorerUrl: "https://www.gatescan.org/testnet",
-    rpcs: [
-      {
-        url: "https://testnet.gatenode.cc",
-      },
-    ],
-    substrateChain: null,
-    balancesConfig: [
-      {
-        moduleType: "evm-native",
-        moduleConfig: {
-          symbol: "GT",
-          decimals: 18,
-          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/unknown.svg",
-        },
-      },
-    ],
-    balancesMetadata: [],
-    isDefault: false,
-  },
-  {
     id: "356256156",
     isTestnet: true,
-    sortIndex: 869,
+    sortIndex: 853,
     name: "Gather Testnet Network",
     themeColor: "#394edd",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/gather.svg",
@@ -115761,7 +114574,7 @@ export const evmNetworks = [
   {
     id: "266256",
     isTestnet: true,
-    sortIndex: 870,
+    sortIndex: 854,
     name: "Gear Zero Network Testnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -115790,7 +114603,7 @@ export const evmNetworks = [
   {
     id: "26",
     isTestnet: true,
-    sortIndex: 871,
+    sortIndex: 855,
     name: "Genesis L1 testnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -115819,7 +114632,7 @@ export const evmNetworks = [
   {
     id: "42801",
     isTestnet: true,
-    sortIndex: 872,
+    sortIndex: 856,
     name: "Gesoten Verse Testnet",
     themeColor: "#90fffb",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/gesoten.webp",
@@ -115848,7 +114661,7 @@ export const evmNetworks = [
   {
     id: "1452",
     isTestnet: true,
-    sortIndex: 873,
+    sortIndex: 857,
     name: "GIL Testnet",
     themeColor: "#a72247",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/gauss.svg",
@@ -115875,38 +114688,9 @@ export const evmNetworks = [
     isDefault: false,
   },
   {
-    id: "1881",
-    isTestnet: true,
-    sortIndex: 874,
-    name: "Gitshock Cartenz Testnet",
-    themeColor: "#7651ff",
-    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/gitshockchain.webp",
-    nativeToken: null,
-    tokens: [],
-    explorerUrl: "https://scan.cartenz.works",
-    rpcs: [
-      {
-        url: "https://rpc.cartenz.works",
-      },
-    ],
-    substrateChain: null,
-    balancesConfig: [
-      {
-        moduleType: "evm-native",
-        moduleConfig: {
-          symbol: "tGTFX",
-          decimals: 18,
-          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/unknown.svg",
-        },
-      },
-    ],
-    balancesMetadata: [],
-    isDefault: false,
-  },
-  {
     id: "10200",
     isTestnet: true,
-    sortIndex: 875,
+    sortIndex: 859,
     name: "Gnosis Chiado Testnet",
     themeColor: "#04795b",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/gnosis.webp",
@@ -115941,7 +114725,7 @@ export const evmNetworks = [
   {
     id: "31337",
     isTestnet: true,
-    sortIndex: 876,
+    sortIndex: 860,
     name: "GoChain Testnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -115971,7 +114755,7 @@ export const evmNetworks = [
   {
     id: "71401",
     isTestnet: true,
-    sortIndex: 877,
+    sortIndex: 861,
     name: "Godwoken Testnet v1",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -116003,7 +114787,7 @@ export const evmNetworks = [
   {
     id: "5",
     isTestnet: true,
-    sortIndex: 878,
+    sortIndex: 862,
     name: "Goerli",
     themeColor: "#8a92b2",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/5.svg",
@@ -116033,7 +114817,7 @@ export const evmNetworks = [
   {
     id: "6789",
     isTestnet: true,
-    sortIndex: 879,
+    sortIndex: 863,
     name: "Gold Smart Chain Mainnet",
     themeColor: "#fbfabd",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/stand.webp",
@@ -116062,7 +114846,7 @@ export const evmNetworks = [
   {
     id: "79879",
     isTestnet: true,
-    sortIndex: 880,
+    sortIndex: 864,
     name: "Gold Smart Chain Testnet",
     themeColor: "#fbfabd",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/standTestnet.webp",
@@ -116089,9 +114873,38 @@ export const evmNetworks = [
     isDefault: false,
   },
   {
+    id: "22324",
+    isTestnet: true,
+    sortIndex: 865,
+    name: "GoldXChain Testnet",
+    themeColor: "#505050",
+    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
+    nativeToken: null,
+    tokens: [],
+    explorerUrl: "https://testnet-explorer.goldxchain.io",
+    rpcs: [
+      {
+        url: "https://testnet-rpc.goldxchain.io",
+      },
+    ],
+    substrateChain: null,
+    balancesConfig: [
+      {
+        moduleType: "evm-native",
+        moduleConfig: {
+          symbol: "GOLDX",
+          decimals: 18,
+          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/unknown.svg",
+        },
+      },
+    ],
+    balancesMetadata: [],
+    isDefault: false,
+  },
+  {
     id: "10024",
     isTestnet: true,
-    sortIndex: 881,
+    sortIndex: 866,
     name: "Gon Chain",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -116130,38 +114943,9 @@ export const evmNetworks = [
     isDefault: false,
   },
   {
-    id: "32",
-    isTestnet: true,
-    sortIndex: 882,
-    name: "GoodData Testnet",
-    themeColor: "#505050",
-    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
-    nativeToken: null,
-    tokens: [],
-    explorerUrl: null,
-    rpcs: [
-      {
-        url: "https://test2.goodata.io",
-      },
-    ],
-    substrateChain: null,
-    balancesConfig: [
-      {
-        moduleType: "evm-native",
-        moduleConfig: {
-          symbol: "GooD",
-          decimals: 18,
-          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/unknown.svg",
-        },
-      },
-    ],
-    balancesMetadata: [],
-    isDefault: false,
-  },
-  {
     id: "50021",
     isTestnet: true,
-    sortIndex: 883,
+    sortIndex: 868,
     name: "GTON Testnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -116190,7 +114974,7 @@ export const evmNetworks = [
   {
     id: "373737",
     isTestnet: true,
-    sortIndex: 884,
+    sortIndex: 869,
     name: "HAPchain Testnet",
     themeColor: "#3fa9f4",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/hap.webp",
@@ -116219,7 +115003,7 @@ export const evmNetworks = [
   {
     id: "54211",
     isTestnet: true,
-    sortIndex: 885,
+    sortIndex: 870,
     name: "Haqq Chain Testnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -116248,7 +115032,7 @@ export const evmNetworks = [
   {
     id: "197710212031",
     isTestnet: true,
-    sortIndex: 886,
+    sortIndex: 871,
     name: "Haradev Testnet",
     themeColor: "#ffffff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/ntity.svg",
@@ -116277,7 +115061,7 @@ export const evmNetworks = [
   {
     id: "1666700000",
     isTestnet: true,
-    sortIndex: 887,
+    sortIndex: 872,
     name: "Harmony Testnet Shard 0",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -116306,7 +115090,7 @@ export const evmNetworks = [
   {
     id: "1666700001",
     isTestnet: true,
-    sortIndex: 888,
+    sortIndex: 873,
     name: "Harmony Testnet Shard 1",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -116333,96 +115117,9 @@ export const evmNetworks = [
     isDefault: false,
   },
   {
-    id: "230315",
-    isTestnet: true,
-    sortIndex: 889,
-    name: "HashKey Chain Testnet",
-    themeColor: "#4c54ba",
-    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/hsk.webp",
-    nativeToken: null,
-    tokens: [],
-    explorerUrl: "https://testnet.hashkeyscan.io",
-    rpcs: [
-      {
-        url: "https://testnet.hashkeychain/rpc",
-      },
-    ],
-    substrateChain: null,
-    balancesConfig: [
-      {
-        moduleType: "evm-native",
-        moduleConfig: {
-          symbol: "tHSK",
-          decimals: 18,
-          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/unknown.svg",
-        },
-      },
-    ],
-    balancesMetadata: [],
-    isDefault: false,
-  },
-  {
-    id: "234666",
-    isTestnet: true,
-    sortIndex: 890,
-    name: "Haymo Testnet",
-    themeColor: "#505050",
-    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
-    nativeToken: null,
-    tokens: [],
-    explorerUrl: null,
-    rpcs: [
-      {
-        url: "https://testnet1.haymo.network",
-      },
-    ],
-    substrateChain: null,
-    balancesConfig: [
-      {
-        moduleType: "evm-native",
-        moduleConfig: {
-          symbol: "HYM",
-          decimals: 18,
-          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/unknown.svg",
-        },
-      },
-    ],
-    balancesMetadata: [],
-    isDefault: false,
-  },
-  {
-    id: "7878",
-    isTestnet: true,
-    sortIndex: 891,
-    name: "Hazlor Testnet",
-    themeColor: "#505050",
-    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
-    nativeToken: null,
-    tokens: [],
-    explorerUrl: "https://explorer.hazlor.com",
-    rpcs: [
-      {
-        url: "https://hatlas.rpc.hazlor.com:8545",
-      },
-    ],
-    substrateChain: null,
-    balancesConfig: [
-      {
-        moduleType: "evm-native",
-        moduleConfig: {
-          symbol: "TSCAS",
-          decimals: 18,
-          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/unknown.svg",
-        },
-      },
-    ],
-    balancesMetadata: [],
-    isDefault: false,
-  },
-  {
     id: "297",
     isTestnet: true,
-    sortIndex: 892,
+    sortIndex: 877,
     name: "Hedera Previewnet",
     themeColor: "#ffffff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/hedera.webp",
@@ -116451,7 +115148,7 @@ export const evmNetworks = [
   {
     id: "296",
     isTestnet: true,
-    sortIndex: 893,
+    sortIndex: 878,
     name: "Hedera Testnet",
     themeColor: "#ffffff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/hedera.webp",
@@ -116480,7 +115177,7 @@ export const evmNetworks = [
   {
     id: "666888",
     isTestnet: true,
-    sortIndex: 894,
+    sortIndex: 879,
     name: "Hela Official Runtime Testnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -116509,7 +115206,7 @@ export const evmNetworks = [
   {
     id: "269",
     isTestnet: true,
-    sortIndex: 895,
+    sortIndex: 880,
     name: "High Performance Blockchain",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -116539,7 +115236,7 @@ export const evmNetworks = [
   {
     id: "5729",
     isTestnet: true,
-    sortIndex: 896,
+    sortIndex: 881,
     name: "Hika Network Testnet",
     themeColor: "#fcfbfc",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/hik.webp",
@@ -116566,9 +115263,38 @@ export const evmNetworks = [
     isDefault: false,
   },
   {
+    id: "20482050",
+    isTestnet: true,
+    sortIndex: 882,
+    name: "Hokum Testnet",
+    themeColor: "#ffffff",
+    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/hokum.webp",
+    nativeToken: null,
+    tokens: [],
+    explorerUrl: "https://testnet-explorer.hokum.gg",
+    rpcs: [
+      {
+        url: "https://testnet.hokum.gg",
+      },
+    ],
+    substrateChain: null,
+    balancesConfig: [
+      {
+        moduleType: "evm-native",
+        moduleConfig: {
+          symbol: "ETH",
+          decimals: 18,
+          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/eth.svg",
+        },
+      },
+    ],
+    balancesMetadata: [],
+    isDefault: false,
+  },
+  {
     id: "17000",
     isTestnet: true,
-    sortIndex: 897,
+    sortIndex: 883,
     name: "Holesky",
     themeColor: "#ffffff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/ethereum.webp",
@@ -116600,7 +115326,7 @@ export const evmNetworks = [
   {
     id: "170",
     isTestnet: true,
-    sortIndex: 898,
+    sortIndex: 884,
     name: "HOO Smart Chain Testnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -116629,7 +115355,7 @@ export const evmNetworks = [
   {
     id: "1663",
     isTestnet: true,
-    sortIndex: 899,
+    sortIndex: 885,
     name: "Horizen Gobi Testnet",
     themeColor: "#0f9ee4",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/eon.webp",
@@ -116661,7 +115387,7 @@ export const evmNetworks = [
   {
     id: "4444",
     isTestnet: true,
-    sortIndex: 900,
+    sortIndex: 886,
     name: "Htmlcoin Mainnet",
     themeColor: "#f7a72c",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/htmlcoin.webp",
@@ -116691,7 +115417,7 @@ export const evmNetworks = [
   {
     id: "1273227453",
     isTestnet: true,
-    sortIndex: 901,
+    sortIndex: 887,
     name: "HUMAN Protocol",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -116720,7 +115446,7 @@ export const evmNetworks = [
   {
     id: "14853",
     isTestnet: true,
-    sortIndex: 902,
+    sortIndex: 888,
     name: "Humanode Testnet 5 Israfel",
     themeColor: "#ffb687",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/humanode.webp",
@@ -116749,7 +115475,7 @@ export const evmNetworks = [
   {
     id: "4139",
     isTestnet: true,
-    sortIndex: 903,
+    sortIndex: 889,
     name: "Humans.ai Testnet",
     themeColor: "#ffffff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/humans-dark.webp",
@@ -116776,38 +115502,9 @@ export const evmNetworks = [
     isDefault: false,
   },
   {
-    id: "256",
-    isTestnet: true,
-    sortIndex: 904,
-    name: "Huobi ECO Chain Testnet",
-    themeColor: "#505050",
-    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
-    nativeToken: null,
-    tokens: [],
-    explorerUrl: null,
-    rpcs: [
-      {
-        url: "https://http-testnet.hecochain.com",
-      },
-    ],
-    substrateChain: null,
-    balancesConfig: [
-      {
-        moduleType: "evm-native",
-        moduleConfig: {
-          symbol: "htt",
-          decimals: 18,
-          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/unknown.svg",
-        },
-      },
-    ],
-    balancesMetadata: [],
-    isDefault: false,
-  },
-  {
     id: "2468",
     isTestnet: true,
-    sortIndex: 905,
+    sortIndex: 891,
     name: "Hybrid Chain Network Mainnet",
     themeColor: "#010ce0",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/hybrid.webp",
@@ -116837,18 +115534,18 @@ export const evmNetworks = [
     isDefault: false,
   },
   {
-    id: "2458",
+    id: "13371",
     isTestnet: true,
-    sortIndex: 906,
-    name: "Hybrid Chain Network Testnet",
-    themeColor: "#010ce0",
-    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/hybrid.webp",
+    sortIndex: 895,
+    name: "Immutable zkEVM",
+    themeColor: "#ffffff",
+    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/immutable.webp",
     nativeToken: null,
     tokens: [],
-    explorerUrl: "https://testnet.hybridscan.ai",
+    explorerUrl: "https://explorer.immutable.com",
     rpcs: [
       {
-        url: "https://rpc-testnet.hybridchain.ai/",
+        url: "https://rpc.immutable.com",
       },
     ],
     substrateChain: null,
@@ -116856,36 +115553,7 @@ export const evmNetworks = [
       {
         moduleType: "evm-native",
         moduleConfig: {
-          symbol: "tHRC",
-          decimals: 18,
-          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/unknown.svg",
-        },
-      },
-    ],
-    balancesMetadata: [],
-    isDefault: false,
-  },
-  {
-    id: "400",
-    isTestnet: true,
-    sortIndex: 908,
-    name: "HyperonChain TestNet",
-    themeColor: "#2a5dee",
-    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/hyperonchain.webp",
-    nativeToken: null,
-    tokens: [],
-    explorerUrl: "https://testnet.hyperonchain.com",
-    rpcs: [
-      {
-        url: "https://testnet-rpc.hyperonchain.com",
-      },
-    ],
-    substrateChain: null,
-    balancesConfig: [
-      {
-        moduleType: "evm-native",
-        moduleConfig: {
-          symbol: "HPN",
+          symbol: "IMX",
           decimals: 18,
           logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/unknown.svg",
         },
@@ -116897,7 +115565,7 @@ export const evmNetworks = [
   {
     id: "15003",
     isTestnet: true,
-    sortIndex: 909,
+    sortIndex: 896,
     name: "Immutable zkEVM Devnet",
     themeColor: "#ffffff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/immutable.webp",
@@ -116926,7 +115594,7 @@ export const evmNetworks = [
   {
     id: "13473",
     isTestnet: true,
-    sortIndex: 910,
+    sortIndex: 897,
     name: "Immutable zkEVM Testnet",
     themeColor: "#ffffff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/immutable.webp",
@@ -116953,73 +115621,9 @@ export const evmNetworks = [
     isDefault: false,
   },
   {
-    id: "9819",
-    isTestnet: true,
-    sortIndex: 911,
-    name: "IMPERIUM MAINNET",
-    themeColor: "#e1b408",
-    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/imp.webp",
-    nativeToken: null,
-    tokens: [],
-    explorerUrl: "https://impscan.com",
-    rpcs: [
-      {
-        url: "https://data-aws-mainnet.imperiumchain.com",
-      },
-      {
-        url: "https://data-aws2-mainnet.imperiumchain.com",
-      },
-    ],
-    substrateChain: null,
-    balancesConfig: [
-      {
-        moduleType: "evm-native",
-        moduleConfig: {
-          symbol: "IMP",
-          decimals: 18,
-          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/unknown.svg",
-        },
-      },
-    ],
-    balancesMetadata: [],
-    isDefault: false,
-  },
-  {
-    id: "9818",
-    isTestnet: true,
-    sortIndex: 912,
-    name: "IMPERIUM TESTNET",
-    themeColor: "#e1b408",
-    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/timp.webp",
-    nativeToken: null,
-    tokens: [],
-    explorerUrl: "https://network.impscan.com",
-    rpcs: [
-      {
-        url: "https://data-aws-testnet.imperiumchain.com",
-      },
-      {
-        url: "https://data-aws2-testnet.imperiumchain.com",
-      },
-    ],
-    substrateChain: null,
-    balancesConfig: [
-      {
-        moduleType: "evm-native",
-        moduleConfig: {
-          symbol: "tIMP",
-          decimals: 18,
-          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/unknown.svg",
-        },
-      },
-    ],
-    balancesMetadata: [],
-    isDefault: false,
-  },
-  {
     id: "5555558",
     isTestnet: true,
-    sortIndex: 913,
+    sortIndex: 898,
     name: "Imversed Testnet",
     themeColor: "#6d76e7",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/imversed.webp",
@@ -117051,7 +115655,7 @@ export const evmNetworks = [
   {
     id: "4690",
     isTestnet: true,
-    sortIndex: 916,
+    sortIndex: 901,
     name: "IoTeX Network Testnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -117080,7 +115684,7 @@ export const evmNetworks = [
   {
     id: "16688",
     isTestnet: true,
-    sortIndex: 918,
+    sortIndex: 903,
     name: "IRIShub Testnet",
     themeColor: "#1873e1",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/nyancat.webp",
@@ -117109,7 +115713,7 @@ export const evmNetworks = [
   {
     id: "88888",
     isTestnet: true,
-    sortIndex: 919,
+    sortIndex: 904,
     name: "IVAR Chain Mainnet",
     themeColor: "#a67c52",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/ivar.svg",
@@ -117138,7 +115742,7 @@ export const evmNetworks = [
   {
     id: "16888",
     isTestnet: true,
-    sortIndex: 920,
+    sortIndex: 905,
     name: "IVAR Chain Testnet",
     themeColor: "#a67c52",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/ivar.svg",
@@ -117167,7 +115771,7 @@ export const evmNetworks = [
   {
     id: "66988",
     isTestnet: true,
-    sortIndex: 921,
+    sortIndex: 906,
     name: "Janus Testnet",
     themeColor: "#5879e4",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/janusnetwork.webp",
@@ -117196,7 +115800,7 @@ export const evmNetworks = [
   {
     id: "10081",
     isTestnet: true,
-    sortIndex: 922,
+    sortIndex: 907,
     name: "Japan Open Chain Testnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -117226,38 +115830,9 @@ export const evmNetworks = [
     isDefault: false,
   },
   {
-    id: "99415706",
-    isTestnet: true,
-    sortIndex: 923,
-    name: "Joys Digital TestNet",
-    themeColor: "#505050",
-    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
-    nativeToken: null,
-    tokens: [],
-    explorerUrl: null,
-    rpcs: [
-      {
-        url: "https://toys.joys.cash/",
-      },
-    ],
-    substrateChain: null,
-    balancesConfig: [
-      {
-        moduleType: "evm-native",
-        moduleConfig: {
-          symbol: "TOYS",
-          decimals: 18,
-          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/unknown.svg",
-        },
-      },
-    ],
-    balancesMetadata: [],
-    isDefault: false,
-  },
-  {
     id: "669",
     isTestnet: true,
-    sortIndex: 924,
+    sortIndex: 909,
     name: "JuncaChain testnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -117284,38 +115859,9 @@ export const evmNetworks = [
     isDefault: false,
   },
   {
-    id: "104",
-    isTestnet: true,
-    sortIndex: 926,
-    name: "Kaiba Lightning Chain Testnet",
-    themeColor: "#94989b",
-    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/kaiba.webp",
-    nativeToken: null,
-    tokens: [],
-    explorerUrl: "https://kaibascan.io",
-    rpcs: [
-      {
-        url: "https://klc.live/",
-      },
-    ],
-    substrateChain: null,
-    balancesConfig: [
-      {
-        moduleType: "evm-native",
-        moduleConfig: {
-          symbol: "tKAIBA",
-          decimals: 18,
-          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/unknown.svg",
-        },
-      },
-    ],
-    balancesMetadata: [],
-    isDefault: false,
-  },
-  {
     id: "3889",
     isTestnet: true,
-    sortIndex: 927,
+    sortIndex: 912,
     name: "KalyChain Testnet",
     themeColor: "#d7a015",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/kalychain.webp",
@@ -117344,7 +115890,7 @@ export const evmNetworks = [
   {
     id: "222000222",
     isTestnet: true,
-    sortIndex: 928,
+    sortIndex: 913,
     name: "Kanazawa",
     themeColor: "#e71845",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/meld.webp",
@@ -117373,7 +115919,7 @@ export const evmNetworks = [
   {
     id: "596",
     isTestnet: true,
-    sortIndex: 930,
+    sortIndex: 915,
     name: "Karura Network Testnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -117402,7 +115948,7 @@ export const evmNetworks = [
   {
     id: "2221",
     isTestnet: true,
-    sortIndex: 932,
+    sortIndex: 916,
     name: "Kava Testnet",
     themeColor: "#ff564f",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/kava.svg",
@@ -117412,9 +115958,6 @@ export const evmNetworks = [
     rpcs: [
       {
         url: "https://evm.testnet.kava.io",
-      },
-      {
-        url: "https://kava-evm-testnet.rpc.thirdweb.com",
       },
     ],
     substrateChain: null,
@@ -117434,7 +115977,7 @@ export const evmNetworks = [
   {
     id: "322",
     isTestnet: true,
-    sortIndex: 933,
+    sortIndex: 917,
     name: "KCC Testnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -117461,38 +116004,9 @@ export const evmNetworks = [
     isDefault: false,
   },
   {
-    id: "420666",
-    isTestnet: true,
-    sortIndex: 934,
-    name: "Kekchain (kektest)",
-    themeColor: "#2e7632",
-    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/kek.svg",
-    nativeToken: null,
-    tokens: [],
-    explorerUrl: "https://testnet-explorer.kekchain.com",
-    rpcs: [
-      {
-        url: "https://testnet.kekchain.com",
-      },
-    ],
-    substrateChain: null,
-    balancesConfig: [
-      {
-        moduleType: "evm-native",
-        moduleConfig: {
-          symbol: "tKEK",
-          decimals: 18,
-          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/unknown.svg",
-        },
-      },
-    ],
-    balancesMetadata: [],
-    isDefault: false,
-  },
-  {
     id: "1804",
     isTestnet: true,
-    sortIndex: 935,
+    sortIndex: 918,
     name: "Kerleano",
     themeColor: "#91b265",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/pocr.webp",
@@ -117519,67 +116033,9 @@ export const evmNetworks = [
     isDefault: false,
   },
   {
-    id: "1337802",
-    isTestnet: true,
-    sortIndex: 936,
-    name: "Kiln",
-    themeColor: "#ffffff",
-    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/ethereum.webp",
-    nativeToken: null,
-    tokens: [],
-    explorerUrl: "https://explorer.kiln.themerge.dev",
-    rpcs: [
-      {
-        url: "https://rpc.kiln.themerge.dev",
-      },
-    ],
-    substrateChain: null,
-    balancesConfig: [
-      {
-        moduleType: "evm-native",
-        moduleConfig: {
-          symbol: "ETH",
-          decimals: 18,
-          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/eth.svg",
-        },
-      },
-    ],
-    balancesMetadata: [],
-    isDefault: false,
-  },
-  {
-    id: "1337702",
-    isTestnet: true,
-    sortIndex: 938,
-    name: "Kintsugi",
-    themeColor: "#505050",
-    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
-    nativeToken: null,
-    tokens: [],
-    explorerUrl: "https://explorer.kintsugi.themerge.dev",
-    rpcs: [
-      {
-        url: "https://rpc.kintsugi.themerge.dev",
-      },
-    ],
-    substrateChain: null,
-    balancesConfig: [
-      {
-        moduleType: "evm-native",
-        moduleConfig: {
-          symbol: "kiETH",
-          decimals: 18,
-          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/unknown.svg",
-        },
-      },
-    ],
-    balancesMetadata: [],
-    isDefault: false,
-  },
-  {
     id: "2037",
     isTestnet: true,
-    sortIndex: 940,
+    sortIndex: 923,
     name: "Kiwi Subnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -117608,7 +116064,7 @@ export const evmNetworks = [
   {
     id: "1001",
     isTestnet: true,
-    sortIndex: 941,
+    sortIndex: 924,
     name: "Klaytn Testnet Baobab",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -117635,9 +116091,38 @@ export const evmNetworks = [
     isDefault: false,
   },
   {
+    id: "1998",
+    isTestnet: true,
+    sortIndex: 925,
+    name: "Kyoto Testnet",
+    themeColor: "#505050",
+    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
+    nativeToken: null,
+    tokens: [],
+    explorerUrl: "https://testnet.kyotoscan.io",
+    rpcs: [
+      {
+        url: "https://rpc.testnet.kyotoprotocol.io:8545",
+      },
+    ],
+    substrateChain: null,
+    balancesConfig: [
+      {
+        moduleType: "evm-native",
+        moduleConfig: {
+          symbol: "KYOTO",
+          decimals: 18,
+          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/unknown.svg",
+        },
+      },
+    ],
+    balancesMetadata: [],
+    isDefault: false,
+  },
+  {
     id: "226",
     isTestnet: true,
-    sortIndex: 942,
+    sortIndex: 926,
     name: "LACHAIN Testnet",
     themeColor: "#5e48bf",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/lachain-io.webp",
@@ -117666,7 +116151,7 @@ export const evmNetworks = [
   {
     id: "92001",
     isTestnet: true,
-    sortIndex: 943,
+    sortIndex: 927,
     name: "Lambda Testnet",
     themeColor: "#b92c55",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/lambda.webp",
@@ -117693,18 +116178,18 @@ export const evmNetworks = [
     isDefault: false,
   },
   {
-    id: "172",
+    id: "6660",
     isTestnet: true,
-    sortIndex: 944,
-    name: "Latam-Blockchain Resil Testnet",
+    sortIndex: 929,
+    name: "Latest Chain Testnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
     nativeToken: null,
     tokens: [],
-    explorerUrl: null,
+    explorerUrl: "http://testnet.latestchain.io",
     rpcs: [
       {
-        url: "https://rpc.latam-blockchain.com",
+        url: "https://testnet-rpc.latestcoin.io",
       },
     ],
     substrateChain: null,
@@ -117712,7 +116197,7 @@ export const evmNetworks = [
       {
         moduleType: "evm-native",
         moduleConfig: {
-          symbol: "usd",
+          symbol: "LATEST",
           decimals: 18,
           logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/unknown.svg",
         },
@@ -117724,7 +116209,7 @@ export const evmNetworks = [
   {
     id: "418",
     isTestnet: true,
-    sortIndex: 945,
+    sortIndex: 930,
     name: "LaTestnet",
     themeColor: "#5e48bf",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/lachain-network.webp",
@@ -117756,7 +116241,7 @@ export const evmNetworks = [
   {
     id: "1891",
     isTestnet: true,
-    sortIndex: 946,
+    sortIndex: 931,
     name: "Lightlink Pegasus Testnet",
     themeColor: "#3cbaff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/lightlink.webp",
@@ -117765,10 +116250,7 @@ export const evmNetworks = [
     explorerUrl: "https://pegasus.lightlink.io",
     rpcs: [
       {
-        url: "https://replicator-01.pegasus.lightlink.io/rpc/v1",
-      },
-      {
-        url: "https://replicator-02.pegasus.lightlink.io/rpc/v1",
+        url: "https://replicator.pegasus.lightlink.io/rpc/v1",
       },
     ],
     substrateChain: null,
@@ -117786,38 +116268,9 @@ export const evmNetworks = [
     isDefault: false,
   },
   {
-    id: "162",
-    isTestnet: true,
-    sortIndex: 947,
-    name: "Lightstreams Testnet",
-    themeColor: "#505050",
-    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
-    nativeToken: null,
-    tokens: [],
-    explorerUrl: null,
-    rpcs: [
-      {
-        url: "https://node.sirius.lightstreams.io",
-      },
-    ],
-    substrateChain: null,
-    balancesConfig: [
-      {
-        moduleType: "evm-native",
-        moduleConfig: {
-          symbol: "PHT",
-          decimals: 18,
-          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/unknown.svg",
-        },
-      },
-    ],
-    balancesMetadata: [],
-    isDefault: false,
-  },
-  {
     id: "59140",
     isTestnet: true,
-    sortIndex: 948,
+    sortIndex: 932,
     name: "Linea Testnet",
     themeColor: "#ffffff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/linea.svg",
@@ -117844,38 +116297,9 @@ export const evmNetworks = [
     isDefault: false,
   },
   {
-    id: "385",
-    isTestnet: true,
-    sortIndex: 949,
-    name: "Lisinski",
-    themeColor: "#505050",
-    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
-    nativeToken: null,
-    tokens: [],
-    explorerUrl: null,
-    rpcs: [
-      {
-        url: "https://rpc-bitfalls1.lisinski.online",
-      },
-    ],
-    substrateChain: null,
-    balancesConfig: [
-      {
-        moduleType: "evm-native",
-        moduleConfig: {
-          symbol: "LISINS",
-          decimals: 18,
-          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/unknown.svg",
-        },
-      },
-    ],
-    balancesMetadata: [],
-    isDefault: false,
-  },
-  {
     id: "800",
     isTestnet: true,
-    sortIndex: 953,
+    sortIndex: 937,
     name: "Lucid Blockchain",
     themeColor: "#44d5f8",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/lucid.webp",
@@ -117904,7 +116328,7 @@ export const evmNetworks = [
   {
     id: "4201",
     isTestnet: true,
-    sortIndex: 954,
+    sortIndex: 938,
     name: "LUKSO Testnet",
     themeColor: "#513ba7",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/lukso.webp",
@@ -117933,7 +116357,7 @@ export const evmNetworks = [
   {
     id: "51178",
     isTestnet: true,
-    sortIndex: 955,
+    sortIndex: 939,
     name: "Lumoz Testnet Alpha",
     themeColor: "#befe00",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/opside-new.webp",
@@ -117965,7 +116389,7 @@ export const evmNetworks = [
   {
     id: "7860",
     isTestnet: true,
-    sortIndex: 956,
+    sortIndex: 940,
     name: "MaalChain Testnet",
     themeColor: "#034485",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/maal-test.webp",
@@ -117997,7 +116421,7 @@ export const evmNetworks = [
   {
     id: "2016",
     isTestnet: true,
-    sortIndex: 957,
+    sortIndex: 941,
     name: "MainnetZ Mainnet",
     themeColor: "#fdf8ec",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/mainnetz.webp",
@@ -118029,7 +116453,7 @@ export const evmNetworks = [
   {
     id: "9768",
     isTestnet: true,
-    sortIndex: 958,
+    sortIndex: 942,
     name: "MainnetZ Testnet",
     themeColor: "#fdf8ec",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/mainnetzTestnet.webp",
@@ -118058,7 +116482,7 @@ export const evmNetworks = [
   {
     id: "8898",
     isTestnet: true,
-    sortIndex: 959,
+    sortIndex: 943,
     name: "Mammoth Mainnet",
     themeColor: "#682979",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/mmt.webp",
@@ -118091,9 +116515,38 @@ export const evmNetworks = [
     isDefault: false,
   },
   {
+    id: "595",
+    isTestnet: true,
+    sortIndex: 944,
+    name: "Mandala",
+    themeColor: "#505050",
+    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
+    nativeToken: null,
+    tokens: [],
+    explorerUrl: null,
+    rpcs: [
+      {
+        url: "https://tc7-eth.aca-dev.network",
+      },
+    ],
+    substrateChain: null,
+    balancesConfig: [
+      {
+        moduleType: "evm-native",
+        moduleConfig: {
+          symbol: "mACA",
+          decimals: 18,
+          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/unknown.svg",
+        },
+      },
+    ],
+    balancesMetadata: [],
+    isDefault: true,
+  },
+  {
     id: "3441005",
     isTestnet: true,
-    sortIndex: 960,
+    sortIndex: 945,
     name: "Manta Pacific Testnet",
     themeColor: "#e76abd",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/manta.webp",
@@ -118122,7 +116575,7 @@ export const evmNetworks = [
   {
     id: "96970",
     isTestnet: true,
-    sortIndex: 961,
+    sortIndex: 946,
     name: "Mantis Testnet (Hexapod)",
     themeColor: "#bdae3c",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/mantis.webp",
@@ -118157,7 +116610,7 @@ export const evmNetworks = [
   {
     id: "5003",
     isTestnet: true,
-    sortIndex: 962,
+    sortIndex: 947,
     name: "Mantle Sepolia Testnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -118186,7 +116639,7 @@ export const evmNetworks = [
   {
     id: "5001",
     isTestnet: true,
-    sortIndex: 963,
+    sortIndex: 948,
     name: "Mantle Testnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -118215,7 +116668,7 @@ export const evmNetworks = [
   {
     id: "212",
     isTestnet: true,
-    sortIndex: 964,
+    sortIndex: 949,
     name: "MAP Makalu",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -118242,38 +116695,9 @@ export const evmNetworks = [
     isDefault: false,
   },
   {
-    id: "1140",
-    isTestnet: true,
-    sortIndex: 965,
-    name: "MathChain Testnet",
-    themeColor: "#505050",
-    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
-    nativeToken: null,
-    tokens: [],
-    explorerUrl: null,
-    rpcs: [
-      {
-        url: "https://galois-hk.maiziqianbao.net/rpc",
-      },
-    ],
-    substrateChain: null,
-    balancesConfig: [
-      {
-        moduleType: "evm-native",
-        moduleConfig: {
-          symbol: "MATH",
-          decimals: 18,
-          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/unknown.svg",
-        },
-      },
-    ],
-    balancesMetadata: [],
-    isDefault: false,
-  },
-  {
     id: "10201",
     isTestnet: true,
-    sortIndex: 966,
+    sortIndex: 951,
     name: "MaxxChain Mainnet",
     themeColor: "#ffffff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/pwr.webp",
@@ -118307,38 +116731,9 @@ export const evmNetworks = [
     isDefault: false,
   },
   {
-    id: "8029",
-    isTestnet: true,
-    sortIndex: 968,
-    name: "MDGL Testnet",
-    themeColor: "#505050",
-    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
-    nativeToken: null,
-    tokens: [],
-    explorerUrl: null,
-    rpcs: [
-      {
-        url: "https://testnet.mdgl.io",
-      },
-    ],
-    substrateChain: null,
-    balancesConfig: [
-      {
-        moduleType: "evm-native",
-        moduleConfig: {
-          symbol: "MDGLT",
-          decimals: 18,
-          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/unknown.svg",
-        },
-      },
-    ],
-    balancesMetadata: [],
-    isDefault: false,
-  },
-  {
     id: "985",
     isTestnet: true,
-    sortIndex: 969,
+    sortIndex: 954,
     name: "Memo Smart Chain Mainnet",
     themeColor: "#f6f8fe",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/memo.webp",
@@ -118367,7 +116762,7 @@ export const evmNetworks = [
   {
     id: "12",
     isTestnet: true,
-    sortIndex: 970,
+    sortIndex: 955,
     name: "Metadium Testnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -118394,38 +116789,9 @@ export const evmNetworks = [
     isDefault: false,
   },
   {
-    id: "16001",
-    isTestnet: true,
-    sortIndex: 971,
-    name: "MetaDot Testnet",
-    themeColor: "#505050",
-    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
-    nativeToken: null,
-    tokens: [],
-    explorerUrl: null,
-    rpcs: [
-      {
-        url: "https://testnet.metadot.network",
-      },
-    ],
-    substrateChain: null,
-    balancesConfig: [
-      {
-        moduleType: "evm-native",
-        moduleConfig: {
-          symbol: "MTTest",
-          decimals: 18,
-          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/unknown.svg",
-        },
-      },
-    ],
-    balancesMetadata: [],
-    isDefault: false,
-  },
-  {
     id: "2124",
     isTestnet: true,
-    sortIndex: 972,
+    sortIndex: 957,
     name: "Metaplayerone Dubai Testnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -118454,7 +116820,7 @@ export const evmNetworks = [
   {
     id: "82",
     isTestnet: true,
-    sortIndex: 974,
+    sortIndex: 959,
     name: "Meter Mainnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -118603,7 +116969,7 @@ export const evmNetworks = [
   {
     id: "83",
     isTestnet: true,
-    sortIndex: 975,
+    sortIndex: 960,
     name: "Meter Testnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -118632,7 +116998,7 @@ export const evmNetworks = [
   {
     id: "599",
     isTestnet: true,
-    sortIndex: 976,
+    sortIndex: 961,
     name: "Metis Goerli Testnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -118661,7 +117027,7 @@ export const evmNetworks = [
   {
     id: "4759",
     isTestnet: true,
-    sortIndex: 977,
+    sortIndex: 962,
     name: "MEVerse Chain Testnet",
     themeColor: "#fd722f",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/meverse.webp",
@@ -118688,38 +117054,9 @@ export const evmNetworks = [
     isDefault: false,
   },
   {
-    id: "200202",
-    isTestnet: true,
-    sortIndex: 978,
-    name: "Milkomeda A1 Testnet",
-    themeColor: "#f1983e",
-    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/milkomeda.svg",
-    nativeToken: null,
-    tokens: [],
-    explorerUrl: "https://explorer-devnet-algorand-rollup.a1.milkomeda.com",
-    rpcs: [
-      {
-        url: "https://rpc-devnet-algorand-rollup.a1.milkomeda.com",
-      },
-    ],
-    substrateChain: null,
-    balancesConfig: [
-      {
-        moduleType: "evm-native",
-        moduleConfig: {
-          symbol: "mTAlgo",
-          decimals: 18,
-          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/unknown.svg",
-        },
-      },
-    ],
-    balancesMetadata: [],
-    isDefault: false,
-  },
-  {
     id: "200101",
     isTestnet: true,
-    sortIndex: 979,
+    sortIndex: 963,
     name: "Milkomeda C1 Testnet",
     themeColor: "#f1983e",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/milkomeda.svg",
@@ -118748,7 +117085,7 @@ export const evmNetworks = [
   {
     id: "9977",
     isTestnet: true,
-    sortIndex: 980,
+    sortIndex: 964,
     name: "Mind Smart Chain Testnet",
     themeColor: "#bbac54",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/mindchain.webp",
@@ -118777,7 +117114,7 @@ export const evmNetworks = [
   {
     id: "1079",
     isTestnet: true,
-    sortIndex: 981,
+    sortIndex: 965,
     name: "Mintara Testnet",
     themeColor: "#00a892",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/mintara.webp",
@@ -118804,38 +117141,9 @@ export const evmNetworks = [
     isDefault: false,
   },
   {
-    id: "201",
-    isTestnet: true,
-    sortIndex: 982,
-    name: "MOAC testnet",
-    themeColor: "#505050",
-    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
-    nativeToken: null,
-    tokens: [],
-    explorerUrl: "https://testnet.moac.io",
-    rpcs: [
-      {
-        url: "https://gateway.moac.io/testnet",
-      },
-    ],
-    substrateChain: null,
-    balancesConfig: [
-      {
-        moduleType: "evm-native",
-        moduleConfig: {
-          symbol: "mc",
-          decimals: 18,
-          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/unknown.svg",
-        },
-      },
-    ],
-    balancesMetadata: [],
-    isDefault: false,
-  },
-  {
     id: "919",
     isTestnet: true,
-    sortIndex: 983,
+    sortIndex: 967,
     name: "Mode Testnet",
     themeColor: "#ffffff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/modeTestnet.webp",
@@ -118864,7 +117172,7 @@ export const evmNetworks = [
   {
     id: "1287",
     isTestnet: true,
-    sortIndex: 985,
+    sortIndex: 969,
     name: "Moonbase Alpha",
     themeColor: "#4cb1b3",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/moonbase-alpha-testnet.svg",
@@ -118899,7 +117207,7 @@ export const evmNetworks = [
   {
     id: "2199",
     isTestnet: true,
-    sortIndex: 986,
+    sortIndex: 970,
     name: "Moonsama Network",
     themeColor: "#4d0ea7",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/msn.webp",
@@ -118927,9 +117235,41 @@ export const evmNetworks = [
     isDefault: false,
   },
   {
+    id: "63",
+    isTestnet: true,
+    sortIndex: 971,
+    name: "Mordor Testnet",
+    themeColor: "#505050",
+    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
+    nativeToken: null,
+    tokens: [],
+    explorerUrl: "https://etc-mordor.blockscout.com",
+    rpcs: [
+      {
+        url: "https://rpc.mordor.etccooperative.org",
+      },
+      {
+        url: "https://geth-mordor.etc-network.info",
+      },
+    ],
+    substrateChain: null,
+    balancesConfig: [
+      {
+        moduleType: "evm-native",
+        moduleConfig: {
+          symbol: "METC",
+          decimals: 18,
+          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/unknown.svg",
+        },
+      },
+    ],
+    balancesMetadata: [],
+    isDefault: false,
+  },
+  {
     id: "2710",
     isTestnet: true,
-    sortIndex: 987,
+    sortIndex: 972,
     name: "Morph Testnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -118959,7 +117299,7 @@ export const evmNetworks = [
   {
     id: "80001",
     isTestnet: true,
-    sortIndex: 988,
+    sortIndex: 973,
     name: "Mumbai",
     themeColor: "#8347e6",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/polygon.webp",
@@ -118994,7 +117334,7 @@ export const evmNetworks = [
   {
     id: "5167003",
     isTestnet: true,
-    sortIndex: 989,
+    sortIndex: 974,
     name: "MXC Wannsee zkEVM Testnet",
     themeColor: "#ee3678",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/mxc.webp",
@@ -119021,96 +117361,9 @@ export const evmNetworks = [
     isDefault: false,
   },
   {
-    id: "9999",
-    isTestnet: true,
-    sortIndex: 990,
-    name: "myOwn Testnet",
-    themeColor: "#505050",
-    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
-    nativeToken: null,
-    tokens: [],
-    explorerUrl: null,
-    rpcs: [
-      {
-        url: "https://geth.dev.bccloud.net",
-      },
-    ],
-    substrateChain: null,
-    balancesConfig: [
-      {
-        moduleType: "evm-native",
-        moduleConfig: {
-          symbol: "MYN",
-          decimals: 18,
-          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/unknown.svg",
-        },
-      },
-    ],
-    balancesMetadata: [],
-    isDefault: false,
-  },
-  {
-    id: "4062",
-    isTestnet: true,
-    sortIndex: 992,
-    name: "Nahmii 3 Testnet",
-    themeColor: "#ec1c9f",
-    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/nahmii.webp",
-    nativeToken: null,
-    tokens: [],
-    explorerUrl: "https://explorer.testnet.n3.nahmii.io",
-    rpcs: [
-      {
-        url: "https://ngeth.testnet.n3.nahmii.io",
-      },
-    ],
-    substrateChain: null,
-    balancesConfig: [
-      {
-        moduleType: "evm-native",
-        moduleConfig: {
-          symbol: "ETH",
-          decimals: 18,
-          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/eth.svg",
-        },
-      },
-    ],
-    balancesMetadata: [],
-    isDefault: false,
-  },
-  {
-    id: "5553",
-    isTestnet: true,
-    sortIndex: 993,
-    name: "Nahmii Testnet",
-    themeColor: "#ec1c9f",
-    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/nahmii.webp",
-    nativeToken: null,
-    tokens: [],
-    explorerUrl: "https://explorer.testnet.nahmii.io",
-    rpcs: [
-      {
-        url: "https://l2.testnet.nahmii.io",
-      },
-    ],
-    substrateChain: null,
-    balancesConfig: [
-      {
-        moduleType: "evm-native",
-        moduleConfig: {
-          symbol: "ETH",
-          decimals: 18,
-          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/eth.svg",
-        },
-      },
-    ],
-    balancesMetadata: [],
-    isDefault: false,
-  },
-  {
     id: "333333",
     isTestnet: true,
-    sortIndex: 994,
+    sortIndex: 978,
     name: "Nativ3 Testnet",
     themeColor: "#ffffff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/nativ3.webp",
@@ -119139,7 +117392,7 @@ export const evmNetworks = [
   {
     id: "88002",
     isTestnet: true,
-    sortIndex: 995,
+    sortIndex: 979,
     name: "Nautilus Proteus Testnet",
     themeColor: "#ffffff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/nautilus.webp",
@@ -119166,67 +117419,9 @@ export const evmNetworks = [
     isDefault: false,
   },
   {
-    id: "91002",
-    isTestnet: true,
-    sortIndex: 996,
-    name: "Nautilus Trition Chain",
-    themeColor: "#ffffff",
-    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/nautilus.webp",
-    nativeToken: null,
-    tokens: [],
-    explorerUrl: "https://triton.nautscan.com",
-    rpcs: [
-      {
-        url: "https://triton.api.nautchain.xyz",
-      },
-    ],
-    substrateChain: null,
-    balancesConfig: [
-      {
-        moduleType: "evm-native",
-        moduleConfig: {
-          symbol: "tZBC",
-          decimals: 18,
-          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/unknown.svg",
-        },
-      },
-    ],
-    balancesMetadata: [],
-    isDefault: false,
-  },
-  {
-    id: "107",
-    isTestnet: true,
-    sortIndex: 997,
-    name: "Nebula Testnet",
-    themeColor: "#57286a",
-    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/nebulatestnet.webp",
-    nativeToken: null,
-    tokens: [],
-    explorerUrl: "https://explorer.novanetwork.io",
-    rpcs: [
-      {
-        url: "https://testnet.rpc.novanetwork.io",
-      },
-    ],
-    substrateChain: null,
-    balancesConfig: [
-      {
-        moduleType: "evm-native",
-        moduleConfig: {
-          symbol: "NBX",
-          decimals: 18,
-          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/unknown.svg",
-        },
-      },
-    ],
-    balancesMetadata: [],
-    isDefault: false,
-  },
-  {
     id: "245022926",
     isTestnet: true,
-    sortIndex: 998,
+    sortIndex: 982,
     name: "Neon EVM Devnet",
     themeColor: "#e041ab",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/neon.webp",
@@ -119255,7 +117450,7 @@ export const evmNetworks = [
   {
     id: "9559",
     isTestnet: true,
-    sortIndex: 999,
+    sortIndex: 983,
     name: "Neonlink Testnet",
     themeColor: "#d3ff00",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/neonlink.svg",
@@ -119284,7 +117479,7 @@ export const evmNetworks = [
   {
     id: "977",
     isTestnet: true,
-    sortIndex: 1000,
+    sortIndex: 984,
     name: "Nepal Blockchain Network",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -119292,9 +117487,6 @@ export const evmNetworks = [
     tokens: [],
     explorerUrl: null,
     rpcs: [
-      {
-        url: "https://api.nepalblockchain.dev",
-      },
       {
         url: "https://api.nepalblockchain.network",
       },
@@ -119316,7 +117508,7 @@ export const evmNetworks = [
   {
     id: "303",
     isTestnet: true,
-    sortIndex: 1001,
+    sortIndex: 985,
     name: "Neurochain Testnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -119345,7 +117537,7 @@ export const evmNetworks = [
   {
     id: "197",
     isTestnet: true,
-    sortIndex: 1002,
+    sortIndex: 986,
     name: "Neutrinos TestNet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -119374,7 +117566,7 @@ export const evmNetworks = [
   {
     id: "1007",
     isTestnet: true,
-    sortIndex: 1003,
+    sortIndex: 987,
     name: "Newton Testnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -119403,7 +117595,7 @@ export const evmNetworks = [
   {
     id: "10508",
     isTestnet: true,
-    sortIndex: 1005,
+    sortIndex: 989,
     name: "Numbers Testnet",
     themeColor: "#ffffff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/num.webp",
@@ -119432,7 +117624,7 @@ export const evmNetworks = [
   {
     id: "42261",
     isTestnet: true,
-    sortIndex: 1006,
+    sortIndex: 990,
     name: "Oasis Emerald Testnet",
     themeColor: "#018adb",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/oasis.webp",
@@ -119461,7 +117653,7 @@ export const evmNetworks = [
   {
     id: "23295",
     isTestnet: true,
-    sortIndex: 1007,
+    sortIndex: 991,
     name: "Oasis Sapphire Testnet",
     themeColor: "#018adb",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/oasis.webp",
@@ -119490,7 +117682,7 @@ export const evmNetworks = [
   {
     id: "26863",
     isTestnet: true,
-    sortIndex: 1008,
+    sortIndex: 992,
     name: "OasisChain Mainnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -119523,38 +117715,9 @@ export const evmNetworks = [
     isDefault: false,
   },
   {
-    id: "443",
-    isTestnet: true,
-    sortIndex: 1009,
-    name: "Obscuro Testnet",
-    themeColor: "#505050",
-    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
-    nativeToken: null,
-    tokens: [],
-    explorerUrl: "https://testnet.obscuroscan.io",
-    rpcs: [
-      {
-        url: "https://testnet.obscu.ro",
-      },
-    ],
-    substrateChain: null,
-    balancesConfig: [
-      {
-        moduleType: "evm-native",
-        moduleConfig: {
-          symbol: "ETH",
-          decimals: 18,
-          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/eth.svg",
-        },
-      },
-    ],
-    balancesMetadata: [],
-    isDefault: false,
-  },
-  {
     id: "156",
     isTestnet: true,
-    sortIndex: 1010,
+    sortIndex: 993,
     name: "OEBlock Testnet",
     themeColor: "#feb800",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/oescan.webp",
@@ -119583,7 +117746,7 @@ export const evmNetworks = [
   {
     id: "65",
     isTestnet: true,
-    sortIndex: 1011,
+    sortIndex: 994,
     name: "OKExChain Testnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -119612,7 +117775,7 @@ export const evmNetworks = [
   {
     id: "311",
     isTestnet: true,
-    sortIndex: 1012,
+    sortIndex: 995,
     name: "Omax Mainnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -119640,38 +117803,9 @@ export const evmNetworks = [
     isDefault: false,
   },
   {
-    id: "165",
-    isTestnet: true,
-    sortIndex: 1013,
-    name: "Omni Testnet",
-    themeColor: "#505050",
-    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
-    nativeToken: null,
-    tokens: [],
-    explorerUrl: "https://testnet.explorer.omni.network",
-    rpcs: [
-      {
-        url: "https://testnet.omni.network",
-      },
-    ],
-    substrateChain: null,
-    balancesConfig: [
-      {
-        moduleType: "evm-native",
-        moduleConfig: {
-          symbol: "OMNI",
-          decimals: 18,
-          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/unknown.svg",
-        },
-      },
-    ],
-    balancesMetadata: [],
-    isDefault: false,
-  },
-  {
     id: "4216137055",
     isTestnet: true,
-    sortIndex: 1014,
+    sortIndex: 997,
     name: "OneLedger Testnet Frankenstein",
     themeColor: "#ffffff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/oneledger.webp",
@@ -119700,7 +117834,7 @@ export const evmNetworks = [
   {
     id: "5851",
     isTestnet: true,
-    sortIndex: 1015,
+    sortIndex: 998,
     name: "Ontology Testnet",
     themeColor: "#31198e",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/ontology.webp",
@@ -119738,7 +117872,7 @@ export const evmNetworks = [
   {
     id: "1945",
     isTestnet: true,
-    sortIndex: 1016,
+    sortIndex: 999,
     name: "ONUS Chain Testnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -119767,7 +117901,7 @@ export const evmNetworks = [
   {
     id: "333777",
     isTestnet: true,
-    sortIndex: 1017,
+    sortIndex: 1000,
     name: "Oone Chain Devnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -119796,7 +117930,7 @@ export const evmNetworks = [
   {
     id: "333666",
     isTestnet: true,
-    sortIndex: 1018,
+    sortIndex: 1001,
     name: "Oone Chain Testnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -119825,7 +117959,7 @@ export const evmNetworks = [
   {
     id: "11155420",
     isTestnet: true,
-    sortIndex: 1019,
+    sortIndex: 1002,
     name: "OP Sepolia Testnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -119854,7 +117988,7 @@ export const evmNetworks = [
   {
     id: "8882",
     isTestnet: true,
-    sortIndex: 1021,
+    sortIndex: 1004,
     name: "Opal testnet by Unique",
     themeColor: "#0cb6b8",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/opal.svg",
@@ -119892,7 +118026,7 @@ export const evmNetworks = [
   {
     id: "5611",
     isTestnet: true,
-    sortIndex: 1022,
+    sortIndex: 1005,
     name: "opBNB Testnet",
     themeColor: "#f1b90a",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/bnbchain.webp",
@@ -119927,7 +118061,7 @@ export const evmNetworks = [
   {
     id: "141",
     isTestnet: true,
-    sortIndex: 1023,
+    sortIndex: 1006,
     name: "Openpiece Testnet",
     themeColor: "#d4d1c6",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/openpiece.webp",
@@ -119954,38 +118088,9 @@ export const evmNetworks = [
     isDefault: false,
   },
   {
-    id: "23118",
-    isTestnet: true,
-    sortIndex: 1024,
-    name: "Opside Testnet",
-    themeColor: "#1a9bf8",
-    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/opside.webp",
-    nativeToken: null,
-    tokens: [],
-    explorerUrl: "https://opside.info",
-    rpcs: [
-      {
-        url: "https://testrpc.opside.network",
-      },
-    ],
-    substrateChain: null,
-    balancesConfig: [
-      {
-        moduleType: "evm-native",
-        moduleConfig: {
-          symbol: "IDE",
-          decimals: 18,
-          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/unknown.svg",
-        },
-      },
-    ],
-    balancesMetadata: [],
-    isDefault: false,
-  },
-  {
     id: "28528",
     isTestnet: true,
-    sortIndex: 1025,
+    sortIndex: 1008,
     name: "Optimism Bedrock (Goerli Alpha Testnet)",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -119998,9 +118103,6 @@ export const evmNetworks = [
       },
       {
         url: "https://alpha-1-replica-1.bedrock-goerli.optimism.io",
-      },
-      {
-        url: "https://alpha-1-replica-2.bedrock-goerli.optimism.io",
       },
       {
         url: "https://alpha-1-replica-2.bedrock-goerli.optimism.io",
@@ -120023,7 +118125,7 @@ export const evmNetworks = [
   {
     id: "420",
     isTestnet: true,
-    sortIndex: 1026,
+    sortIndex: 1009,
     name: "Optimism Goerli Testnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -120056,38 +118158,9 @@ export const evmNetworks = [
     isDefault: false,
   },
   {
-    id: "69",
-    isTestnet: true,
-    sortIndex: 1027,
-    name: "Optimism Kovan",
-    themeColor: "#505050",
-    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
-    nativeToken: null,
-    tokens: [],
-    explorerUrl: "https://kovan-optimistic.etherscan.io",
-    rpcs: [
-      {
-        url: "https://kovan.optimism.io/",
-      },
-    ],
-    substrateChain: null,
-    balancesConfig: [
-      {
-        moduleType: "evm-native",
-        moduleConfig: {
-          symbol: "ETH",
-          decimals: 18,
-          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/eth.svg",
-        },
-      },
-    ],
-    balancesMetadata: [],
-    isDefault: false,
-  },
-  {
     id: "4460",
     isTestnet: true,
-    sortIndex: 1028,
+    sortIndex: 1011,
     name: "Orderly Sepolia Testnet",
     themeColor: "#644989",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/orderlyTestnet.webp",
@@ -120116,7 +118189,7 @@ export const evmNetworks = [
   {
     id: "1170",
     isTestnet: true,
-    sortIndex: 1029,
+    sortIndex: 1012,
     name: "Origin Testnet",
     themeColor: "#fbf7ff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/origin.webp",
@@ -120143,67 +118216,9 @@ export const evmNetworks = [
     isDefault: false,
   },
   {
-    id: "3031",
-    isTestnet: true,
-    sortIndex: 1031,
-    name: "Orlando Chain",
-    themeColor: "#7c16f5",
-    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/orl.webp",
-    nativeToken: null,
-    tokens: [],
-    explorerUrl: "https://orlscan.com",
-    rpcs: [
-      {
-        url: "https://rpc-testnet.orlchain.com",
-      },
-    ],
-    substrateChain: null,
-    balancesConfig: [
-      {
-        moduleType: "evm-native",
-        moduleConfig: {
-          symbol: "ORL",
-          decimals: 18,
-          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/unknown.svg",
-        },
-      },
-    ],
-    balancesMetadata: [],
-    isDefault: false,
-  },
-  {
-    id: "125",
-    isTestnet: true,
-    sortIndex: 1032,
-    name: "OYchain Testnet",
-    themeColor: "#505050",
-    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
-    nativeToken: null,
-    tokens: [],
-    explorerUrl: "https://explorer.testnet.oychain.io",
-    rpcs: [
-      {
-        url: "https://rpc.testnet.oychain.io",
-      },
-    ],
-    substrateChain: null,
-    balancesConfig: [
-      {
-        moduleType: "evm-native",
-        moduleConfig: {
-          symbol: "OY",
-          decimals: 18,
-          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/unknown.svg",
-        },
-      },
-    ],
-    balancesMetadata: [],
-    isDefault: false,
-  },
-  {
     id: "401",
     isTestnet: true,
-    sortIndex: 1033,
+    sortIndex: 1016,
     name: "Ozone Chain Testnet",
     themeColor: "#a4e303",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/ozonechain.webp",
@@ -120232,7 +118247,7 @@ export const evmNetworks = [
   {
     id: "17180",
     isTestnet: true,
-    sortIndex: 1034,
+    sortIndex: 1017,
     name: "Palette Chain Testnet",
     themeColor: "#009fcb",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/PLT.webp",
@@ -120261,7 +118276,7 @@ export const evmNetworks = [
   {
     id: "3602",
     isTestnet: true,
-    sortIndex: 1035,
+    sortIndex: 1018,
     name: "PandoProject Testnet",
     themeColor: "#01e1da",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/pando.webp",
@@ -120290,7 +118305,7 @@ export const evmNetworks = [
   {
     id: "3500",
     isTestnet: true,
-    sortIndex: 1038,
+    sortIndex: 1021,
     name: "Paribu Net Testnet",
     themeColor: "#95a925",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/prb.webp",
@@ -120319,7 +118334,7 @@ export const evmNetworks = [
   {
     id: "471100",
     isTestnet: true,
-    sortIndex: 1039,
+    sortIndex: 1022,
     name: "Patex Sepolia Testnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -120348,7 +118363,7 @@ export const evmNetworks = [
   {
     id: "542",
     isTestnet: true,
-    sortIndex: 1040,
+    sortIndex: 1023,
     name: "PAWCHAIN Testnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -120377,7 +118392,7 @@ export const evmNetworks = [
   {
     id: "4001",
     isTestnet: true,
-    sortIndex: 1041,
+    sortIndex: 1024,
     name: "Peperium Chain Testnet",
     themeColor: "#bad1de",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/peperium.webp",
@@ -120404,38 +118419,9 @@ export const evmNetworks = [
     isDefault: false,
   },
   {
-    id: "30067",
-    isTestnet: true,
-    sortIndex: 1045,
-    name: "Piece testnet",
-    themeColor: "#fdffff",
-    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/piecechain.webp",
-    nativeToken: null,
-    tokens: [],
-    explorerUrl: "https://testnet-scan.piecenetwork.com",
-    rpcs: [
-      {
-        url: "https://testnet-rpc0.piecenetwork.com",
-      },
-    ],
-    substrateChain: null,
-    balancesConfig: [
-      {
-        moduleType: "evm-native",
-        moduleConfig: {
-          symbol: "ECE",
-          decimals: 18,
-          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/unknown.svg",
-        },
-      },
-    ],
-    balancesMetadata: [],
-    isDefault: false,
-  },
-  {
     id: "666",
     isTestnet: true,
-    sortIndex: 1046,
+    sortIndex: 1029,
     name: "Pixie Chain Testnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -120464,7 +118450,7 @@ export const evmNetworks = [
   {
     id: "2206132",
     isTestnet: true,
-    sortIndex: 1047,
+    sortIndex: 1030,
     name: "PlatON Dev Testnet2",
     themeColor: "#f8f9fd",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/platon.webp",
@@ -120493,7 +118479,7 @@ export const evmNetworks = [
   {
     id: "16658437",
     isTestnet: true,
-    sortIndex: 1048,
+    sortIndex: 1031,
     name: "Plian Testnet Main",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -120522,7 +118508,7 @@ export const evmNetworks = [
   {
     id: "10067275",
     isTestnet: true,
-    sortIndex: 1049,
+    sortIndex: 1032,
     name: "Plian Testnet Subchain 1",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -120549,68 +118535,9 @@ export const evmNetworks = [
     isDefault: false,
   },
   {
-    id: "333999",
-    isTestnet: true,
-    sortIndex: 1050,
-    name: "Polis Mainnet",
-    themeColor: "#1674b8",
-    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/polis.webp",
-    nativeToken: null,
-    tokens: [],
-    explorerUrl: null,
-    rpcs: [
-      {
-        url: "https://rpc.polis.tech",
-      },
-    ],
-    substrateChain: null,
-    balancesConfig: [
-      {
-        moduleType: "evm-native",
-        moduleConfig: {
-          symbol: "POLIS",
-          decimals: 18,
-          coingeckoId: "polis",
-          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/polis.webp",
-        },
-      },
-    ],
-    balancesMetadata: [],
-    isDefault: false,
-  },
-  {
-    id: "333888",
-    isTestnet: true,
-    sortIndex: 1051,
-    name: "Polis Testnet",
-    themeColor: "#1674b8",
-    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/polis.webp",
-    nativeToken: null,
-    tokens: [],
-    explorerUrl: null,
-    rpcs: [
-      {
-        url: "https://sparta-rpc.polis.tech",
-      },
-    ],
-    substrateChain: null,
-    balancesConfig: [
-      {
-        moduleType: "evm-native",
-        moduleConfig: {
-          symbol: "tPOLIS",
-          decimals: 18,
-          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/unknown.svg",
-        },
-      },
-    ],
-    balancesMetadata: [],
-    isDefault: false,
-  },
-  {
     id: "1442",
     isTestnet: true,
-    sortIndex: 1052,
+    sortIndex: 1034,
     name: "Polygon zkEVM Testnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -120637,125 +118564,9 @@ export const evmNetworks = [
     isDefault: false,
   },
   {
-    id: "71393",
-    isTestnet: true,
-    sortIndex: 1053,
-    name: "Polyjuice Testnet",
-    themeColor: "#00cd9a",
-    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/polyjuice.webp",
-    nativeToken: null,
-    tokens: [],
-    explorerUrl: null,
-    rpcs: [
-      {
-        url: "https://godwoken-testnet-web3-rpc.ckbapp.dev",
-      },
-    ],
-    substrateChain: null,
-    balancesConfig: [
-      {
-        moduleType: "evm-native",
-        moduleConfig: {
-          symbol: "CKB",
-          decimals: 8,
-          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/unknown.svg",
-        },
-      },
-    ],
-    balancesMetadata: [],
-    isDefault: false,
-  },
-  {
-    id: "808",
-    isTestnet: true,
-    sortIndex: 1055,
-    name: "Portal Fantasy Chain Test",
-    themeColor: "#b7ffff",
-    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/pf.webp",
-    nativeToken: null,
-    tokens: [],
-    explorerUrl: null,
-    rpcs: [
-      {
-        url: "https://subnets.avax.network/portal-fantasy/testnet/rpc",
-      },
-    ],
-    substrateChain: null,
-    balancesConfig: [
-      {
-        moduleType: "evm-native",
-        moduleConfig: {
-          symbol: "PFT",
-          decimals: 18,
-          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/unknown.svg",
-        },
-      },
-    ],
-    balancesMetadata: [],
-    isDefault: false,
-  },
-  {
-    id: "920000",
-    isTestnet: true,
-    sortIndex: 1056,
-    name: "Posichain Devnet Shard 0",
-    themeColor: "#505050",
-    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
-    nativeToken: null,
-    tokens: [],
-    explorerUrl: "https://explorer-devnet.posichain.org",
-    rpcs: [
-      {
-        url: "https://api.s0.d.posichain.org",
-      },
-    ],
-    substrateChain: null,
-    balancesConfig: [
-      {
-        moduleType: "evm-native",
-        moduleConfig: {
-          symbol: "POSI",
-          decimals: 18,
-          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/unknown.svg",
-        },
-      },
-    ],
-    balancesMetadata: [],
-    isDefault: false,
-  },
-  {
-    id: "920001",
-    isTestnet: true,
-    sortIndex: 1057,
-    name: "Posichain Devnet Shard 1",
-    themeColor: "#505050",
-    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
-    nativeToken: null,
-    tokens: [],
-    explorerUrl: "https://explorer-devnet.posichain.org",
-    rpcs: [
-      {
-        url: "https://api.s1.d.posichain.org",
-      },
-    ],
-    substrateChain: null,
-    balancesConfig: [
-      {
-        moduleType: "evm-native",
-        moduleConfig: {
-          symbol: "POSI",
-          decimals: 18,
-          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/unknown.svg",
-        },
-      },
-    ],
-    balancesMetadata: [],
-    isDefault: false,
-  },
-  {
     id: "910000",
     isTestnet: true,
-    sortIndex: 1058,
+    sortIndex: 1039,
     name: "Posichain Testnet Shard 0",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -120784,7 +118595,7 @@ export const evmNetworks = [
   {
     id: "110",
     isTestnet: true,
-    sortIndex: 1059,
+    sortIndex: 1040,
     name: "Proton Testnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -120813,7 +118624,7 @@ export const evmNetworks = [
   {
     id: "2019",
     isTestnet: true,
-    sortIndex: 1060,
+    sortIndex: 1041,
     name: "PublicMint Testnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -120842,7 +118653,7 @@ export const evmNetworks = [
   {
     id: "943",
     isTestnet: true,
-    sortIndex: 1061,
+    sortIndex: 1042,
     name: "PulseChain Testnet v4",
     themeColor: "#009bff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/pulsechain.webp",
@@ -120877,7 +118688,7 @@ export const evmNetworks = [
   {
     id: "35443",
     isTestnet: true,
-    sortIndex: 1062,
+    sortIndex: 1043,
     name: "Q Testnet",
     themeColor: "#0a2545",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/q.webp",
@@ -120904,38 +118715,9 @@ export const evmNetworks = [
     isDefault: false,
   },
   {
-    id: "9528",
-    isTestnet: true,
-    sortIndex: 1063,
-    name: "QEasyWeb3 Testnet",
-    themeColor: "#505050",
-    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
-    nativeToken: null,
-    tokens: [],
-    explorerUrl: "https://www.qeasyweb3.com",
-    rpcs: [
-      {
-        url: "https://qeasyweb3.com",
-      },
-    ],
-    substrateChain: null,
-    balancesConfig: [
-      {
-        moduleType: "evm-native",
-        moduleConfig: {
-          symbol: "QET",
-          decimals: 18,
-          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/unknown.svg",
-        },
-      },
-    ],
-    balancesMetadata: [],
-    isDefault: false,
-  },
-  {
     id: "8131",
     isTestnet: true,
-    sortIndex: 1064,
+    sortIndex: 1045,
     name: "Qitmeer Network Testnet",
     themeColor: "#58e7a2",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/meer.webp",
@@ -120970,7 +118752,7 @@ export const evmNetworks = [
   {
     id: "7668378",
     isTestnet: true,
-    sortIndex: 1065,
+    sortIndex: 1046,
     name: "QL1 Testnet",
     themeColor: "#fbfdff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/qom.webp",
@@ -120999,7 +118781,7 @@ export const evmNetworks = [
   {
     id: "10947",
     isTestnet: true,
-    sortIndex: 1066,
+    sortIndex: 1047,
     name: "Quadrans Blockchain Testnet",
     themeColor: "#13fbc8",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/quadrans.webp",
@@ -121031,7 +118813,7 @@ export const evmNetworks = [
   {
     id: "12890",
     isTestnet: true,
-    sortIndex: 1067,
+    sortIndex: 1048,
     name: "Quantum Chain Testnet",
     themeColor: "#8f7bbb",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/qnet.webp",
@@ -121058,38 +118840,9 @@ export const evmNetworks = [
     isDefault: false,
   },
   {
-    id: "1807",
-    isTestnet: true,
-    sortIndex: 1068,
-    name: "Rabbit Analog Testnet Chain",
-    themeColor: "#13c670",
-    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/rabbit.svg",
-    nativeToken: null,
-    tokens: [],
-    explorerUrl: "https://rabbit.analogscan.com",
-    rpcs: [
-      {
-        url: "https://rabbit.analog-rpc.com",
-      },
-    ],
-    substrateChain: null,
-    balancesConfig: [
-      {
-        moduleType: "evm-native",
-        moduleConfig: {
-          symbol: "rAna",
-          decimals: 18,
-          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/unknown.svg",
-        },
-      },
-    ],
-    balancesMetadata: [],
-    isDefault: false,
-  },
-  {
     id: "9527",
     isTestnet: true,
-    sortIndex: 1069,
+    sortIndex: 1050,
     name: "Rangers Protocol Testnet Robin",
     themeColor: "#fbca12",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/rangers.webp",
@@ -121118,7 +118871,7 @@ export const evmNetworks = [
   {
     id: "278611351",
     isTestnet: true,
-    sortIndex: 1070,
+    sortIndex: 1051,
     name: "Razor Skale Chain",
     themeColor: "#ffffff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/razornetwork.webp",
@@ -121147,7 +118900,7 @@ export const evmNetworks = [
   {
     id: "221231",
     isTestnet: true,
-    sortIndex: 1071,
+    sortIndex: 1052,
     name: "Reapchain Testnet",
     themeColor: "#6bc8f2",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/reapchain.webp",
@@ -121176,7 +118929,7 @@ export const evmNetworks = [
   {
     id: "17001",
     isTestnet: true,
-    sortIndex: 1072,
+    sortIndex: 1053,
     name: "Redstone Holesky Testnet",
     themeColor: "#fcd1cf",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/redstone.webp",
@@ -121205,7 +118958,7 @@ export const evmNetworks = [
   {
     id: "55555",
     isTestnet: true,
-    sortIndex: 1073,
+    sortIndex: 1054,
     name: "REI Chain Mainnet",
     themeColor: "#ffffff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/reichain.svg",
@@ -121234,7 +118987,7 @@ export const evmNetworks = [
   {
     id: "55556",
     isTestnet: true,
-    sortIndex: 1074,
+    sortIndex: 1055,
     name: "REI Chain Testnet",
     themeColor: "#ffffff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/reichain.svg",
@@ -121261,38 +119014,9 @@ export const evmNetworks = [
     isDefault: false,
   },
   {
-    id: "12715",
-    isTestnet: true,
-    sortIndex: 1077,
-    name: "Rikeza Network Testnet",
-    themeColor: "#ffffff",
-    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/rikeza.webp",
-    nativeToken: null,
-    tokens: [],
-    explorerUrl: "https://testnet.rikscan.com",
-    rpcs: [
-      {
-        url: "https://testnet-rpc.rikscan.com",
-      },
-    ],
-    substrateChain: null,
-    balancesConfig: [
-      {
-        moduleType: "evm-native",
-        moduleConfig: {
-          symbol: "RIK",
-          decimals: 18,
-          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/unknown.svg",
-        },
-      },
-    ],
-    balancesMetadata: [],
-    isDefault: false,
-  },
-  {
     id: "917",
     isTestnet: true,
-    sortIndex: 1078,
+    sortIndex: 1059,
     name: "Rinia Testnet",
     themeColor: "#5d676f",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/rinia.webp",
@@ -121321,7 +119045,7 @@ export const evmNetworks = [
   {
     id: "7777",
     isTestnet: true,
-    sortIndex: 1079,
+    sortIndex: 1060,
     name: "Rise of the Warbots Testnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -121363,7 +119087,7 @@ export const evmNetworks = [
   {
     id: "570",
     isTestnet: true,
-    sortIndex: 1082,
+    sortIndex: 1063,
     name: "Rollux Mainnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -121392,7 +119116,7 @@ export const evmNetworks = [
   {
     id: "57000",
     isTestnet: true,
-    sortIndex: 1083,
+    sortIndex: 1064,
     name: "Rollux Testnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -121421,7 +119145,7 @@ export const evmNetworks = [
   {
     id: "31",
     isTestnet: true,
-    sortIndex: 1084,
+    sortIndex: 1065,
     name: "Rootstock Testnet",
     themeColor: "#ff941d",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/rootstock.webp",
@@ -121451,9 +119175,38 @@ export const evmNetworks = [
     isDefault: false,
   },
   {
+    id: "1912",
+    isTestnet: true,
+    sortIndex: 1066,
+    name: "Ruby Smart Chain Testnet",
+    themeColor: "#505050",
+    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
+    nativeToken: null,
+    tokens: [],
+    explorerUrl: "https://testnet.rubyscan.net",
+    rpcs: [
+      {
+        url: "https://testnet-rchain.rubychain.io/",
+      },
+    ],
+    substrateChain: null,
+    balancesConfig: [
+      {
+        moduleType: "evm-native",
+        moduleConfig: {
+          symbol: "tRUBY",
+          decimals: 18,
+          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/unknown.svg",
+        },
+      },
+    ],
+    balancesMetadata: [],
+    isDefault: false,
+  },
+  {
     id: "247253",
     isTestnet: true,
-    sortIndex: 1085,
+    sortIndex: 1067,
     name: "Saakuru Testnet",
     themeColor: "#e131b3",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/saakuru.webp",
@@ -121482,7 +119235,7 @@ export const evmNetworks = [
   {
     id: "51712",
     isTestnet: true,
-    sortIndex: 1086,
+    sortIndex: 1068,
     name: "Sardis Mainnet",
     themeColor: "#008dff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/sardis.webp",
@@ -121511,7 +119264,7 @@ export const evmNetworks = [
   {
     id: "11612",
     isTestnet: true,
-    sortIndex: 1087,
+    sortIndex: 1069,
     name: "Sardis Testnet",
     themeColor: "#008dff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/sardisTestnet.webp",
@@ -121538,18 +119291,18 @@ export const evmNetworks = [
     isDefault: false,
   },
   {
-    id: "5758",
+    id: "220",
     isTestnet: true,
-    sortIndex: 1088,
-    name: "SatoshiChain Testnet",
-    themeColor: "#f28d14",
-    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/satoshichain.webp",
+    sortIndex: 1071,
+    name: "Scalind Testnet",
+    themeColor: "#ffffff",
+    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/scalind.webp",
     nativeToken: null,
     tokens: [],
-    explorerUrl: "https://testnet.satoshiscan.io",
+    explorerUrl: "https://explorer-sepolia.scalind.com",
     rpcs: [
       {
-        url: "https://testnet-rpc.satoshichain.io",
+        url: "https://rpc-sepolia.scalind.com",
       },
     ],
     substrateChain: null,
@@ -121557,38 +119310,9 @@ export const evmNetworks = [
       {
         moduleType: "evm-native",
         moduleConfig: {
-          symbol: "SATS",
+          symbol: "ETH",
           decimals: 18,
-          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/unknown.svg",
-        },
-      },
-    ],
-    balancesMetadata: [],
-    isDefault: false,
-  },
-  {
-    id: "6552",
-    isTestnet: true,
-    sortIndex: 1089,
-    name: "Scolcoin WeiChain Testnet",
-    themeColor: "#e8580b",
-    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/scolcoin.webp",
-    nativeToken: null,
-    tokens: [],
-    explorerUrl: "https://testnet-explorer.scolcoin.com",
-    rpcs: [
-      {
-        url: "https://testnet-rpc.scolcoin.com",
-      },
-    ],
-    substrateChain: null,
-    balancesConfig: [
-      {
-        moduleType: "evm-native",
-        moduleConfig: {
-          symbol: "SCOL",
-          decimals: 18,
-          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/unknown.svg",
+          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/eth.svg",
         },
       },
     ],
@@ -121598,7 +119322,7 @@ export const evmNetworks = [
   {
     id: "742",
     isTestnet: true,
-    sortIndex: 1090,
+    sortIndex: 1073,
     name: "Script Testnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -121627,7 +119351,7 @@ export const evmNetworks = [
   {
     id: "534351",
     isTestnet: true,
-    sortIndex: 1091,
+    sortIndex: 1074,
     name: "Scroll Sepolia Testnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -121665,7 +119389,7 @@ export const evmNetworks = [
   {
     id: "34",
     isTestnet: true,
-    sortIndex: 1092,
+    sortIndex: 1075,
     name: "SecureChain Mainnet",
     themeColor: "#fe0095",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/scaiIcon.webp",
@@ -121694,7 +119418,7 @@ export const evmNetworks = [
   {
     id: "3434",
     isTestnet: true,
-    sortIndex: 1093,
+    sortIndex: 1076,
     name: "SecureChain Testnet",
     themeColor: "#fe0095",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/scaiIcon.webp",
@@ -121723,7 +119447,7 @@ export const evmNetworks = [
   {
     id: "3699",
     isTestnet: true,
-    sortIndex: 1094,
+    sortIndex: 1077,
     name: "SenjePowers Mainnet",
     themeColor: "#dba63b",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/SenjePowers.webp",
@@ -121752,7 +119476,7 @@ export const evmNetworks = [
   {
     id: "3698",
     isTestnet: true,
-    sortIndex: 1095,
+    sortIndex: 1078,
     name: "SenjePowers Testnet",
     themeColor: "#dba63b",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/SenjePowers.webp",
@@ -121781,7 +119505,7 @@ export const evmNetworks = [
   {
     id: "11155111",
     isTestnet: true,
-    sortIndex: 1096,
+    sortIndex: 1079,
     name: "Sepolia",
     themeColor: "#8a92b2",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/11155111.svg",
@@ -121808,67 +119532,9 @@ export const evmNetworks = [
     isDefault: true,
   },
   {
-    id: "8080",
-    isTestnet: true,
-    sortIndex: 1097,
-    name: "Shardeum Liberty 1.X",
-    themeColor: "#ffffff",
-    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/shardeum.webp",
-    nativeToken: null,
-    tokens: [],
-    explorerUrl: "https://explorer-liberty10.shardeum.org",
-    rpcs: [
-      {
-        url: "https://liberty10.shardeum.org/",
-      },
-    ],
-    substrateChain: null,
-    balancesConfig: [
-      {
-        moduleType: "evm-native",
-        moduleConfig: {
-          symbol: "SHM",
-          decimals: 18,
-          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/unknown.svg",
-        },
-      },
-    ],
-    balancesMetadata: [],
-    isDefault: false,
-  },
-  {
-    id: "8081",
-    isTestnet: true,
-    sortIndex: 1098,
-    name: "Shardeum Liberty 2.X",
-    themeColor: "#ffffff",
-    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/shardeum.webp",
-    nativeToken: null,
-    tokens: [],
-    explorerUrl: "https://explorer-liberty20.shardeum.org",
-    rpcs: [
-      {
-        url: "https://liberty20.shardeum.org/",
-      },
-    ],
-    substrateChain: null,
-    balancesConfig: [
-      {
-        moduleType: "evm-native",
-        moduleConfig: {
-          symbol: "SHM",
-          decimals: 18,
-          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/unknown.svg",
-        },
-      },
-    ],
-    balancesMetadata: [],
-    isDefault: false,
-  },
-  {
     id: "8082",
     isTestnet: true,
-    sortIndex: 1099,
+    sortIndex: 1082,
     name: "Shardeum Sphinx 1.X",
     themeColor: "#ffffff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/shardeum.webp",
@@ -121895,38 +119561,9 @@ export const evmNetworks = [
     isDefault: false,
   },
   {
-    id: "1507",
-    isTestnet: true,
-    sortIndex: 1100,
-    name: "Sherpax Testnet",
-    themeColor: "#505050",
-    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
-    nativeToken: null,
-    tokens: [],
-    explorerUrl: "https://evm-pre.sherpax.io",
-    rpcs: [
-      {
-        url: "https://sherpax-testnet.chainx.org/rpc",
-      },
-    ],
-    substrateChain: null,
-    balancesConfig: [
-      {
-        moduleType: "evm-native",
-        moduleConfig: {
-          symbol: "KSX",
-          decimals: 18,
-          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/unknown.svg",
-        },
-      },
-    ],
-    balancesMetadata: [],
-    isDefault: false,
-  },
-  {
     id: "81",
     isTestnet: true,
-    sortIndex: 1102,
+    sortIndex: 1085,
     name: "Shibuya",
     themeColor: "#bba5e1",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/shibuya-testnet.svg",
@@ -121957,7 +119594,7 @@ export const evmNetworks = [
   {
     id: "1073",
     isTestnet: true,
-    sortIndex: 1103,
+    sortIndex: 1086,
     name: "ShimmerEVM Testnet",
     themeColor: "#ffffff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/shimmerevm.webp",
@@ -121986,7 +119623,7 @@ export const evmNetworks = [
   {
     id: "534849",
     isTestnet: true,
-    sortIndex: 1104,
+    sortIndex: 1087,
     name: "Shinarium Beta",
     themeColor: "#fef2bf",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/shinarium.webp",
@@ -122015,7 +119652,7 @@ export const evmNetworks = [
   {
     id: "2038",
     isTestnet: true,
-    sortIndex: 1105,
+    sortIndex: 1088,
     name: "Shrapnel Testnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -122042,67 +119679,9 @@ export const evmNetworks = [
     isDefault: false,
   },
   {
-    id: "12052",
-    isTestnet: true,
-    sortIndex: 1106,
-    name: "Singularity ZERO Mainnet",
-    themeColor: "#505050",
-    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
-    nativeToken: null,
-    tokens: [],
-    explorerUrl: "https://zeroscan.singularity.gold",
-    rpcs: [
-      {
-        url: "https://zerorpc.singularity.gold",
-      },
-    ],
-    substrateChain: null,
-    balancesConfig: [
-      {
-        moduleType: "evm-native",
-        moduleConfig: {
-          symbol: "ZERO",
-          decimals: 18,
-          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/unknown.svg",
-        },
-      },
-    ],
-    balancesMetadata: [],
-    isDefault: false,
-  },
-  {
-    id: "12051",
-    isTestnet: true,
-    sortIndex: 1107,
-    name: "Singularity ZERO Testnet",
-    themeColor: "#505050",
-    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
-    nativeToken: null,
-    tokens: [],
-    explorerUrl: "https://betaenv.singularity.gold:18002",
-    rpcs: [
-      {
-        url: "https://betaenv.singularity.gold:18545",
-      },
-    ],
-    substrateChain: null,
-    balancesConfig: [
-      {
-        moduleType: "evm-native",
-        moduleConfig: {
-          symbol: "tZERO",
-          decimals: 18,
-          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/unknown.svg",
-        },
-      },
-    ],
-    balancesMetadata: [],
-    isDefault: false,
-  },
-  {
     id: "150",
     isTestnet: true,
-    sortIndex: 1108,
+    sortIndex: 1090,
     name: "Six Protocol Testnet",
     themeColor: "#3cb7f8",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/six.webp",
@@ -122131,7 +119710,7 @@ export const evmNetworks = [
   {
     id: "1564830818",
     isTestnet: true,
-    sortIndex: 1109,
+    sortIndex: 1091,
     name: "SKALE Calypso Hub",
     themeColor: "#fff9ff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/calypso.webp",
@@ -122160,7 +119739,7 @@ export const evmNetworks = [
   {
     id: "344106930",
     isTestnet: true,
-    sortIndex: 1110,
+    sortIndex: 1092,
     name: "SKALE Calypso Hub Testnet",
     themeColor: "#fff9ff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/calypso.webp",
@@ -122189,7 +119768,7 @@ export const evmNetworks = [
   {
     id: "2046399126",
     isTestnet: true,
-    sortIndex: 1111,
+    sortIndex: 1093,
     name: "SKALE Europa Hub",
     themeColor: "#7bd0e6",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/europa.webp",
@@ -122218,7 +119797,7 @@ export const evmNetworks = [
   {
     id: "476158412",
     isTestnet: true,
-    sortIndex: 1112,
+    sortIndex: 1094,
     name: "SKALE Europa Hub Testnet",
     themeColor: "#7bd0e6",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/europa.webp",
@@ -122247,7 +119826,7 @@ export const evmNetworks = [
   {
     id: "1482601649",
     isTestnet: true,
-    sortIndex: 1113,
+    sortIndex: 1095,
     name: "SKALE Nebula Hub",
     themeColor: "#ffe2ff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/nebula.webp",
@@ -122276,7 +119855,7 @@ export const evmNetworks = [
   {
     id: "503129905",
     isTestnet: true,
-    sortIndex: 1114,
+    sortIndex: 1096,
     name: "SKALE Nebula Hub Testnet",
     themeColor: "#ffe2ff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/nebula.webp",
@@ -122305,7 +119884,7 @@ export const evmNetworks = [
   {
     id: "1350216234",
     isTestnet: true,
-    sortIndex: 1115,
+    sortIndex: 1097,
     name: "SKALE Titan Hub",
     themeColor: "#ffaf54",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/titan.webp",
@@ -122334,7 +119913,7 @@ export const evmNetworks = [
   {
     id: "1517929550",
     isTestnet: true,
-    sortIndex: 1116,
+    sortIndex: 1098,
     name: "SKALE Titan Hub Testnet",
     themeColor: "#ffaf54",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/titan.webp",
@@ -122361,41 +119940,9 @@ export const evmNetworks = [
     isDefault: false,
   },
   {
-    id: "10001",
-    isTestnet: true,
-    sortIndex: 1118,
-    name: "Smart Bitcoin Cash Testnet",
-    themeColor: "#505050",
-    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
-    nativeToken: null,
-    tokens: [],
-    explorerUrl: null,
-    rpcs: [
-      {
-        url: "https://rpc-testnet.smartbch.org",
-      },
-      {
-        url: "https://smartbch.devops.cash/testnet",
-      },
-    ],
-    substrateChain: null,
-    balancesConfig: [
-      {
-        moduleType: "evm-native",
-        moduleConfig: {
-          symbol: "BCHT",
-          decimals: 18,
-          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/unknown.svg",
-        },
-      },
-    ],
-    balancesMetadata: [],
-    isDefault: false,
-  },
-  {
     id: "1177",
     isTestnet: true,
-    sortIndex: 1119,
+    sortIndex: 1101,
     name: "Smart Host Teknoloji TESTNET",
     themeColor: "#6e4c80",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/smarthost.webp",
@@ -122422,9 +119969,38 @@ export const evmNetworks = [
     isDefault: false,
   },
   {
+    id: "82459",
+    isTestnet: true,
+    sortIndex: 1102,
+    name: "Smart Layer Network Testnet",
+    themeColor: "#505050",
+    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
+    nativeToken: null,
+    tokens: [],
+    explorerUrl: "https://explorer.test.smartlayer.network",
+    rpcs: [
+      {
+        url: "https://rpc.test.smartlayer.network",
+      },
+    ],
+    substrateChain: null,
+    balancesConfig: [
+      {
+        moduleType: "evm-native",
+        moduleConfig: {
+          symbol: "SU",
+          decimals: 18,
+          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/unknown.svg",
+        },
+      },
+    ],
+    balancesMetadata: [],
+    isDefault: false,
+  },
+  {
     id: "2332",
     isTestnet: true,
-    sortIndex: 1122,
+    sortIndex: 1105,
     name: "SOMA Network Mainnet",
     themeColor: "#ffe5ff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/soma.webp",
@@ -122462,7 +120038,7 @@ export const evmNetworks = [
   {
     id: "2323",
     isTestnet: true,
-    sortIndex: 1123,
+    sortIndex: 1106,
     name: "SOMA Network Testnet",
     themeColor: "#ffe5ff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/soma.webp",
@@ -122503,7 +120079,7 @@ export const evmNetworks = [
   {
     id: "10101010",
     isTestnet: true,
-    sortIndex: 1127,
+    sortIndex: 1110,
     name: "Soverun Mainnet",
     themeColor: "#8a3b98",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/soverun.webp",
@@ -122532,7 +120108,7 @@ export const evmNetworks = [
   {
     id: "101010",
     isTestnet: true,
-    sortIndex: 1128,
+    sortIndex: 1111,
     name: "Soverun Testnet",
     themeColor: "#8a3b98",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/soverunTestnet.webp",
@@ -122561,7 +120137,7 @@ export const evmNetworks = [
   {
     id: "14000",
     isTestnet: true,
-    sortIndex: 1129,
+    sortIndex: 1112,
     name: "SPS Testnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -122588,38 +120164,9 @@ export const evmNetworks = [
     isDefault: false,
   },
   {
-    id: "700",
-    isTestnet: true,
-    sortIndex: 1130,
-    name: "Star Social Testnet",
-    themeColor: "#505050",
-    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
-    nativeToken: null,
-    tokens: [],
-    explorerUrl: "https://avastar.info",
-    rpcs: [
-      {
-        url: "https://avastar.cc/ext/bc/C/rpc",
-      },
-    ],
-    substrateChain: null,
-    balancesConfig: [
-      {
-        moduleType: "evm-native",
-        moduleConfig: {
-          symbol: "SNS",
-          decimals: 18,
-          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/unknown.svg",
-        },
-      },
-    ],
-    balancesMetadata: [],
-    isDefault: false,
-  },
-  {
     id: "12345",
     isTestnet: true,
-    sortIndex: 1131,
+    sortIndex: 1114,
     name: "Step Testnet",
     themeColor: "#ffffff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/step.webp",
@@ -122646,9 +120193,38 @@ export const evmNetworks = [
     isDefault: false,
   },
   {
+    id: "8727",
+    isTestnet: true,
+    sortIndex: 1115,
+    name: "Storagechain Testnet",
+    themeColor: "#ffa600",
+    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/storagechain.webp",
+    nativeToken: null,
+    tokens: [],
+    explorerUrl: "https://explorer-storagechain.invo.zone/?network=StorageChain%20Testnet",
+    rpcs: [
+      {
+        url: "https://testnet-validator.storagechain.io",
+      },
+    ],
+    substrateChain: null,
+    balancesConfig: [
+      {
+        moduleType: "evm-native",
+        moduleConfig: {
+          symbol: "STOR",
+          decimals: 18,
+          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/unknown.svg",
+        },
+      },
+    ],
+    balancesMetadata: [],
+    isDefault: false,
+  },
+  {
     id: "2047",
     isTestnet: true,
-    sortIndex: 1132,
+    sortIndex: 1116,
     name: "Stratos Testnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -122677,7 +120253,7 @@ export const evmNetworks = [
   {
     id: "1969",
     isTestnet: true,
-    sortIndex: 1138,
+    sortIndex: 1122,
     name: "Super Smart Chain Testnet",
     themeColor: "#ffc72b",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/super.webp",
@@ -122706,7 +120282,7 @@ export const evmNetworks = [
   {
     id: "1291",
     isTestnet: true,
-    sortIndex: 1139,
+    sortIndex: 1123,
     name: "Swisstronik Testnet",
     themeColor: "#da291c",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/swisstronik.svg",
@@ -122735,7 +120311,7 @@ export const evmNetworks = [
   {
     id: "647",
     isTestnet: true,
-    sortIndex: 1140,
+    sortIndex: 1124,
     name: "SX Network Testnet",
     themeColor: "#bcf8e6",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/SX.webp",
@@ -122764,7 +120340,7 @@ export const evmNetworks = [
   {
     id: "444",
     isTestnet: true,
-    sortIndex: 1141,
+    sortIndex: 1125,
     name: "Synapse Chain Testnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -122793,7 +120369,7 @@ export const evmNetworks = [
   {
     id: "57",
     isTestnet: true,
-    sortIndex: 1142,
+    sortIndex: 1126,
     name: "Syscoin Mainnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -122916,7 +120492,7 @@ export const evmNetworks = [
   {
     id: "5700",
     isTestnet: true,
-    sortIndex: 1143,
+    sortIndex: 1127,
     name: "Syscoin Tanenbaum Testnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -122948,7 +120524,7 @@ export const evmNetworks = [
   {
     id: "558",
     isTestnet: true,
-    sortIndex: 1146,
+    sortIndex: 1130,
     name: "Tao Network",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -122980,7 +120556,7 @@ export const evmNetworks = [
   {
     id: "842",
     isTestnet: true,
-    sortIndex: 1147,
+    sortIndex: 1131,
     name: "Taraxa Testnet",
     themeColor: "#25d477",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/taraxa.webp",
@@ -123009,7 +120585,7 @@ export const evmNetworks = [
   {
     id: "2023",
     isTestnet: true,
-    sortIndex: 1148,
+    sortIndex: 1132,
     name: "Taycan Testnet",
     themeColor: "#08c8ce",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/shuffle.webp",
@@ -123038,7 +120614,7 @@ export const evmNetworks = [
   {
     id: "1708",
     isTestnet: true,
-    sortIndex: 1149,
+    sortIndex: 1133,
     name: "TBSI Testnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -123065,38 +120641,9 @@ export const evmNetworks = [
     isDefault: false,
   },
   {
-    id: "8001",
-    isTestnet: true,
-    sortIndex: 1150,
-    name: "Teleport Testnet",
-    themeColor: "#505050",
-    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
-    nativeToken: null,
-    tokens: [],
-    explorerUrl: "https://evm-explorer.testnet.teleport.network",
-    rpcs: [
-      {
-        url: "https://evm-rpc.testnet.teleport.network",
-      },
-    ],
-    substrateChain: null,
-    balancesConfig: [
-      {
-        moduleType: "evm-native",
-        moduleConfig: {
-          symbol: "TELE",
-          decimals: 18,
-          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/unknown.svg",
-        },
-      },
-    ],
-    balancesMetadata: [],
-    isDefault: false,
-  },
-  {
     id: "41",
     isTestnet: true,
-    sortIndex: 1151,
+    sortIndex: 1134,
     name: "Telos EVM Testnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -123125,7 +120672,7 @@ export const evmNetworks = [
   {
     id: "155",
     isTestnet: true,
-    sortIndex: 1152,
+    sortIndex: 1136,
     name: "Tenet Testnet",
     themeColor: "#ffffff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/tenet.svg",
@@ -123152,38 +120699,9 @@ export const evmNetworks = [
     isDefault: false,
   },
   {
-    id: "8181",
-    isTestnet: true,
-    sortIndex: 1154,
-    name: "Testnet BeOne Chain",
-    themeColor: "#f37621",
-    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/beonechain.webp",
-    nativeToken: null,
-    tokens: [],
-    explorerUrl: "https://testnet.beonescan.com",
-    rpcs: [
-      {
-        url: "https://pre-boc1.beonechain.com",
-      },
-    ],
-    substrateChain: null,
-    balancesConfig: [
-      {
-        moduleType: "evm-native",
-        moduleConfig: {
-          symbol: "tBOC",
-          decimals: 18,
-          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/unknown.svg",
-        },
-      },
-    ],
-    balancesMetadata: [],
-    isDefault: false,
-  },
-  {
     id: "7672",
     isTestnet: true,
-    sortIndex: 1156,
+    sortIndex: 1140,
     name: "The Root Network - Porcini Testnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -123210,67 +120728,9 @@ export const evmNetworks = [
     isDefault: false,
   },
   {
-    id: "364",
-    isTestnet: true,
-    sortIndex: 1157,
-    name: "Theta Amber Testnet",
-    themeColor: "#505050",
-    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
-    nativeToken: null,
-    tokens: [],
-    explorerUrl: "https://guardian-testnet-amber-explorer.thetatoken.org",
-    rpcs: [
-      {
-        url: "https://eth-rpc-api-amber.thetatoken.org/rpc",
-      },
-    ],
-    substrateChain: null,
-    balancesConfig: [
-      {
-        moduleType: "evm-native",
-        moduleConfig: {
-          symbol: "TFUEL",
-          decimals: 18,
-          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/unknown.svg",
-        },
-      },
-    ],
-    balancesMetadata: [],
-    isDefault: false,
-  },
-  {
-    id: "363",
-    isTestnet: true,
-    sortIndex: 1158,
-    name: "Theta Sapphire Testnet",
-    themeColor: "#505050",
-    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
-    nativeToken: null,
-    tokens: [],
-    explorerUrl: "https://guardian-testnet-sapphire-explorer.thetatoken.org",
-    rpcs: [
-      {
-        url: "https://eth-rpc-api-sapphire.thetatoken.org/rpc",
-      },
-    ],
-    substrateChain: null,
-    balancesConfig: [
-      {
-        moduleType: "evm-native",
-        moduleConfig: {
-          symbol: "TFUEL",
-          decimals: 18,
-          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/unknown.svg",
-        },
-      },
-    ],
-    balancesMetadata: [],
-    isDefault: false,
-  },
-  {
     id: "365",
     isTestnet: true,
-    sortIndex: 1159,
+    sortIndex: 1143,
     name: "Theta Testnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -123297,38 +120757,9 @@ export const evmNetworks = [
     isDefault: false,
   },
   {
-    id: "60000",
-    isTestnet: true,
-    sortIndex: 1160,
-    name: "Thinkium Testnet Chain 0",
-    themeColor: "#505050",
-    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
-    nativeToken: null,
-    tokens: [],
-    explorerUrl: "https://test0.thinkiumscan.net",
-    rpcs: [
-      {
-        url: "https://test.thinkiumrpc.net/",
-      },
-    ],
-    substrateChain: null,
-    balancesConfig: [
-      {
-        moduleType: "evm-native",
-        moduleConfig: {
-          symbol: "TKM",
-          decimals: 18,
-          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/unknown.svg",
-        },
-      },
-    ],
-    balancesMetadata: [],
-    isDefault: false,
-  },
-  {
     id: "60001",
     isTestnet: true,
-    sortIndex: 1161,
+    sortIndex: 1145,
     name: "Thinkium Testnet Chain 1",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -123357,7 +120788,7 @@ export const evmNetworks = [
   {
     id: "60103",
     isTestnet: true,
-    sortIndex: 1162,
+    sortIndex: 1146,
     name: "Thinkium Testnet Chain 103",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -123386,7 +120817,7 @@ export const evmNetworks = [
   {
     id: "60002",
     isTestnet: true,
-    sortIndex: 1163,
+    sortIndex: 1147,
     name: "Thinkium Testnet Chain 2",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -123415,7 +120846,7 @@ export const evmNetworks = [
   {
     id: "18",
     isTestnet: true,
-    sortIndex: 1164,
+    sortIndex: 1148,
     name: "ThunderCore Testnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -123444,7 +120875,7 @@ export const evmNetworks = [
   {
     id: "1127469",
     isTestnet: true,
-    sortIndex: 1165,
+    sortIndex: 1149,
     name: "Tiltyard Subnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -123473,7 +120904,7 @@ export const evmNetworks = [
   {
     id: "404040",
     isTestnet: true,
-    sortIndex: 1166,
+    sortIndex: 1150,
     name: "Tipboxcoin Mainnet",
     themeColor: "#eaeef2",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/tipboxcoinIcon.webp",
@@ -123502,7 +120933,7 @@ export const evmNetworks = [
   {
     id: "4141",
     isTestnet: true,
-    sortIndex: 1167,
+    sortIndex: 1151,
     name: "Tipboxcoin Testnet",
     themeColor: "#eaeef2",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/tipboxcoinIcon.webp",
@@ -123531,7 +120962,7 @@ export const evmNetworks = [
   {
     id: "8768",
     isTestnet: true,
-    sortIndex: 1168,
+    sortIndex: 1152,
     name: "TMY Chain",
     themeColor: "#14161d",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/tmychain.svg",
@@ -123558,38 +120989,9 @@ export const evmNetworks = [
     isDefault: false,
   },
   {
-    id: "8655",
-    isTestnet: true,
-    sortIndex: 1169,
-    name: "Toki Testnet",
-    themeColor: "#f9f5ef",
-    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/toki.svg",
-    nativeToken: null,
-    tokens: [],
-    explorerUrl: null,
-    rpcs: [
-      {
-        url: "https://testnet.buildwithtoki.com/v0/rpc",
-      },
-    ],
-    substrateChain: null,
-    balancesConfig: [
-      {
-        moduleType: "evm-native",
-        moduleConfig: {
-          symbol: "TOKI",
-          decimals: 18,
-          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/unknown.svg",
-        },
-      },
-    ],
-    balancesMetadata: [],
-    isDefault: false,
-  },
-  {
     id: "89",
     isTestnet: true,
-    sortIndex: 1170,
+    sortIndex: 1154,
     name: "TomoChain Testnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -123616,38 +121018,9 @@ export const evmNetworks = [
     isDefault: false,
   },
   {
-    id: "8724",
-    isTestnet: true,
-    sortIndex: 1171,
-    name: "TOOL Global Testnet",
-    themeColor: "#505050",
-    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
-    nativeToken: null,
-    tokens: [],
-    explorerUrl: null,
-    rpcs: [
-      {
-        url: "https://testnet-web3.wolot.io",
-      },
-    ],
-    substrateChain: null,
-    balancesConfig: [
-      {
-        moduleType: "evm-native",
-        moduleConfig: {
-          symbol: "OLO",
-          decimals: 18,
-          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/unknown.svg",
-        },
-      },
-    ],
-    balancesMetadata: [],
-    isDefault: false,
-  },
-  {
     id: "8194",
     isTestnet: true,
-    sortIndex: 1172,
+    sortIndex: 1156,
     name: "Torus Testnet",
     themeColor: "#4c3b5c",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/torus.webp",
@@ -123676,7 +121049,7 @@ export const evmNetworks = [
   {
     id: "5005",
     isTestnet: true,
-    sortIndex: 1174,
+    sortIndex: 1158,
     name: "Treasurenet Testnet",
     themeColor: "#215bfb",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/treasurenet.webp",
@@ -123714,7 +121087,7 @@ export const evmNetworks = [
   {
     id: "6065",
     isTestnet: true,
-    sortIndex: 1175,
+    sortIndex: 1159,
     name: "Tres Testnet",
     themeColor: "#d3b16d",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/tresleches.webp",
@@ -123743,7 +121116,7 @@ export const evmNetworks = [
   {
     id: "5353",
     isTestnet: true,
-    sortIndex: 1176,
+    sortIndex: 1160,
     name: "Tritanium Testnet",
     themeColor: "#ffffff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/tritanium.webp",
@@ -123773,38 +121146,9 @@ export const evmNetworks = [
     isDefault: false,
   },
   {
-    id: "15555",
-    isTestnet: true,
-    sortIndex: 1177,
-    name: "Trust EVM Testnet",
-    themeColor: "#505050",
-    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
-    nativeToken: null,
-    tokens: [],
-    explorerUrl: "https://trustscan.one",
-    rpcs: [
-      {
-        url: "https://api.testnet-dev.trust.one",
-      },
-    ],
-    substrateChain: null,
-    balancesConfig: [
-      {
-        moduleType: "evm-native",
-        moduleConfig: {
-          symbol: "EVM",
-          decimals: 18,
-          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/unknown.svg",
-        },
-      },
-    ],
-    balancesMetadata: [],
-    isDefault: false,
-  },
-  {
     id: "330844",
     isTestnet: true,
-    sortIndex: 1178,
+    sortIndex: 1161,
     name: "TTcoin Smart Chain Mainnet",
     themeColor: "#8585a0",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/tscscan.webp",
@@ -123832,38 +121176,9 @@ export const evmNetworks = [
     isDefault: false,
   },
   {
-    id: "99998",
-    isTestnet: true,
-    sortIndex: 1180,
-    name: "UB Smart Chain(testnet)",
-    themeColor: "#505050",
-    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
-    nativeToken: null,
-    tokens: [],
-    explorerUrl: null,
-    rpcs: [
-      {
-        url: "https://testnet.rpc.uschain.network",
-      },
-    ],
-    substrateChain: null,
-    balancesConfig: [
-      {
-        moduleType: "evm-native",
-        moduleConfig: {
-          symbol: "UBC",
-          decimals: 18,
-          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/unknown.svg",
-        },
-      },
-    ],
-    balancesMetadata: [],
-    isDefault: false,
-  },
-  {
     id: "1230",
     isTestnet: true,
-    sortIndex: 1181,
+    sortIndex: 1163,
     name: "Ultron Testnet",
     themeColor: "#ffffff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/ultron.webp",
@@ -123892,7 +121207,7 @@ export const evmNetworks = [
   {
     id: "2484",
     isTestnet: true,
-    sortIndex: 1182,
+    sortIndex: 1164,
     name: "Unicorn Ultra Nebulas Testnet",
     themeColor: "#fcffff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/u2u_nebulas.webp",
@@ -123919,38 +121234,9 @@ export const evmNetworks = [
     isDefault: false,
   },
   {
-    id: "6118",
-    isTestnet: true,
-    sortIndex: 1183,
-    name: "UPTN Testnet",
-    themeColor: "#6046ff",
-    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/uptn.webp",
-    nativeToken: null,
-    tokens: [],
-    explorerUrl: "https://testnet.explorer.uptn.io",
-    rpcs: [
-      {
-        url: "https://node-api.alp.uptn.io/v1/ext/rpc",
-      },
-    ],
-    substrateChain: null,
-    balancesConfig: [
-      {
-        moduleType: "evm-native",
-        moduleConfig: {
-          symbol: "UPTN",
-          decimals: 18,
-          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/unknown.svg",
-        },
-      },
-    ],
-    balancesMetadata: [],
-    isDefault: false,
-  },
-  {
     id: "56789",
     isTestnet: true,
-    sortIndex: 1185,
+    sortIndex: 1166,
     name: "VELO Labs Mainnet",
     themeColor: "#a21648",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/novachain.webp",
@@ -123979,7 +121265,7 @@ export const evmNetworks = [
   {
     id: "4918",
     isTestnet: true,
-    sortIndex: 1186,
+    sortIndex: 1167,
     name: "Venidium Testnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -124008,7 +121294,7 @@ export const evmNetworks = [
   {
     id: "77612",
     isTestnet: true,
-    sortIndex: 1187,
+    sortIndex: 1168,
     name: "Vention Smart Chain Mainnet",
     themeColor: "#0081f5",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/vention.webp",
@@ -124037,7 +121323,7 @@ export const evmNetworks = [
   {
     id: "741",
     isTestnet: true,
-    sortIndex: 1188,
+    sortIndex: 1169,
     name: "Vention Smart Chain Testnet",
     themeColor: "#0081f5",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/ventionTestnet.webp",
@@ -124066,7 +121352,7 @@ export const evmNetworks = [
   {
     id: "5522",
     isTestnet: true,
-    sortIndex: 1189,
+    sortIndex: 1170,
     name: "VEX EVM TESTNET",
     themeColor: "#ffffff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/vex.webp",
@@ -124093,9 +121379,38 @@ export const evmNetworks = [
     isDefault: false,
   },
   {
+    id: "601",
+    isTestnet: true,
+    sortIndex: 1171,
+    name: "Vine Testnet",
+    themeColor: "#00b3f0",
+    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/vine.webp",
+    nativeToken: null,
+    tokens: [],
+    explorerUrl: "https://vne.network/rose",
+    rpcs: [
+      {
+        url: "https://rpc-testnet.vne.network",
+      },
+    ],
+    substrateChain: null,
+    balancesConfig: [
+      {
+        moduleType: "evm-native",
+        moduleConfig: {
+          symbol: "VNE",
+          decimals: 18,
+          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/unknown.svg",
+        },
+      },
+    ],
+    balancesMetadata: [],
+    isDefault: false,
+  },
+  {
     id: "206",
     isTestnet: true,
-    sortIndex: 1190,
+    sortIndex: 1172,
     name: "VinuChain Testnet",
     themeColor: "#8936e8",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/vitainu-testnet.webp",
@@ -124124,7 +121439,7 @@ export const evmNetworks = [
   {
     id: "666666",
     isTestnet: true,
-    sortIndex: 1191,
+    sortIndex: 1173,
     name: "Vision - Vpioneer Test Chain",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -124153,7 +121468,7 @@ export const evmNetworks = [
   {
     id: "11111",
     isTestnet: true,
-    sortIndex: 1192,
+    sortIndex: 1174,
     name: "WAGMI",
     themeColor: "#ffe669",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/wagmi.webp",
@@ -124182,7 +121497,7 @@ export const evmNetworks = [
   {
     id: "999",
     isTestnet: true,
-    sortIndex: 1193,
+    sortIndex: 1175,
     name: "Wanchain Testnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -124211,7 +121526,7 @@ export const evmNetworks = [
   {
     id: "688",
     isTestnet: true,
-    sortIndex: 1195,
+    sortIndex: 1177,
     name: "Watr Testnet",
     themeColor: "#f5f5f3",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/rococo-watr-testnet.svg",
@@ -124242,7 +121557,7 @@ export const evmNetworks = [
   {
     id: "102",
     isTestnet: true,
-    sortIndex: 1196,
+    sortIndex: 1178,
     name: "Web3Games Testnet",
     themeColor: "#ffffff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/web3games.webp",
@@ -124277,7 +121592,7 @@ export const evmNetworks = [
   {
     id: "3333",
     isTestnet: true,
-    sortIndex: 1197,
+    sortIndex: 1179,
     name: "Web3Q Testnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -124304,38 +121619,9 @@ export const evmNetworks = [
     isDefault: false,
   },
   {
-    id: "444900",
-    isTestnet: true,
-    sortIndex: 1198,
-    name: "Weelink Testnet",
-    themeColor: "#505050",
-    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
-    nativeToken: null,
-    tokens: [],
-    explorerUrl: "https://weelink.cloud/#/blockView/overview",
-    rpcs: [
-      {
-        url: "https://weelinknode1c.gw002.oneitfarm.com",
-      },
-    ],
-    substrateChain: null,
-    balancesConfig: [
-      {
-        moduleType: "evm-native",
-        moduleConfig: {
-          symbol: "tWLK",
-          decimals: 18,
-          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/unknown.svg",
-        },
-      },
-    ],
-    balancesMetadata: [],
-    isDefault: false,
-  },
-  {
     id: "1112",
     isTestnet: true,
-    sortIndex: 1199,
+    sortIndex: 1180,
     name: "WEMIX3.0 Testnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -124364,7 +121650,7 @@ export const evmNetworks = [
   {
     id: "2625",
     isTestnet: true,
-    sortIndex: 1202,
+    sortIndex: 1183,
     name: "WhiteBIT Network Testnet",
     themeColor: "#eec05a",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/whitebit-testnet.svg",
@@ -124393,7 +121679,7 @@ export const evmNetworks = [
   {
     id: "49049",
     isTestnet: true,
-    sortIndex: 1203,
+    sortIndex: 1184,
     name: "Wireshape Floripa Testnet",
     themeColor: "#fff19e",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/wireshape.webp",
@@ -124425,7 +121711,7 @@ export const evmNetworks = [
   {
     id: "10395",
     isTestnet: true,
-    sortIndex: 1204,
+    sortIndex: 1185,
     name: "Worldland Testnet",
     themeColor: "#e2312b",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/worldland.webp",
@@ -124442,7 +121728,7 @@ export const evmNetworks = [
       {
         moduleType: "evm-native",
         moduleConfig: {
-          symbol: "WL",
+          symbol: "WLC",
           decimals: 18,
           logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/unknown.svg",
         },
@@ -124454,7 +121740,7 @@ export const evmNetworks = [
   {
     id: "309",
     isTestnet: true,
-    sortIndex: 1205,
+    sortIndex: 1186,
     name: "Wyzth Testnet",
     themeColor: "#ffffff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/wyzth_icon.webp",
@@ -124483,7 +121769,7 @@ export const evmNetworks = [
   {
     id: "204005",
     isTestnet: true,
-    sortIndex: 1206,
+    sortIndex: 1187,
     name: "X1 Network",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -124512,7 +121798,7 @@ export const evmNetworks = [
   {
     id: "195",
     isTestnet: true,
-    sortIndex: 1207,
+    sortIndex: 1188,
     name: "X1 Testnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -124544,7 +121830,7 @@ export const evmNetworks = [
   {
     id: "51",
     isTestnet: true,
-    sortIndex: 1208,
+    sortIndex: 1189,
     name: "XDC Apothem Network",
     themeColor: "#b7b7b5",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/xdc.webp",
@@ -124576,7 +121862,7 @@ export const evmNetworks = [
   {
     id: "520",
     isTestnet: true,
-    sortIndex: 1210,
+    sortIndex: 1191,
     name: "XT Smart Chain Mainnet",
     themeColor: "#ffbf40",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/xsc.webp",
@@ -124611,7 +121897,7 @@ export const evmNetworks = [
   {
     id: "50006",
     isTestnet: true,
-    sortIndex: 1212,
+    sortIndex: 1193,
     name: "Yooldo Verse Testnet",
     themeColor: "#838b9d",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/yooldo_verse.webp",
@@ -124640,7 +121926,7 @@ export const evmNetworks = [
   {
     id: "3331",
     isTestnet: true,
-    sortIndex: 1213,
+    sortIndex: 1194,
     name: "ZCore Testnet",
     themeColor: "#105f54",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/zcore.webp",
@@ -124669,7 +121955,7 @@ export const evmNetworks = [
   {
     id: "383414847825",
     isTestnet: true,
-    sortIndex: 1215,
+    sortIndex: 1196,
     name: "Zeniq",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -124698,7 +121984,7 @@ export const evmNetworks = [
   {
     id: "7001",
     isTestnet: true,
-    sortIndex: 1216,
+    sortIndex: 1197,
     name: "ZetaChain Athens 3 Testnet",
     themeColor: "#005740",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/zetachain.webp",
@@ -124725,38 +122011,9 @@ export const evmNetworks = [
     isDefault: false,
   },
   {
-    id: "1337803",
-    isTestnet: true,
-    sortIndex: 1217,
-    name: "Zhejiang",
-    themeColor: "#ffffff",
-    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/ethereum.webp",
-    nativeToken: null,
-    tokens: [],
-    explorerUrl: "https://zhejiang.beaconcha.in",
-    rpcs: [
-      {
-        url: "https://rpc.zhejiang.ethpandaops.io",
-      },
-    ],
-    substrateChain: null,
-    balancesConfig: [
-      {
-        moduleType: "evm-native",
-        moduleConfig: {
-          symbol: "ETH",
-          decimals: 18,
-          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/eth.svg",
-        },
-      },
-    ],
-    balancesMetadata: [],
-    isDefault: false,
-  },
-  {
     id: "33469",
     isTestnet: true,
-    sortIndex: 1218,
+    sortIndex: 1198,
     name: "Zilliqa 2 EVM Devnet",
     themeColor: "#ffffff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/zilliqa.webp",
@@ -124785,7 +122042,7 @@ export const evmNetworks = [
   {
     id: "33385",
     isTestnet: true,
-    sortIndex: 1219,
+    sortIndex: 1199,
     name: "Zilliqa EVM Devnet",
     themeColor: "#ffffff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/zilliqa.webp",
@@ -124814,7 +122071,7 @@ export const evmNetworks = [
   {
     id: "32990",
     isTestnet: true,
-    sortIndex: 1220,
+    sortIndex: 1200,
     name: "Zilliqa EVM Isolated Server",
     themeColor: "#ffffff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/zilliqa.webp",
@@ -124843,7 +122100,7 @@ export const evmNetworks = [
   {
     id: "33101",
     isTestnet: true,
-    sortIndex: 1221,
+    sortIndex: 1201,
     name: "Zilliqa EVM Testnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -124870,12 +122127,44 @@ export const evmNetworks = [
     isDefault: false,
   },
   {
+    id: "1261120",
+    isTestnet: true,
+    sortIndex: 1202,
+    name: "zKatana",
+    themeColor: "#0be3ff",
+    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/astarzk.webp",
+    nativeToken: null,
+    tokens: [],
+    explorerUrl: "https://zkatana.blockscout.com",
+    rpcs: [
+      {
+        url: "https://rpc.zkatana.gelato.digital",
+      },
+      {
+        url: "https://rpc.startale.com/zkatana",
+      },
+    ],
+    substrateChain: null,
+    balancesConfig: [
+      {
+        moduleType: "evm-native",
+        moduleConfig: {
+          symbol: "ETH",
+          decimals: 18,
+          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/eth.svg",
+        },
+      },
+    ],
+    balancesMetadata: [],
+    isDefault: false,
+  },
+  {
     id: "43851",
     isTestnet: true,
-    sortIndex: 1222,
+    sortIndex: 1203,
     name: "ZKFair Testnet",
-    themeColor: "#505050",
-    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
+    themeColor: "#ffffff",
+    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/zkfair.webp",
     nativeToken: null,
     tokens: [],
     explorerUrl: "https://testnet-scan.zkfair.io",
@@ -124901,7 +122190,7 @@ export const evmNetworks = [
   {
     id: "300",
     isTestnet: true,
-    sortIndex: 1223,
+    sortIndex: 1204,
     name: "zkSync Sepolia Testnet",
     themeColor: "#ffffff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/zksync-era.svg",
@@ -124930,7 +122219,7 @@ export const evmNetworks = [
   {
     id: "999999999",
     isTestnet: true,
-    sortIndex: 1224,
+    sortIndex: 1205,
     name: "Zora Sepolia Testnet",
     themeColor: "#131b13",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/zoraSepoliaTestnet.webp",
@@ -124955,34 +122244,5 @@ export const evmNetworks = [
     ],
     balancesMetadata: [],
     isDefault: false,
-  },
-  {
-    id: "595",
-    isTestnet: true,
-    sortIndex: 1225,
-    name: null,
-    themeColor: "#505050",
-    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
-    nativeToken: null,
-    tokens: [],
-    explorerUrl: null,
-    rpcs: [
-      {
-        url: "https://tc7-eth.aca-dev.network",
-      },
-    ],
-    substrateChain: null,
-    balancesConfig: [
-      {
-        moduleType: "evm-native",
-        moduleConfig: {
-          symbol: "mACA",
-          decimals: 18,
-          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/unknown.svg",
-        },
-      },
-    ],
-    balancesMetadata: [],
-    isDefault: true,
   },
 ]
