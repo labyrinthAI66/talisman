@@ -298,7 +298,7 @@ export const chains = [
     chainType: "Live",
     implName: "parity-kusama",
     specName: "kusama",
-    specVersion: "1001000",
+    specVersion: "1001002",
     nativeToken: {
       id: "kusama-substrate-native",
     },
@@ -2161,7 +2161,7 @@ export const chains = [
     chainType: "Live",
     implName: "bifrost_polkadot",
     specName: "bifrost_polkadot",
-    specVersion: "992",
+    specVersion: "993",
     nativeToken: {
       id: "bifrost-polkadot-substrate-native",
     },
@@ -6227,7 +6227,7 @@ export const chains = [
     chainType: "Live",
     implName: "statemine",
     specName: "statemine",
-    specVersion: "1001001",
+    specVersion: "1001002",
     nativeToken: {
       id: "kusama-asset-hub-substrate-native",
     },
@@ -8340,7 +8340,7 @@ export const chains = [
     chainType: "Live",
     implName: "robonomics-airalab",
     specName: "robonomics",
-    specVersion: "31",
+    specVersion: "16",
     nativeToken: {
       id: "robonomics-kusama-substrate-native",
     },
@@ -9281,7 +9281,7 @@ export const chains = [
     chainType: "Live",
     implName: "parity-rococo-v2.0",
     specName: "rococo",
-    specVersion: "1006002",
+    specVersion: "1007000",
     nativeToken: {
       id: "rococo-testnet-substrate-native",
     },
@@ -10424,7 +10424,7 @@ export const chains = [
     chainType: "Live",
     implName: "integritee-full",
     specName: "integritee-parachain",
-    specVersion: "44",
+    specVersion: "45",
     nativeToken: {
       id: "rococo-integritee-testnet-substrate-native",
     },
@@ -10625,7 +10625,7 @@ export const chains = [
     chainType: "Live",
     implName: "mashnet-node",
     specName: "mashnet-node",
-    specVersion: "11110",
+    specVersion: "11210",
     nativeToken: {
       id: "kilt-testnet-standalone-2-substrate-native",
     },

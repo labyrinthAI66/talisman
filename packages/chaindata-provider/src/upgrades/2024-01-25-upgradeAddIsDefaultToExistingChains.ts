@@ -1,12 +1,6 @@
-import {
-  Chain,
-  ChainId,
-  EvmNetwork,
-  EvmNetworkId,
-  Token,
-  TokenId,
-} from "@talismn/chaindata-provider"
 import { Transaction } from "dexie"
+
+import { Chain, ChainId, EvmNetwork, EvmNetworkId, Token, TokenId } from "../types"
 
 // for DB version 2, Wallet version 1.21.0
 export const upgradeAddIsDefaultToExistingChains = async (tx: Transaction) => {

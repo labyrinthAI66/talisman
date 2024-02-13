@@ -1,3 +1,5 @@
+import { Dexie } from "dexie"
+
 import {
   Chain,
   ChainId,
@@ -7,9 +9,7 @@ import {
   EvmNetworkId,
   Token,
   TokenId,
-} from "@talismn/chaindata-provider"
-import { Dexie } from "dexie"
-
+} from "./types"
 import { upgradeRemoveSymbolFromNativeTokenId } from "./upgrades"
 import { upgradeAddIsDefaultToExistingChains } from "./upgrades/2024-01-25-upgradeAddIsDefaultToExistingChains"
 

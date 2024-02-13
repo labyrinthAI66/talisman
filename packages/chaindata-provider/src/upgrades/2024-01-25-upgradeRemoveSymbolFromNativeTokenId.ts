@@ -1,12 +1,6 @@
-import {
-  Chain,
-  ChainId,
-  EvmNetwork,
-  EvmNetworkId,
-  Token,
-  TokenId,
-} from "@talismn/chaindata-provider"
 import { Transaction } from "dexie"
+
+import { Chain, ChainId, EvmNetwork, EvmNetworkId, Token, TokenId } from "../types"
 
 const subNativeTokenId = (chainId: ChainId) =>
   `${chainId}-substrate-native`.toLowerCase().replace(/ /g, "-")
