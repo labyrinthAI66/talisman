@@ -4917,6 +4917,14 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/runblox-arbitrum.webp",
             },
             {
+              symbol: "RWAS",
+              coingeckoId: "rwa-finance",
+              contractAddress: "0x1f2b426417663ac76eb92149a037753a45969f31",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/rwa-finance.webp",
+            },
+            {
               symbol: "SANCTA",
               coingeckoId: "sanctum-coin",
               contractAddress: "0x810cf1757b51963102e0b4fe9fdfcdf749dea98a",
@@ -6417,7 +6425,7 @@ export const evmNetworks = [
   {
     id: "160",
     isTestnet: false,
-    sortIndex: 43,
+    sortIndex: 42,
     name: "Armonia Eva Chain Mainnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -6446,7 +6454,7 @@ export const evmNetworks = [
   {
     id: "10242",
     isTestnet: false,
-    sortIndex: 44,
+    sortIndex: 43,
     name: "Arthera Mainnet",
     themeColor: "#5171e1",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/arthera.webp",
@@ -6475,7 +6483,7 @@ export const evmNetworks = [
   {
     id: "246529",
     isTestnet: false,
-    sortIndex: 45,
+    sortIndex: 44,
     name: "ARTIS sigma1",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -6504,7 +6512,7 @@ export const evmNetworks = [
   {
     id: "456",
     isTestnet: false,
-    sortIndex: 46,
+    sortIndex: 45,
     name: "ARZIO Chain",
     themeColor: "#fa7306",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/arzio.webp",
@@ -6533,7 +6541,7 @@ export const evmNetworks = [
   {
     id: "592",
     isTestnet: false,
-    sortIndex: 48,
+    sortIndex: 47,
     name: "Astar",
     themeColor: "#03b0fb",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/astar.svg",
@@ -6689,7 +6697,7 @@ export const evmNetworks = [
   {
     id: "3776",
     isTestnet: false,
-    sortIndex: 49,
+    sortIndex: 48,
     name: "Astar zkEVM",
     themeColor: "#018af5",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/astar.webp",
@@ -6774,7 +6782,7 @@ export const evmNetworks = [
   {
     id: "6038361",
     isTestnet: false,
-    sortIndex: 50,
+    sortIndex: 49,
     name: "Astar zKyoto",
     themeColor: "#0be3ff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/astarzk.webp",
@@ -6806,7 +6814,7 @@ export const evmNetworks = [
   {
     id: "1971",
     isTestnet: false,
-    sortIndex: 51,
+    sortIndex: 50,
     name: "Atelier",
     themeColor: "#f23e65",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/atlr.webp",
@@ -6835,7 +6843,7 @@ export const evmNetworks = [
   {
     id: "1313161554",
     isTestnet: false,
-    sortIndex: 53,
+    sortIndex: 52,
     name: "Aurora Mainnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -7211,7 +7219,7 @@ export const evmNetworks = [
   {
     id: "43114",
     isTestnet: false,
-    sortIndex: 55,
+    sortIndex: 53,
     name: "Avalanche C-Chain",
     themeColor: "#e84143",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/avax.webp",
@@ -10779,7 +10787,7 @@ export const evmNetworks = [
   {
     id: "33333",
     isTestnet: false,
-    sortIndex: 57,
+    sortIndex: 55,
     name: "Aves Mainnet",
     themeColor: "#ffffff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/aves.webp",
@@ -10808,7 +10816,7 @@ export const evmNetworks = [
   {
     id: "634",
     isTestnet: false,
-    sortIndex: 58,
+    sortIndex: 56,
     name: "Avocado",
     themeColor: "#15a34a",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/avocado.webp",
@@ -10837,7 +10845,7 @@ export const evmNetworks = [
   {
     id: "61800",
     isTestnet: false,
-    sortIndex: 59,
+    sortIndex: 57,
     name: "AxelChain Dev-Net",
     themeColor: "#878d04",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/axelium.svg",
@@ -10866,7 +10874,7 @@ export const evmNetworks = [
   {
     id: "5165",
     isTestnet: false,
-    sortIndex: 60,
+    sortIndex: 58,
     name: "Bahamut",
     themeColor: "#ff008c",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/bahamut.webp",
@@ -10901,7 +10909,7 @@ export const evmNetworks = [
   {
     id: "876",
     isTestnet: false,
-    sortIndex: 62,
+    sortIndex: 60,
     name: "Bandai Namco Research Verse Mainnet",
     themeColor: "#ffffff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/bnken.webp",
@@ -10930,7 +10938,7 @@ export const evmNetworks = [
   {
     id: "8453",
     isTestnet: false,
-    sortIndex: 63,
+    sortIndex: 61,
     name: "Base",
     themeColor: "#0051fe",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/base.webp",
@@ -12348,6 +12356,14 @@ export const evmNetworks = [
               decimals: 18,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/fomo-base.webp",
+            },
+            {
+              symbol: "FOMO",
+              coingeckoId: "fomo-bull-club",
+              contractAddress: "0x9a86980d3625b4a6e69d8a4606d51cbc019e2002",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/fomo-bull-club.webp",
             },
             {
               symbol: "FORTUNE",
@@ -13871,7 +13887,7 @@ export const evmNetworks = [
   {
     id: "641230",
     isTestnet: false,
-    sortIndex: 66,
+    sortIndex: 64,
     name: "Bear Network Chain Mainnet",
     themeColor: "#ffc437",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/brnkc.webp",
@@ -13903,7 +13919,7 @@ export const evmNetworks = [
   {
     id: "1501",
     isTestnet: false,
-    sortIndex: 68,
+    sortIndex: 66,
     name: "BEVM Canary",
     themeColor: "#e6ca84",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/bevmcanary.webp",
@@ -13935,7 +13951,7 @@ export const evmNetworks = [
   {
     id: "11501",
     isTestnet: false,
-    sortIndex: 69,
+    sortIndex: 67,
     name: "BEVM Mainnet",
     themeColor: "#fef6dd",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/bevm.webp",
@@ -13967,7 +13983,7 @@ export const evmNetworks = [
   {
     id: "3068",
     isTestnet: false,
-    sortIndex: 71,
+    sortIndex: 69,
     name: "Bifrost Mainnet",
     themeColor: "#ff484c",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/bifrost.webp",
@@ -13999,7 +14015,7 @@ export const evmNetworks = [
   {
     id: "56",
     isTestnet: false,
-    sortIndex: 73,
+    sortIndex: 71,
     name: "Binance Smart Chain",
     themeColor: "#f3ba2f",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/56.svg",
@@ -41024,8 +41040,8 @@ export const evmNetworks = [
             {
               symbol: "WORLD",
               coingeckoId: "worldwide",
-              contractAddress: "0x3da6755bb5cba4c7228272eed00e258b4aa7a5f3",
-              decimals: 18,
+              contractAddress: "0x1ade948c18953d7b93378b296b695250d588cf74",
+              decimals: 9,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/worldwide.webp",
             },
@@ -42199,7 +42215,7 @@ export const evmNetworks = [
   {
     id: "198",
     isTestnet: false,
-    sortIndex: 74,
+    sortIndex: 72,
     name: "Bitchain Mainnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -42228,7 +42244,7 @@ export const evmNetworks = [
   {
     id: "1907",
     isTestnet: false,
-    sortIndex: 75,
+    sortIndex: 73,
     name: "Bitcichain Mainnet",
     themeColor: "#ea5615",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/bitci.svg",
@@ -42753,7 +42769,7 @@ export const evmNetworks = [
   {
     id: "2203",
     isTestnet: false,
-    sortIndex: 77,
+    sortIndex: 75,
     name: "Bitcoin EVM",
     themeColor: "#f7951b",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/ebtc.webp",
@@ -42782,7 +42798,7 @@ export const evmNetworks = [
   {
     id: "32520",
     isTestnet: false,
-    sortIndex: 78,
+    sortIndex: 76,
     name: "Bitgert Mainnet",
     themeColor: "#1fbbbf",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/brise.webp",
@@ -42868,7 +42884,7 @@ export const evmNetworks = [
   {
     id: "188710",
     isTestnet: false,
-    sortIndex: 80,
+    sortIndex: 78,
     name: "Bitica Chain Mainnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -42897,7 +42913,7 @@ export const evmNetworks = [
   {
     id: "96",
     isTestnet: false,
-    sortIndex: 81,
+    sortIndex: 79,
     name: "Bitkub Chain",
     themeColor: "#01d866",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/bkc.webp",
@@ -42966,7 +42982,7 @@ export const evmNetworks = [
   {
     id: "200901",
     isTestnet: false,
-    sortIndex: 82,
+    sortIndex: 80,
     name: "Bitlayer Mainnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -43001,7 +43017,7 @@ export const evmNetworks = [
   {
     id: "210",
     isTestnet: false,
-    sortIndex: 83,
+    sortIndex: 81,
     name: "Bitnet",
     themeColor: "#4772bc",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/bitnet.webp",
@@ -43034,7 +43050,7 @@ export const evmNetworks = [
   {
     id: "7171",
     isTestnet: false,
-    sortIndex: 84,
+    sortIndex: 82,
     name: "Bitrock Mainnet",
     themeColor: "#a0a1a3",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/bitrock.svg",
@@ -43067,7 +43083,7 @@ export const evmNetworks = [
   {
     id: "199",
     isTestnet: false,
-    sortIndex: 87,
+    sortIndex: 85,
     name: "BitTorrent Chain Mainnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -43195,7 +43211,7 @@ export const evmNetworks = [
   {
     id: "2999",
     isTestnet: false,
-    sortIndex: 88,
+    sortIndex: 86,
     name: "BitYuan Mainnet",
     themeColor: "#f1b16c",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/bty.webp",
@@ -43224,7 +43240,7 @@ export const evmNetworks = [
   {
     id: "4999",
     isTestnet: false,
-    sortIndex: 89,
+    sortIndex: 87,
     name: "BlackFort Exchange Network",
     themeColor: "#14b9f8",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/bxn.webp",
@@ -43262,7 +43278,7 @@ export const evmNetworks = [
   {
     id: "81457",
     isTestnet: false,
-    sortIndex: 90,
+    sortIndex: 88,
     name: "Blast",
     themeColor: "#fcfe05",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/blast.webp",
@@ -43559,7 +43575,7 @@ export const evmNetworks = [
   {
     id: "238",
     isTestnet: false,
-    sortIndex: 91,
+    sortIndex: 89,
     name: "Blast Mainnet",
     themeColor: "#f00708",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/blastIcon.webp",
@@ -43588,7 +43604,7 @@ export const evmNetworks = [
   {
     id: "10101",
     isTestnet: false,
-    sortIndex: 92,
+    sortIndex: 90,
     name: "Blockchain Genesis Mainnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -43623,7 +43639,7 @@ export const evmNetworks = [
   {
     id: "879151",
     isTestnet: false,
-    sortIndex: 94,
+    sortIndex: 92,
     name: "BlocX Mainnet",
     themeColor: "#0096d7",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/blx.webp",
@@ -43652,7 +43668,7 @@ export const evmNetworks = [
   {
     id: "333313",
     isTestnet: false,
-    sortIndex: 95,
+    sortIndex: 93,
     name: "Bloom Genesis Mainnet",
     themeColor: "#5dbdff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/bloom.webp",
@@ -43681,7 +43697,7 @@ export const evmNetworks = [
   {
     id: "1108",
     isTestnet: false,
-    sortIndex: 97,
+    sortIndex: 95,
     name: "BLXq Mainnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -43710,7 +43726,7 @@ export const evmNetworks = [
   {
     id: "56288",
     isTestnet: false,
-    sortIndex: 99,
+    sortIndex: 97,
     name: "Boba BNB Mainnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -43749,7 +43765,7 @@ export const evmNetworks = [
   {
     id: "288",
     isTestnet: false,
-    sortIndex: 100,
+    sortIndex: 98,
     name: "Boba Network",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -43878,7 +43894,7 @@ export const evmNetworks = [
   {
     id: "77001",
     isTestnet: false,
-    sortIndex: 102,
+    sortIndex: 100,
     name: "BORAchain mainnet",
     themeColor: "#beb9fc",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/bora.svg",
@@ -43907,7 +43923,7 @@ export const evmNetworks = [
   {
     id: "2151",
     isTestnet: false,
-    sortIndex: 103,
+    sortIndex: 101,
     name: "BOSagora Mainnet",
     themeColor: "#004f9d",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/agora.webp",
@@ -43940,7 +43956,7 @@ export const evmNetworks = [
   {
     id: "6001",
     isTestnet: false,
-    sortIndex: 104,
+    sortIndex: 102,
     name: "BounceBit Mainnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -43969,7 +43985,7 @@ export const evmNetworks = [
   {
     id: "434",
     isTestnet: false,
-    sortIndex: 105,
+    sortIndex: 103,
     name: "Boyaa Mainnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -43998,7 +44014,7 @@ export const evmNetworks = [
   {
     id: "279",
     isTestnet: false,
-    sortIndex: 106,
+    sortIndex: 104,
     name: "BPX Blockchain",
     themeColor: "#329600",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/bpx.svg",
@@ -44030,7 +44046,7 @@ export const evmNetworks = [
   {
     id: "7007",
     isTestnet: false,
-    sortIndex: 108,
+    sortIndex: 106,
     name: "BST Chain",
     themeColor: "#4ed8eb",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/bstc.webp",
@@ -44059,7 +44075,7 @@ export const evmNetworks = [
   {
     id: "1657",
     isTestnet: false,
-    sortIndex: 109,
+    sortIndex: 107,
     name: "Btachain",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -44088,7 +44104,7 @@ export const evmNetworks = [
   {
     id: "963",
     isTestnet: false,
-    sortIndex: 110,
+    sortIndex: 108,
     name: "BTC20 Smart Chain",
     themeColor: "#ffffff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/btc20.webp",
@@ -44117,7 +44133,7 @@ export const evmNetworks = [
   {
     id: "820",
     isTestnet: false,
-    sortIndex: 113,
+    sortIndex: 111,
     name: "Callisto Mainnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -44147,7 +44163,7 @@ export const evmNetworks = [
   {
     id: "500",
     isTestnet: false,
-    sortIndex: 115,
+    sortIndex: 113,
     name: "Camino C-Chain",
     themeColor: "#f9fbfc",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/camino.webp",
@@ -44176,7 +44192,7 @@ export const evmNetworks = [
   {
     id: "534",
     isTestnet: false,
-    sortIndex: 116,
+    sortIndex: 114,
     name: "Candle",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -44208,7 +44224,7 @@ export const evmNetworks = [
   {
     id: "7700",
     isTestnet: false,
-    sortIndex: 117,
+    sortIndex: 115,
     name: "Canto",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -44414,7 +44430,7 @@ export const evmNetworks = [
   {
     id: "3003",
     isTestnet: false,
-    sortIndex: 118,
+    sortIndex: 116,
     name: "Canxium Mainnet",
     themeColor: "#4212ad",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/canxium.webp",
@@ -44444,7 +44460,7 @@ export const evmNetworks = [
   {
     id: "9790",
     isTestnet: false,
-    sortIndex: 119,
+    sortIndex: 117,
     name: "Carbon EVM",
     themeColor: "#4ebbbf",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/carbon.webp",
@@ -44474,7 +44490,7 @@ export const evmNetworks = [
   {
     id: "1618",
     isTestnet: false,
-    sortIndex: 120,
+    sortIndex: 118,
     name: "Catecoin Chain Mainnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -44503,7 +44519,7 @@ export const evmNetworks = [
   {
     id: "2121",
     isTestnet: false,
-    sortIndex: 121,
+    sortIndex: 119,
     name: "Catena Mainnet",
     themeColor: "#a6d0dd",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/catena.webp",
@@ -44532,7 +44548,7 @@ export const evmNetworks = [
   {
     id: "42220",
     isTestnet: false,
-    sortIndex: 122,
+    sortIndex: 120,
     name: "Celo Mainnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -44849,7 +44865,7 @@ export const evmNetworks = [
   {
     id: "21337",
     isTestnet: false,
-    sortIndex: 123,
+    sortIndex: 121,
     name: "CENNZnet Azalea",
     themeColor: "#ffffff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/cennz.svg",
@@ -44878,7 +44894,7 @@ export const evmNetworks = [
   {
     id: "2031",
     isTestnet: false,
-    sortIndex: 125,
+    sortIndex: 123,
     name: "Centrifuge",
     themeColor: "#ffffff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/centrifuge.svg",
@@ -44917,7 +44933,7 @@ export const evmNetworks = [
   {
     id: "5555",
     isTestnet: false,
-    sortIndex: 127,
+    sortIndex: 125,
     name: "Chain Verse Mainnet",
     themeColor: "#0cbad1",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/chain_verse.webp",
@@ -44946,7 +44962,7 @@ export const evmNetworks = [
   {
     id: "831",
     isTestnet: false,
-    sortIndex: 129,
+    sortIndex: 128,
     name: "CheckDot Blockchain Devnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -44975,7 +44991,7 @@ export const evmNetworks = [
   {
     id: "1353",
     isTestnet: false,
-    sortIndex: 130,
+    sortIndex: 129,
     name: "CIC Chain Mainnet",
     themeColor: "#3cbdc4",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/cicchain.webp",
@@ -45005,7 +45021,7 @@ export const evmNetworks = [
   {
     id: "31223",
     isTestnet: false,
-    sortIndex: 131,
+    sortIndex: 130,
     name: "CloudTx Mainnet",
     themeColor: "#3f51ea",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/cloudtx.webp",
@@ -45034,7 +45050,7 @@ export const evmNetworks = [
   {
     id: "33210",
     isTestnet: false,
-    sortIndex: 132,
+    sortIndex: 131,
     name: "Cloudverse Subnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -45063,7 +45079,7 @@ export const evmNetworks = [
   {
     id: "1024",
     isTestnet: false,
-    sortIndex: 134,
+    sortIndex: 132,
     name: "CLV Parachain",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -45093,7 +45109,7 @@ export const evmNetworks = [
   {
     id: "256256",
     isTestnet: false,
-    sortIndex: 135,
+    sortIndex: 133,
     name: "CMP-Mainnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -45123,7 +45139,7 @@ export const evmNetworks = [
   {
     id: "9223",
     isTestnet: false,
-    sortIndex: 136,
+    sortIndex: 134,
     name: "Codefin Mainnet",
     themeColor: "#656567",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/codefin.webp",
@@ -45152,7 +45168,7 @@ export const evmNetworks = [
   {
     id: "112",
     isTestnet: false,
-    sortIndex: 137,
+    sortIndex: 135,
     name: "Coinbit Mainnet",
     themeColor: "#5d5fee",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/coinbit.webp",
@@ -45181,7 +45197,7 @@ export const evmNetworks = [
   {
     id: "52",
     isTestnet: false,
-    sortIndex: 138,
+    sortIndex: 136,
     name: "CoinEx Smart Chain Mainnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -45226,7 +45242,7 @@ export const evmNetworks = [
   {
     id: "501",
     isTestnet: false,
-    sortIndex: 140,
+    sortIndex: 138,
     name: "Columbus Test Network",
     themeColor: "#f9fbfc",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/camino.webp",
@@ -45255,7 +45271,7 @@ export const evmNetworks = [
   {
     id: "9980",
     isTestnet: false,
-    sortIndex: 141,
+    sortIndex: 139,
     name: "Combo Mainnet",
     themeColor: "#b497ca",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/combo.webp",
@@ -45284,7 +45300,7 @@ export const evmNetworks = [
   {
     id: "6779",
     isTestnet: false,
-    sortIndex: 144,
+    sortIndex: 142,
     name: "Compverse Mainnet",
     themeColor: "#d2e4f7",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/compverse.webp",
@@ -45316,7 +45332,7 @@ export const evmNetworks = [
   {
     id: "224433",
     isTestnet: false,
-    sortIndex: 145,
+    sortIndex: 143,
     name: "CONET Holesky",
     themeColor: "#376b33",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/conet.webp",
@@ -45345,7 +45361,7 @@ export const evmNetworks = [
   {
     id: "1030",
     isTestnet: false,
-    sortIndex: 146,
+    sortIndex: 144,
     name: "Conflux eSpace",
     themeColor: "#ffffff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/conflux.webp",
@@ -45375,7 +45391,7 @@ export const evmNetworks = [
   {
     id: "38400",
     isTestnet: false,
-    sortIndex: 147,
+    sortIndex: 145,
     name: "ConnectorManager",
     themeColor: "#fbca12",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/rangers.webp",
@@ -45404,7 +45420,7 @@ export const evmNetworks = [
   {
     id: "1116",
     isTestnet: false,
-    sortIndex: 149,
+    sortIndex: 147,
     name: "Core Blockchain Mainnet",
     themeColor: "#ffd402",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/core.webp",
@@ -45440,7 +45456,7 @@ export const evmNetworks = [
   {
     id: "323",
     isTestnet: false,
-    sortIndex: 150,
+    sortIndex: 148,
     name: "Cosvm Mainnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -45469,7 +45485,7 @@ export const evmNetworks = [
   {
     id: "44",
     isTestnet: false,
-    sortIndex: 151,
+    sortIndex: 149,
     name: "Crab Network",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -45501,7 +45517,7 @@ export const evmNetworks = [
   {
     id: "4400",
     isTestnet: false,
-    sortIndex: 153,
+    sortIndex: 151,
     name: "Credit Smart Chain Mainnet",
     themeColor: "#3dafe3",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/credit.webp",
@@ -45530,7 +45546,7 @@ export const evmNetworks = [
   {
     id: "25",
     isTestnet: false,
-    sortIndex: 155,
+    sortIndex: 153,
     name: "Cronos Mainnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -46253,7 +46269,7 @@ export const evmNetworks = [
   {
     id: "193",
     isTestnet: false,
-    sortIndex: 160,
+    sortIndex: 157,
     name: "Crypto Emergency",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -46283,7 +46299,7 @@ export const evmNetworks = [
   {
     id: "103090",
     isTestnet: false,
-    sortIndex: 161,
+    sortIndex: 158,
     name: "Crystaleum",
     themeColor: "#9eacfc",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/crystal.webp",
@@ -46312,7 +46328,7 @@ export const evmNetworks = [
   {
     id: "1818",
     isTestnet: false,
-    sortIndex: 162,
+    sortIndex: 159,
     name: "Cube Chain Mainnet",
     themeColor: "#428f8e",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/cube.webp",
@@ -46341,7 +46357,7 @@ export const evmNetworks = [
   {
     id: "827431",
     isTestnet: false,
-    sortIndex: 163,
+    sortIndex: 161,
     name: "CURVE Mainnet",
     themeColor: "#63ffa2",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/curveIcon.webp",
@@ -46370,7 +46386,7 @@ export const evmNetworks = [
   {
     id: "6661",
     isTestnet: false,
-    sortIndex: 164,
+    sortIndex: 162,
     name: "Cybria Mainnet",
     themeColor: "#ffffff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/cybria.svg",
@@ -46400,7 +46416,7 @@ export const evmNetworks = [
   {
     id: "1951",
     isTestnet: false,
-    sortIndex: 165,
+    sortIndex: 163,
     name: "D-Chain Mainnet",
     themeColor: "#3f7bc0",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/dchain.webp",
@@ -46429,7 +46445,7 @@ export const evmNetworks = [
   {
     id: "46",
     isTestnet: false,
-    sortIndex: 168,
+    sortIndex: 166,
     name: "Darwinia",
     themeColor: "#db378a",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/darwinia.svg",
@@ -46462,7 +46478,7 @@ export const evmNetworks = [
   {
     id: "136",
     isTestnet: false,
-    sortIndex: 171,
+    sortIndex: 169,
     name: "Deamchain Mainnet",
     themeColor: "#6bbe66",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/deam.svg",
@@ -46491,7 +46507,7 @@ export const evmNetworks = [
   {
     id: "19224",
     isTestnet: false,
-    sortIndex: 173,
+    sortIndex: 171,
     name: "Decentraconnect Social",
     themeColor: "#ffffff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/dcsmIcon.webp",
@@ -46520,7 +46536,7 @@ export const evmNetworks = [
   {
     id: "75",
     isTestnet: false,
-    sortIndex: 175,
+    sortIndex: 173,
     name: "Decimal Smart Chain Mainnet",
     themeColor: "#06d99b",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/dsc.webp",
@@ -46562,7 +46578,7 @@ export const evmNetworks = [
   {
     id: "222555",
     isTestnet: false,
-    sortIndex: 176,
+    sortIndex: 174,
     name: "DeepL Mainnet",
     themeColor: "#4aadc0",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/deepl.webp",
@@ -46591,7 +46607,7 @@ export const evmNetworks = [
   {
     id: "138",
     isTestnet: false,
-    sortIndex: 177,
+    sortIndex: 175,
     name: "Defi Oracle Meta Mainnet",
     themeColor: "#5442f5",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/defioraclemeta.webp",
@@ -46620,7 +46636,7 @@ export const evmNetworks = [
   {
     id: "666666666",
     isTestnet: false,
-    sortIndex: 178,
+    sortIndex: 176,
     name: "Degen Chain",
     themeColor: "#a36efd",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/degen.svg",
@@ -46705,7 +46721,7 @@ export const evmNetworks = [
   {
     id: "432204",
     isTestnet: false,
-    sortIndex: 179,
+    sortIndex: 177,
     name: "Dexalot Subnet",
     themeColor: "#e71772",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/dexalot.webp",
@@ -46735,7 +46751,7 @@ export const evmNetworks = [
   {
     id: "53935",
     isTestnet: false,
-    sortIndex: 180,
+    sortIndex: 178,
     name: "DFK Chain",
     themeColor: "#fdc524",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/dfk.webp",
@@ -46765,7 +46781,7 @@ export const evmNetworks = [
   {
     id: "363636",
     isTestnet: false,
-    sortIndex: 182,
+    sortIndex: 180,
     name: "Digit Soul Smart Chain 2",
     themeColor: "#d8b68b",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/pnet.webp",
@@ -46794,7 +46810,7 @@ export const evmNetworks = [
   {
     id: "15",
     isTestnet: false,
-    sortIndex: 183,
+    sortIndex: 181,
     name: "Diode Prenet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -46823,7 +46839,7 @@ export const evmNetworks = [
   {
     id: "513100",
     isTestnet: false,
-    sortIndex: 184,
+    sortIndex: 182,
     name: "DisChain",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -46853,7 +46869,7 @@ export const evmNetworks = [
   {
     id: "68770",
     isTestnet: false,
-    sortIndex: 185,
+    sortIndex: 183,
     name: "DM2 Verse Mainnet",
     themeColor: "#ffffff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/dm2verse.webp",
@@ -46882,7 +46898,7 @@ export const evmNetworks = [
   {
     id: "526916",
     isTestnet: false,
-    sortIndex: 187,
+    sortIndex: 185,
     name: "DoCoin Community Chain",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -46911,7 +46927,7 @@ export const evmNetworks = [
   {
     id: "855456",
     isTestnet: false,
-    sortIndex: 188,
+    sortIndex: 186,
     name: "Dodao",
     themeColor: "#f65c21",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/dodao.webp",
@@ -46941,7 +46957,7 @@ export const evmNetworks = [
   {
     id: "2000",
     isTestnet: false,
-    sortIndex: 189,
+    sortIndex: 187,
     name: "Dogechain Mainnet",
     themeColor: "#786dbc",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/dogechain.webp",
@@ -46973,7 +46989,7 @@ export const evmNetworks = [
   {
     id: "9888",
     isTestnet: false,
-    sortIndex: 190,
+    sortIndex: 188,
     name: "Dogelayer Mainnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -47002,7 +47018,7 @@ export const evmNetworks = [
   {
     id: "1248",
     isTestnet: false,
-    sortIndex: 191,
+    sortIndex: 189,
     name: "Dogether Mainnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -47031,7 +47047,7 @@ export const evmNetworks = [
   {
     id: "53277",
     isTestnet: false,
-    sortIndex: 192,
+    sortIndex: 190,
     name: "DOID",
     themeColor: "#ffffff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/doid.svg",
@@ -47060,7 +47076,7 @@ export const evmNetworks = [
   {
     id: "61916",
     isTestnet: false,
-    sortIndex: 193,
+    sortIndex: 191,
     name: "DoKEN Super Chain Mainnet",
     themeColor: "#eb666a",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/doken.webp",
@@ -47095,7 +47111,7 @@ export const evmNetworks = [
   {
     id: "1717",
     isTestnet: false,
-    sortIndex: 194,
+    sortIndex: 192,
     name: "Doric Network",
     themeColor: "#ffffff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/doric.webp",
@@ -47124,7 +47140,7 @@ export const evmNetworks = [
   {
     id: "7979",
     isTestnet: false,
-    sortIndex: 195,
+    sortIndex: 193,
     name: "DOS Chain",
     themeColor: "#ff2e2a",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/doschain.webp",
@@ -47153,7 +47169,7 @@ export const evmNetworks = [
   {
     id: "7923",
     isTestnet: false,
-    sortIndex: 196,
+    sortIndex: 194,
     name: "Dot Blox",
     themeColor: "#ffffff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/dotblox.webp",
@@ -47182,7 +47198,7 @@ export const evmNetworks = [
   {
     id: "512",
     isTestnet: false,
-    sortIndex: 197,
+    sortIndex: 195,
     name: "Double-A Chain Mainnet",
     themeColor: "#fdcc04",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/aac.webp",
@@ -47212,7 +47228,7 @@ export const evmNetworks = [
   {
     id: "2611555",
     isTestnet: false,
-    sortIndex: 198,
+    sortIndex: 196,
     name: "DPU Chain",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -47241,7 +47257,7 @@ export const evmNetworks = [
   {
     id: "8387",
     isTestnet: false,
-    sortIndex: 199,
+    sortIndex: 197,
     name: "Dracones Financial Services",
     themeColor: "#cdb07f",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/dracones.webp",
@@ -47270,7 +47286,7 @@ export const evmNetworks = [
   {
     id: "78281",
     isTestnet: false,
-    sortIndex: 200,
+    sortIndex: 198,
     name: "Dragonfly Mainnet (Hexapod)",
     themeColor: "#5ca0e7",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/dragonfly.webp",
@@ -47308,7 +47324,7 @@ export const evmNetworks = [
   {
     id: "23451",
     isTestnet: false,
-    sortIndex: 201,
+    sortIndex: 199,
     name: "DreyerX Mainnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -47337,7 +47353,7 @@ export const evmNetworks = [
   {
     id: "3269",
     isTestnet: false,
-    sortIndex: 202,
+    sortIndex: 200,
     name: "Dubxcoin network",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -47366,7 +47382,7 @@ export const evmNetworks = [
   {
     id: "1100",
     isTestnet: false,
-    sortIndex: 204,
+    sortIndex: 202,
     name: "Dymension",
     themeColor: "#e4dbd7",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/dymension.webp",
@@ -47399,7 +47415,7 @@ export const evmNetworks = [
   {
     id: "2306",
     isTestnet: false,
-    sortIndex: 206,
+    sortIndex: 204,
     name: "Ebro Network",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -47428,7 +47444,7 @@ export const evmNetworks = [
   {
     id: "2100",
     isTestnet: false,
-    sortIndex: 207,
+    sortIndex: 205,
     name: "Ecoball Mainnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -47457,7 +47473,7 @@ export const evmNetworks = [
   {
     id: "63000",
     isTestnet: false,
-    sortIndex: 208,
+    sortIndex: 206,
     name: "eCredits Mainnet",
     themeColor: "#ffffff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/ecredits.webp",
@@ -47487,7 +47503,7 @@ export const evmNetworks = [
   {
     id: "988207",
     isTestnet: false,
-    sortIndex: 209,
+    sortIndex: 207,
     name: "Ecrox Chain Mainnet",
     themeColor: "#ee223b",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/ecrox.webp",
@@ -47516,7 +47532,7 @@ export const evmNetworks = [
   {
     id: "2026",
     isTestnet: false,
-    sortIndex: 210,
+    sortIndex: 208,
     name: "Edgeless Network",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -47545,7 +47561,7 @@ export const evmNetworks = [
   {
     id: "2021",
     isTestnet: false,
-    sortIndex: 212,
+    sortIndex: 210,
     name: "Edgeware",
     themeColor: "#ff3b80",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/edgeware.svg",
@@ -47589,7 +47605,7 @@ export const evmNetworks = [
   {
     id: "5439",
     isTestnet: false,
-    sortIndex: 213,
+    sortIndex: 211,
     name: "Egochain",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -47618,7 +47634,7 @@ export const evmNetworks = [
   {
     id: "271",
     isTestnet: false,
-    sortIndex: 214,
+    sortIndex: 212,
     name: "EgonCoin Mainnet",
     themeColor: "#fb6a02",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/egonicon.webp",
@@ -47647,7 +47663,7 @@ export const evmNetworks = [
   {
     id: "612",
     isTestnet: false,
-    sortIndex: 215,
+    sortIndex: 213,
     name: "EIOB Mainnet",
     themeColor: "#3d3d3b",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/eiob.webp",
@@ -47676,7 +47692,7 @@ export const evmNetworks = [
   {
     id: "1994",
     isTestnet: false,
-    sortIndex: 216,
+    sortIndex: 214,
     name: "Ekta",
     themeColor: "#dd5f55",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/ekta.webp",
@@ -47706,7 +47722,7 @@ export const evmNetworks = [
   {
     id: "20",
     isTestnet: false,
-    sortIndex: 217,
+    sortIndex: 215,
     name: "Elastos Smart Chain",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -47736,7 +47752,7 @@ export const evmNetworks = [
   {
     id: "52014",
     isTestnet: false,
-    sortIndex: 218,
+    sortIndex: 216,
     name: "Electroneum Mainnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -47765,7 +47781,7 @@ export const evmNetworks = [
   {
     id: "7027",
     isTestnet: false,
-    sortIndex: 219,
+    sortIndex: 217,
     name: "Ella the heart",
     themeColor: "#fbf24b",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/ella.webp",
@@ -47794,7 +47810,7 @@ export const evmNetworks = [
   {
     id: "955305",
     isTestnet: false,
-    sortIndex: 221,
+    sortIndex: 219,
     name: "Eluvio Content Fabric",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -47850,7 +47866,7 @@ export const evmNetworks = [
   {
     id: "2907",
     isTestnet: false,
-    sortIndex: 222,
+    sortIndex: 220,
     name: "Elux Chain",
     themeColor: "#d6d8d9",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/eluxchain.webp",
@@ -47879,7 +47895,7 @@ export const evmNetworks = [
   {
     id: "1339",
     isTestnet: false,
-    sortIndex: 223,
+    sortIndex: 221,
     name: "Elysium Mainnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -47908,7 +47924,7 @@ export const evmNetworks = [
   {
     id: "648",
     isTestnet: false,
-    sortIndex: 225,
+    sortIndex: 223,
     name: "Endurance Smart Chain Mainnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -47937,7 +47953,7 @@ export const evmNetworks = [
   {
     id: "39797",
     isTestnet: false,
-    sortIndex: 226,
+    sortIndex: 224,
     name: "Energi Mainnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -47967,7 +47983,7 @@ export const evmNetworks = [
   {
     id: "246",
     isTestnet: false,
-    sortIndex: 227,
+    sortIndex: 225,
     name: "Energy Web Chain",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -47997,7 +48013,7 @@ export const evmNetworks = [
   {
     id: "48",
     isTestnet: false,
-    sortIndex: 231,
+    sortIndex: 229,
     name: "Ennothem Mainnet Proterozoic",
     themeColor: "#ffffff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/etmp.webp",
@@ -48026,7 +48042,7 @@ export const evmNetworks = [
   {
     id: "1214",
     isTestnet: false,
-    sortIndex: 232,
+    sortIndex: 230,
     name: "EnterChain Mainnet",
     themeColor: "#06e2e5",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/enter.webp",
@@ -48055,7 +48071,7 @@ export const evmNetworks = [
   {
     id: "119",
     isTestnet: false,
-    sortIndex: 233,
+    sortIndex: 231,
     name: "ENULS Mainnet",
     themeColor: "#01e385",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/enuls.svg",
@@ -48087,7 +48103,7 @@ export const evmNetworks = [
   {
     id: "17777",
     isTestnet: false,
-    sortIndex: 234,
+    sortIndex: 232,
     name: "EOS EVM Network",
     themeColor: "#ffffff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/eos.webp",
@@ -48156,7 +48172,7 @@ export const evmNetworks = [
   {
     id: "5197",
     isTestnet: false,
-    sortIndex: 236,
+    sortIndex: 234,
     name: "EraSwap Mainnet",
     themeColor: "#ffffff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/eraswap.webp",
@@ -48188,7 +48204,7 @@ export const evmNetworks = [
   {
     id: "9911",
     isTestnet: false,
-    sortIndex: 237,
+    sortIndex: 235,
     name: "Espento Mainnet",
     themeColor: "#3565de",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/espento.svg",
@@ -48217,7 +48233,7 @@ export const evmNetworks = [
   {
     id: "61",
     isTestnet: false,
-    sortIndex: 238,
+    sortIndex: 236,
     name: "Ethereum Classic",
     themeColor: "#3ebb3e",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/ethereumclassic.webp",
@@ -48268,7 +48284,7 @@ export const evmNetworks = [
   {
     id: "1617",
     isTestnet: false,
-    sortIndex: 239,
+    sortIndex: 237,
     name: "Ethereum Inscription Mainnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -48297,7 +48313,7 @@ export const evmNetworks = [
   {
     id: "1",
     isTestnet: false,
-    sortIndex: 240,
+    sortIndex: 238,
     name: "Ethereum Mainnet",
     themeColor: "#62688f",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/1.svg",
@@ -52892,6 +52908,14 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/banger.webp",
             },
             {
+              symbol: "BANK",
+              coingeckoId: "bank",
+              contractAddress: "0x9360c489056b64d5003bf22f4f31458e31cc8028",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/bank.webp",
+            },
+            {
               symbol: "BANKBTC",
               coingeckoId: "bank-btc",
               contractAddress: "0x55986c1dcbf2fa1f3402c5df256272621624821f",
@@ -56334,7 +56358,7 @@ export const evmNetworks = [
             {
               symbol: "CX",
               coingeckoId: "chartai",
-              contractAddress: "0xee3200f94a1a2345e6cc486032a5df1d50cb621c",
+              contractAddress: "0xf3c9308111ddbe3552c1f0931d896b10ccd827ce",
               decimals: 18,
               isDefault: false,
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/chartai.webp",
@@ -90189,7 +90213,7 @@ export const evmNetworks = [
   {
     id: "1987",
     isTestnet: false,
-    sortIndex: 241,
+    sortIndex: 239,
     name: "EtherGem",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -90219,7 +90243,7 @@ export const evmNetworks = [
   {
     id: "31102",
     isTestnet: false,
-    sortIndex: 243,
+    sortIndex: 241,
     name: "Ethersocial Network",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -90248,7 +90272,7 @@ export const evmNetworks = [
   {
     id: "1313114",
     isTestnet: false,
-    sortIndex: 244,
+    sortIndex: 242,
     name: "Etho Protocol",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -90278,7 +90302,7 @@ export const evmNetworks = [
   {
     id: "131419",
     isTestnet: false,
-    sortIndex: 245,
+    sortIndex: 243,
     name: "ETND Chain Mainnets",
     themeColor: "#af2881",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/ETND.webp",
@@ -90307,7 +90331,7 @@ export const evmNetworks = [
   {
     id: "9001",
     isTestnet: false,
-    sortIndex: 248,
+    sortIndex: 246,
     name: "Evmos",
     themeColor: "#fbf2e5",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/evmos.webp",
@@ -90555,7 +90579,7 @@ export const evmNetworks = [
   {
     id: "9395",
     isTestnet: false,
-    sortIndex: 249,
+    sortIndex: 247,
     name: "Evoke Mainnet",
     themeColor: "#ea3232",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/mthn.webp",
@@ -90584,7 +90608,7 @@ export const evmNetworks = [
   {
     id: "3424",
     isTestnet: false,
-    sortIndex: 250,
+    sortIndex: 248,
     name: "EVOLVE Mainnet",
     themeColor: "#f1fefe",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/evolveIcon.webp",
@@ -90613,7 +90637,7 @@ export const evmNetworks = [
   {
     id: "1010",
     isTestnet: false,
-    sortIndex: 251,
+    sortIndex: 249,
     name: "Evrice Network",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -90642,7 +90666,7 @@ export const evmNetworks = [
   {
     id: "22052002",
     isTestnet: false,
-    sortIndex: 252,
+    sortIndex: 250,
     name: "Excelon Mainnet",
     themeColor: "#80808b",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/xlon.webp",
@@ -90671,7 +90695,7 @@ export const evmNetworks = [
   {
     id: "27082022",
     isTestnet: false,
-    sortIndex: 253,
+    sortIndex: 251,
     name: "Excoincial Chain Mainnet",
     themeColor: "#fc0403",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/exl.webp",
@@ -90700,7 +90724,7 @@ export const evmNetworks = [
   {
     id: "2109",
     isTestnet: false,
-    sortIndex: 254,
+    sortIndex: 252,
     name: "Exosama Network",
     themeColor: "#4d0ea7",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/exn.webp",
@@ -90730,7 +90754,7 @@ export const evmNetworks = [
   {
     id: "2",
     isTestnet: false,
-    sortIndex: 255,
+    sortIndex: 253,
     name: "Expanse Network",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -90760,7 +90784,7 @@ export const evmNetworks = [
   {
     id: "530",
     isTestnet: false,
-    sortIndex: 258,
+    sortIndex: 256,
     name: "F(x)Core Mainnet Network",
     themeColor: "#1f7ae6",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/fxcore.webp",
@@ -90813,7 +90837,7 @@ export const evmNetworks = [
   {
     id: "250",
     isTestnet: false,
-    sortIndex: 260,
+    sortIndex: 258,
     name: "Fantom Opera",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -93104,7 +93128,7 @@ export const evmNetworks = [
   {
     id: "314",
     isTestnet: false,
-    sortIndex: 261,
+    sortIndex: 259,
     name: "Filecoin - Mainnet",
     themeColor: "#008ffe",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/filecoin.webp",
@@ -93166,7 +93190,7 @@ export const evmNetworks = [
   {
     id: "191",
     isTestnet: false,
-    sortIndex: 262,
+    sortIndex: 260,
     name: "FileFileGo",
     themeColor: "#3e15c9",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/ffgIcon.webp",
@@ -93195,7 +93219,7 @@ export const evmNetworks = [
   {
     id: "579",
     isTestnet: false,
-    sortIndex: 263,
+    sortIndex: 261,
     name: "Filenova Mainnet",
     themeColor: "#409ae9",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/filenova.webp",
@@ -93224,7 +93248,7 @@ export const evmNetworks = [
   {
     id: "2154",
     isTestnet: false,
-    sortIndex: 264,
+    sortIndex: 262,
     name: "Findora Forge",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -93253,7 +93277,7 @@ export const evmNetworks = [
   {
     id: "2152",
     isTestnet: false,
-    sortIndex: 265,
+    sortIndex: 263,
     name: "Findora Mainnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -93283,7 +93307,7 @@ export const evmNetworks = [
   {
     id: "78110",
     isTestnet: false,
-    sortIndex: 268,
+    sortIndex: 266,
     name: "Firenze test network",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -93312,7 +93336,7 @@ export const evmNetworks = [
   {
     id: "14",
     isTestnet: false,
-    sortIndex: 270,
+    sortIndex: 268,
     name: "Flare Mainnet",
     themeColor: "#e62058",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/flare.webp",
@@ -93417,6 +93441,14 @@ export const evmNetworks = [
               logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/phili-inu.webp",
             },
             {
+              symbol: "POODLE",
+              coingeckoId: "poodlecoin",
+              contractAddress: "0xc18f99ce6dd6278be2d3f1e738ed11623444ae33",
+              decimals: 18,
+              isDefault: false,
+              logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/poodlecoin.webp",
+            },
+            {
               symbol: "WFLR",
               coingeckoId: "wrapped-flare",
               contractAddress: "0x1d80c49bbbcd1c0911346656b529df9e5c2f783d",
@@ -93434,7 +93466,7 @@ export const evmNetworks = [
   {
     id: "252",
     isTestnet: false,
-    sortIndex: 272,
+    sortIndex: 269,
     name: "Fraxtal",
     themeColor: "#ffffff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/fraxtal.webp",
@@ -93463,7 +93495,7 @@ export const evmNetworks = [
   {
     id: "308",
     isTestnet: false,
-    sortIndex: 275,
+    sortIndex: 272,
     name: "Furtheon",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -93492,7 +93524,7 @@ export const evmNetworks = [
   {
     id: "122",
     isTestnet: false,
-    sortIndex: 276,
+    sortIndex: 273,
     name: "Fuse Mainnet",
     themeColor: "#b4f9b9",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/fuse.webp",
@@ -93668,7 +93700,7 @@ export const evmNetworks = [
   {
     id: "32659",
     isTestnet: false,
-    sortIndex: 277,
+    sortIndex: 274,
     name: "Fusion Mainnet",
     themeColor: "#251d5b",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/fusion.svg",
@@ -93698,7 +93730,7 @@ export const evmNetworks = [
   {
     id: "90",
     isTestnet: false,
-    sortIndex: 278,
+    sortIndex: 275,
     name: "Garizon Stage0",
     themeColor: "#b6ce4b",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/garizon.webp",
@@ -93727,7 +93759,7 @@ export const evmNetworks = [
   {
     id: "91",
     isTestnet: false,
-    sortIndex: 279,
+    sortIndex: 276,
     name: "Garizon Stage1",
     themeColor: "#b6ce4b",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/garizon.webp",
@@ -93756,7 +93788,7 @@ export const evmNetworks = [
   {
     id: "92",
     isTestnet: false,
-    sortIndex: 280,
+    sortIndex: 277,
     name: "Garizon Stage2",
     themeColor: "#b6ce4b",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/garizon.webp",
@@ -93785,7 +93817,7 @@ export const evmNetworks = [
   {
     id: "93",
     isTestnet: false,
-    sortIndex: 281,
+    sortIndex: 278,
     name: "Garizon Stage3",
     themeColor: "#b6ce4b",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/garizon.webp",
@@ -93814,7 +93846,7 @@ export const evmNetworks = [
   {
     id: "192837465",
     isTestnet: false,
-    sortIndex: 282,
+    sortIndex: 279,
     name: "Gather Mainnet Network",
     themeColor: "#394edd",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/gather.svg",
@@ -93844,7 +93876,7 @@ export const evmNetworks = [
   {
     id: "1777",
     isTestnet: false,
-    sortIndex: 283,
+    sortIndex: 280,
     name: "Gauss Mainnet",
     themeColor: "#a72247",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/gauss.svg",
@@ -93873,7 +93905,7 @@ export const evmNetworks = [
   {
     id: "516",
     isTestnet: false,
-    sortIndex: 284,
+    sortIndex: 281,
     name: "Gear Zero Network Mainnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -93902,7 +93934,7 @@ export const evmNetworks = [
   {
     id: "29",
     isTestnet: false,
-    sortIndex: 288,
+    sortIndex: 284,
     name: "Genesis L1",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -93931,7 +93963,7 @@ export const evmNetworks = [
   {
     id: "16507",
     isTestnet: false,
-    sortIndex: 290,
+    sortIndex: 286,
     name: "Genesys Mainnet",
     themeColor: "#391ee2",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/genesys.webp",
@@ -93961,7 +93993,7 @@ export const evmNetworks = [
   {
     id: "428",
     isTestnet: false,
-    sortIndex: 292,
+    sortIndex: 288,
     name: "Geso Verse",
     themeColor: "#90fffb",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/gesoten.webp",
@@ -93990,7 +94022,7 @@ export const evmNetworks = [
   {
     id: "8989",
     isTestnet: false,
-    sortIndex: 293,
+    sortIndex: 289,
     name: "Giant Mammoth Mainnet",
     themeColor: "#1c86bb",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/gmmt.webp",
@@ -94020,7 +94052,7 @@ export const evmNetworks = [
   {
     id: "28872323069",
     isTestnet: false,
-    sortIndex: 294,
+    sortIndex: 290,
     name: "GitSwarm Test Network",
     themeColor: "#2de9c5",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/gitswarm.webp",
@@ -94049,7 +94081,7 @@ export const evmNetworks = [
   {
     id: "101010",
     isTestnet: false,
-    sortIndex: 295,
+    sortIndex: 291,
     name: "Global Trust Network",
     themeColor: "#30c6ff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/gtn.webp",
@@ -94078,7 +94110,7 @@ export const evmNetworks = [
   {
     id: "4893",
     isTestnet: false,
-    sortIndex: 296,
+    sortIndex: 292,
     name: "Globel Chain",
     themeColor: "#525df8",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/globelchain.webp",
@@ -94107,7 +94139,7 @@ export const evmNetworks = [
   {
     id: "100",
     isTestnet: false,
-    sortIndex: 298,
+    sortIndex: 294,
     name: "Gnosis",
     themeColor: "#8e8e9e",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/100.svg",
@@ -94846,7 +94878,7 @@ export const evmNetworks = [
   {
     id: "60",
     isTestnet: false,
-    sortIndex: 299,
+    sortIndex: 295,
     name: "GoChain",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -94876,7 +94908,7 @@ export const evmNetworks = [
   {
     id: "71402",
     isTestnet: false,
-    sortIndex: 300,
+    sortIndex: 296,
     name: "Godwoken Mainnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -94905,7 +94937,7 @@ export const evmNetworks = [
   {
     id: "4653",
     isTestnet: false,
-    sortIndex: 301,
+    sortIndex: 297,
     name: "Gold Chain",
     themeColor: "#fce198",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/gold.webp",
@@ -94934,7 +94966,7 @@ export const evmNetworks = [
   {
     id: "42355",
     isTestnet: false,
-    sortIndex: 302,
+    sortIndex: 298,
     name: "GoldXChain Mainnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -94963,7 +94995,7 @@ export const evmNetworks = [
   {
     id: "614",
     isTestnet: false,
-    sortIndex: 304,
+    sortIndex: 300,
     name: "Graphlinq Blockchain Mainnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -94993,7 +95025,7 @@ export const evmNetworks = [
   {
     id: "72992",
     isTestnet: false,
-    sortIndex: 305,
+    sortIndex: 301,
     name: "Grok Chain Mainnet",
     themeColor: "#ffffff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/grokicon.webp",
@@ -95022,7 +95054,7 @@ export const evmNetworks = [
   {
     id: "1000",
     isTestnet: false,
-    sortIndex: 306,
+    sortIndex: 302,
     name: "GTON Mainnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -95051,7 +95083,7 @@ export const evmNetworks = [
   {
     id: "71111",
     isTestnet: false,
-    sortIndex: 307,
+    sortIndex: 303,
     name: "GuapcoinX",
     themeColor: "#f8f8ef",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/guapcoinx.webp",
@@ -95086,7 +95118,7 @@ export const evmNetworks = [
   {
     id: "1280",
     isTestnet: false,
-    sortIndex: 309,
+    sortIndex: 305,
     name: "HALO Mainnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -95116,7 +95148,7 @@ export const evmNetworks = [
   {
     id: "25888",
     isTestnet: false,
-    sortIndex: 310,
+    sortIndex: 306,
     name: "Hammer Chain Mainnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -95145,7 +95177,7 @@ export const evmNetworks = [
   {
     id: "8794598",
     isTestnet: false,
-    sortIndex: 311,
+    sortIndex: 307,
     name: "HAPchain",
     themeColor: "#3fa9f4",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/hap.webp",
@@ -95174,7 +95206,7 @@ export const evmNetworks = [
   {
     id: "11235",
     isTestnet: false,
-    sortIndex: 312,
+    sortIndex: 308,
     name: "Haqq Network",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -95209,7 +95241,7 @@ export const evmNetworks = [
   {
     id: "1666900000",
     isTestnet: false,
-    sortIndex: 313,
+    sortIndex: 309,
     name: "Harmony Devnet Shard 0",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -95238,7 +95270,7 @@ export const evmNetworks = [
   {
     id: "1666900001",
     isTestnet: false,
-    sortIndex: 314,
+    sortIndex: 310,
     name: "Harmony Devnet Shard 1",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -95267,7 +95299,7 @@ export const evmNetworks = [
   {
     id: "1666600000",
     isTestnet: false,
-    sortIndex: 315,
+    sortIndex: 311,
     name: "Harmony Mainnet Shard 0",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -96186,7 +96218,7 @@ export const evmNetworks = [
   {
     id: "1666600001",
     isTestnet: false,
-    sortIndex: 316,
+    sortIndex: 312,
     name: "Harmony Mainnet Shard 1",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -96218,7 +96250,7 @@ export const evmNetworks = [
   {
     id: "11119",
     isTestnet: false,
-    sortIndex: 317,
+    sortIndex: 313,
     name: "HashBit Mainnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -96251,7 +96283,7 @@ export const evmNetworks = [
   {
     id: "8668",
     isTestnet: false,
-    sortIndex: 319,
+    sortIndex: 315,
     name: "Hela Official Runtime Mainnet",
     themeColor: "#6f6e71",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/hela.webp",
@@ -96280,7 +96312,7 @@ export const evmNetworks = [
   {
     id: "710",
     isTestnet: false,
-    sortIndex: 321,
+    sortIndex: 317,
     name: "Highbury",
     themeColor: "#e9f144",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/highbury.webp",
@@ -96312,7 +96344,7 @@ export const evmNetworks = [
   {
     id: "80096",
     isTestnet: false,
-    sortIndex: 322,
+    sortIndex: 318,
     name: "Hizoco mainnet",
     themeColor: "#843901",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/hizoco.webp",
@@ -96341,7 +96373,7 @@ export const evmNetworks = [
   {
     id: "8080808",
     isTestnet: false,
-    sortIndex: 323,
+    sortIndex: 319,
     name: "Hokum",
     themeColor: "#ffffff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/hokum.webp",
@@ -96370,7 +96402,7 @@ export const evmNetworks = [
   {
     id: "19011",
     isTestnet: false,
-    sortIndex: 324,
+    sortIndex: 320,
     name: "HOME Verse Mainnet",
     themeColor: "#ffffff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/home_verse.webp",
@@ -96399,7 +96431,7 @@ export const evmNetworks = [
   {
     id: "70",
     isTestnet: false,
-    sortIndex: 325,
+    sortIndex: 321,
     name: "Hoo Smart Chain",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -96432,7 +96464,7 @@ export const evmNetworks = [
   {
     id: "7332",
     isTestnet: false,
-    sortIndex: 326,
+    sortIndex: 322,
     name: "Horizen EON Mainnet",
     themeColor: "#0f9ee4",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/eon.webp",
@@ -96464,7 +96496,7 @@ export const evmNetworks = [
   {
     id: "1992",
     isTestnet: false,
-    sortIndex: 327,
+    sortIndex: 323,
     name: "Hubble Exchange",
     themeColor: "#8a899c",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/hubblenet.webp",
@@ -96493,7 +96525,7 @@ export const evmNetworks = [
   {
     id: "5234",
     isTestnet: false,
-    sortIndex: 329,
+    sortIndex: 325,
     name: "Humanode Mainnet",
     themeColor: "#ffb687",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/humanode.webp",
@@ -96523,7 +96555,7 @@ export const evmNetworks = [
   {
     id: "1089",
     isTestnet: false,
-    sortIndex: 330,
+    sortIndex: 326,
     name: "Humans.ai Mainnet",
     themeColor: "#ffffff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/humans-dark.webp",
@@ -96574,7 +96606,7 @@ export const evmNetworks = [
   {
     id: "128",
     isTestnet: false,
-    sortIndex: 331,
+    sortIndex: 327,
     name: "Huobi ECO Chain Mainnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -97131,7 +97163,7 @@ export const evmNetworks = [
   {
     id: "2911",
     isTestnet: false,
-    sortIndex: 332,
+    sortIndex: 328,
     name: "HYCHAIN",
     themeColor: "#ffa808",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/hychain.webp",
@@ -97160,7 +97192,7 @@ export const evmNetworks = [
   {
     id: "222222",
     isTestnet: false,
-    sortIndex: 334,
+    sortIndex: 330,
     name: "HydraDX",
     themeColor: "#f653a2",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/hydradx.svg",
@@ -97189,7 +97221,7 @@ export const evmNetworks = [
   {
     id: "622277",
     isTestnet: false,
-    sortIndex: 335,
+    sortIndex: 332,
     name: "Hypra Mainnet",
     themeColor: "#ffffff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/rethereum.webp",
@@ -97245,7 +97277,7 @@ export const evmNetworks = [
   {
     id: "73115",
     isTestnet: false,
-    sortIndex: 336,
+    sortIndex: 333,
     name: "ICB Network",
     themeColor: "#bcbec0",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/icbnetwork.webp",
@@ -97277,7 +97309,7 @@ export const evmNetworks = [
   {
     id: "3639",
     isTestnet: false,
-    sortIndex: 337,
+    sortIndex: 334,
     name: "iChain Network",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -97306,7 +97338,7 @@ export const evmNetworks = [
   {
     id: "74",
     isTestnet: false,
-    sortIndex: 339,
+    sortIndex: 336,
     name: "IDChain Mainnet",
     themeColor: "#5240c8",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/idchain.webp",
@@ -97335,7 +97367,7 @@ export const evmNetworks = [
   {
     id: "134",
     isTestnet: false,
-    sortIndex: 340,
+    sortIndex: 337,
     name: "iExec Sidechain",
     themeColor: "#ffcf3c",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/rlc.webp",
@@ -97364,7 +97396,7 @@ export const evmNetworks = [
   {
     id: "3100",
     isTestnet: false,
-    sortIndex: 342,
+    sortIndex: 339,
     name: "Immu3 EVM",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -97393,7 +97425,7 @@ export const evmNetworks = [
   {
     id: "5555555",
     isTestnet: false,
-    sortIndex: 343,
+    sortIndex: 340,
     name: "Imversed Mainnet",
     themeColor: "#6d76e7",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/imversed.webp",
@@ -97422,7 +97454,7 @@ export const evmNetworks = [
   {
     id: "2525",
     isTestnet: false,
-    sortIndex: 344,
+    sortIndex: 341,
     name: "inEVM Mainnet",
     themeColor: "#00a6fb",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/inevm.webp",
@@ -97451,7 +97483,7 @@ export const evmNetworks = [
   {
     id: "129",
     isTestnet: false,
-    sortIndex: 345,
+    sortIndex: 342,
     name: "Innovator Chain",
     themeColor: "#1483f2",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/innovator.webp",
@@ -97480,7 +97512,7 @@ export const evmNetworks = [
   {
     id: "8822",
     isTestnet: false,
-    sortIndex: 351,
+    sortIndex: 349,
     name: "IOTA EVM",
     themeColor: "#ffffff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/iotaevm.webp",
@@ -97509,7 +97541,7 @@ export const evmNetworks = [
   {
     id: "4689",
     isTestnet: false,
-    sortIndex: 352,
+    sortIndex: 350,
     name: "IoTeX Network Mainnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -97539,7 +97571,7 @@ export const evmNetworks = [
   {
     id: "1122334455",
     isTestnet: false,
-    sortIndex: 353,
+    sortIndex: 351,
     name: "IPOS Network",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -97568,7 +97600,7 @@ export const evmNetworks = [
   {
     id: "6688",
     isTestnet: false,
-    sortIndex: 354,
+    sortIndex: 352,
     name: "IRIShub",
     themeColor: "#3365ff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/irishub.webp",
@@ -97600,7 +97632,7 @@ export const evmNetworks = [
   {
     id: "35011",
     isTestnet: false,
-    sortIndex: 355,
+    sortIndex: 353,
     name: "J2O Taro",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -97629,7 +97661,7 @@ export const evmNetworks = [
   {
     id: "202624",
     isTestnet: false,
-    sortIndex: 356,
+    sortIndex: 354,
     name: "Jellie",
     themeColor: "#7b14cf",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/twala.webp",
@@ -97658,7 +97690,7 @@ export const evmNetworks = [
   {
     id: "3501",
     isTestnet: false,
-    sortIndex: 357,
+    sortIndex: 355,
     name: "JFIN Chain",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -97687,7 +97719,7 @@ export const evmNetworks = [
   {
     id: "8899",
     isTestnet: false,
-    sortIndex: 358,
+    sortIndex: 356,
     name: "JIBCHAIN L1",
     themeColor: "#ffa800",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/jbc.webp",
@@ -97719,7 +97751,7 @@ export const evmNetworks = [
   {
     id: "1392",
     isTestnet: false,
-    sortIndex: 359,
+    sortIndex: 357,
     name: "Joseon Mainnet",
     themeColor: "#1d4c90",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/joseon.svg",
@@ -97749,7 +97781,7 @@ export const evmNetworks = [
   {
     id: "3666",
     isTestnet: false,
-    sortIndex: 360,
+    sortIndex: 358,
     name: "Jouleverse Mainnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -97778,7 +97810,7 @@ export const evmNetworks = [
   {
     id: "1009",
     isTestnet: false,
-    sortIndex: 363,
+    sortIndex: 361,
     name: "Jumbochain Mainnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -97807,7 +97839,7 @@ export const evmNetworks = [
   {
     id: "668",
     isTestnet: false,
-    sortIndex: 364,
+    sortIndex: 362,
     name: "JuncaChain",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -97836,7 +97868,7 @@ export const evmNetworks = [
   {
     id: "2718",
     isTestnet: false,
-    sortIndex: 366,
+    sortIndex: 364,
     name: "K-LAOS",
     themeColor: "#d7ff5e",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/k-laos.webp",
@@ -97865,7 +97897,7 @@ export const evmNetworks = [
   {
     id: "61406",
     isTestnet: false,
-    sortIndex: 368,
+    sortIndex: 366,
     name: "KaiChain",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -97894,7 +97926,7 @@ export const evmNetworks = [
   {
     id: "1379",
     isTestnet: false,
-    sortIndex: 369,
+    sortIndex: 367,
     name: "Kalar Chain",
     themeColor: "#3fbafe",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/kalarchain.webp",
@@ -97924,7 +97956,7 @@ export const evmNetworks = [
   {
     id: "654",
     isTestnet: false,
-    sortIndex: 370,
+    sortIndex: 368,
     name: "Kalichain",
     themeColor: "#e5bb99",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/kalichain.webp",
@@ -97953,7 +97985,7 @@ export const evmNetworks = [
   {
     id: "3888",
     isTestnet: false,
-    sortIndex: 371,
+    sortIndex: 369,
     name: "KalyChain Mainnet",
     themeColor: "#d7a015",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/kalychain.webp",
@@ -97983,7 +98015,7 @@ export const evmNetworks = [
   {
     id: "2410",
     isTestnet: false,
-    sortIndex: 373,
+    sortIndex: 370,
     name: "Karak Mainnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -98012,7 +98044,7 @@ export const evmNetworks = [
   {
     id: "8054",
     isTestnet: false,
-    sortIndex: 374,
+    sortIndex: 371,
     name: "Karak Sepolia",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -98041,7 +98073,7 @@ export const evmNetworks = [
   {
     id: "24",
     isTestnet: false,
-    sortIndex: 375,
+    sortIndex: 372,
     name: "KardiaChain Mainnet",
     themeColor: "#e3e4e8",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/kardiachain.webp",
@@ -98071,7 +98103,7 @@ export const evmNetworks = [
   {
     id: "686",
     isTestnet: false,
-    sortIndex: 377,
+    sortIndex: 374,
     name: "Karura Network",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -98101,7 +98133,7 @@ export const evmNetworks = [
   {
     id: "2222",
     isTestnet: false,
-    sortIndex: 378,
+    sortIndex: 375,
     name: "Kava",
     themeColor: "#ff564f",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/kava.svg",
@@ -98369,7 +98401,7 @@ export const evmNetworks = [
   {
     id: "321",
     isTestnet: false,
-    sortIndex: 379,
+    sortIndex: 376,
     name: "KCC Mainnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -98505,7 +98537,7 @@ export const evmNetworks = [
   {
     id: "2425",
     isTestnet: false,
-    sortIndex: 382,
+    sortIndex: 379,
     name: "King Of Legends Devnet",
     themeColor: "#eeffff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/kol.webp",
@@ -98534,7 +98566,7 @@ export const evmNetworks = [
   {
     id: "39916801",
     isTestnet: false,
-    sortIndex: 383,
+    sortIndex: 380,
     name: "Kingdom Chain",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -98563,7 +98595,7 @@ export const evmNetworks = [
   {
     id: "7887",
     isTestnet: false,
-    sortIndex: 384,
+    sortIndex: 381,
     name: "Kinto Mainnet",
     themeColor: "#ffffff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/kinto.webp",
@@ -98595,7 +98627,7 @@ export const evmNetworks = [
   {
     id: "8217",
     isTestnet: false,
-    sortIndex: 386,
+    sortIndex: 383,
     name: "Klaytn Mainnet Cypress",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -98624,7 +98656,7 @@ export const evmNetworks = [
   {
     id: "17217",
     isTestnet: false,
-    sortIndex: 388,
+    sortIndex: 385,
     name: "KONET Mainnet",
     themeColor: "#0129e4",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/konet.webp",
@@ -98653,7 +98685,7 @@ export const evmNetworks = [
   {
     id: "2559",
     isTestnet: false,
-    sortIndex: 389,
+    sortIndex: 386,
     name: "Kortho Mainnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -98682,7 +98714,7 @@ export const evmNetworks = [
   {
     id: "2241",
     isTestnet: false,
-    sortIndex: 394,
+    sortIndex: 390,
     name: "Krest Network",
     themeColor: "#bb1301",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/krest.webp",
@@ -98715,7 +98747,7 @@ export const evmNetworks = [
   {
     id: "255",
     isTestnet: false,
-    sortIndex: 395,
+    sortIndex: 391,
     name: "Kroma",
     themeColor: "#7de13f",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/kroma.svg",
@@ -98745,7 +98777,7 @@ export const evmNetworks = [
   {
     id: "2358",
     isTestnet: false,
-    sortIndex: 396,
+    sortIndex: 392,
     name: "Kroma Sepolia",
     themeColor: "#7de13f",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/kroma.svg",
@@ -98774,7 +98806,7 @@ export const evmNetworks = [
   {
     id: "13600",
     isTestnet: false,
-    sortIndex: 397,
+    sortIndex: 393,
     name: "Kronobit Mainnet",
     themeColor: "#165c52",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/kronobit.webp",
@@ -98803,7 +98835,7 @@ export const evmNetworks = [
   {
     id: "274",
     isTestnet: false,
-    sortIndex: 401,
+    sortIndex: 397,
     name: "LaChain",
     themeColor: "#5e48bf",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/lachain-network.webp",
@@ -98836,7 +98868,7 @@ export const evmNetworks = [
   {
     id: "225",
     isTestnet: false,
-    sortIndex: 402,
+    sortIndex: 398,
     name: "LACHAIN Mainnet",
     themeColor: "#5e48bf",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/lachain-io.webp",
@@ -98865,7 +98897,7 @@ export const evmNetworks = [
   {
     id: "9898",
     isTestnet: false,
-    sortIndex: 403,
+    sortIndex: 399,
     name: "Larissa Chain",
     themeColor: "#ffffff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/larissa.webp",
@@ -98894,7 +98926,7 @@ export const evmNetworks = [
   {
     id: "1890",
     isTestnet: false,
-    sortIndex: 405,
+    sortIndex: 401,
     name: "Lightlink Phoenix Mainnet",
     themeColor: "#3cbaff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/lightlink.webp",
@@ -98995,7 +99027,7 @@ export const evmNetworks = [
   {
     id: "59144",
     isTestnet: false,
-    sortIndex: 406,
+    sortIndex: 402,
     name: "Linea",
     themeColor: "#ffffff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/linea.svg",
@@ -99368,7 +99400,7 @@ export const evmNetworks = [
   {
     id: "59141",
     isTestnet: false,
-    sortIndex: 407,
+    sortIndex: 403,
     name: "Linea Sepolia",
     themeColor: "#ffffff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/linea.svg",
@@ -99397,7 +99429,7 @@ export const evmNetworks = [
   {
     id: "25186",
     isTestnet: false,
-    sortIndex: 409,
+    sortIndex: 405,
     name: "LiquidLayer Mainnet",
     themeColor: "#ffffff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/lila.webp",
@@ -99426,7 +99458,7 @@ export const evmNetworks = [
   {
     id: "1440",
     isTestnet: false,
-    sortIndex: 413,
+    sortIndex: 409,
     name: "Living Assets Mainnet",
     themeColor: "#9485ac",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/livingassets.webp",
@@ -99458,7 +99490,7 @@ export const evmNetworks = [
   {
     id: "15551",
     isTestnet: false,
-    sortIndex: 415,
+    sortIndex: 412,
     name: "LoopNetwork Mainnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -99488,7 +99520,7 @@ export const evmNetworks = [
   {
     id: "730",
     isTestnet: false,
-    sortIndex: 416,
+    sortIndex: 413,
     name: "Lovely Network Mainnet",
     themeColor: "#ed628c",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/lovely.webp",
@@ -99517,7 +99549,7 @@ export const evmNetworks = [
   {
     id: "1688",
     isTestnet: false,
-    sortIndex: 418,
+    sortIndex: 415,
     name: "LUDAN Mainnet",
     themeColor: "#f8bd34",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/ludan.webp",
@@ -99546,7 +99578,7 @@ export const evmNetworks = [
   {
     id: "42",
     isTestnet: false,
-    sortIndex: 419,
+    sortIndex: 416,
     name: "LUKSO Mainnet",
     themeColor: "#513ba7",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/lukso.webp",
@@ -99582,7 +99614,7 @@ export const evmNetworks = [
   {
     id: "721",
     isTestnet: false,
-    sortIndex: 420,
+    sortIndex: 417,
     name: "Lycan Chain",
     themeColor: "#ef9049",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/lycanchain.webp",
@@ -99611,7 +99643,7 @@ export const evmNetworks = [
   {
     id: "957",
     isTestnet: false,
-    sortIndex: 421,
+    sortIndex: 418,
     name: "Lyra Chain",
     themeColor: "#26fab0",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/lyra.webp",
@@ -99640,7 +99672,7 @@ export const evmNetworks = [
   {
     id: "786",
     isTestnet: false,
-    sortIndex: 422,
+    sortIndex: 419,
     name: "MAAL Chain",
     themeColor: "#034485",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/maal.webp",
@@ -99675,7 +99707,7 @@ export const evmNetworks = [
   {
     id: "19527",
     isTestnet: false,
-    sortIndex: 423,
+    sortIndex: 420,
     name: "Magnet Network",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -99704,7 +99736,7 @@ export const evmNetworks = [
   {
     id: "2016",
     isTestnet: false,
-    sortIndex: 425,
+    sortIndex: 422,
     name: "MainnetZ Mainnet",
     themeColor: "#fdf8ec",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/mainnetz.webp",
@@ -99736,7 +99768,7 @@ export const evmNetworks = [
   {
     id: "169",
     isTestnet: false,
-    sortIndex: 428,
+    sortIndex: 425,
     name: "Manta Pacific Mainnet",
     themeColor: "#e76abd",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/manta.webp",
@@ -99992,7 +100024,7 @@ export const evmNetworks = [
   {
     id: "5000",
     isTestnet: false,
-    sortIndex: 429,
+    sortIndex: 426,
     name: "Mantle",
     themeColor: "#ffffff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/mantle.webp",
@@ -100272,7 +100304,7 @@ export const evmNetworks = [
   {
     id: "22776",
     isTestnet: false,
-    sortIndex: 430,
+    sortIndex: 427,
     name: "MAP Protocol",
     themeColor: "#ffffff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/map.webp",
@@ -100333,7 +100365,7 @@ export const evmNetworks = [
   {
     id: "431140",
     isTestnet: false,
-    sortIndex: 431,
+    sortIndex: 428,
     name: "Markr Go",
     themeColor: "#e94244",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/markrgo.webp",
@@ -100362,7 +100394,7 @@ export const evmNetworks = [
   {
     id: "8848",
     isTestnet: false,
-    sortIndex: 432,
+    sortIndex: 429,
     name: "MARO Blockchain Mainnet",
     themeColor: "#2f3e46",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/MARO.webp",
@@ -100392,7 +100424,7 @@ export const evmNetworks = [
   {
     id: "13396",
     isTestnet: false,
-    sortIndex: 433,
+    sortIndex: 430,
     name: "Masa",
     themeColor: "#ba9456",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/masa.webp",
@@ -100421,7 +100453,7 @@ export const evmNetworks = [
   {
     id: "1139",
     isTestnet: false,
-    sortIndex: 434,
+    sortIndex: 431,
     name: "MathChain",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -100451,7 +100483,7 @@ export const evmNetworks = [
   {
     id: "29548",
     isTestnet: false,
-    sortIndex: 435,
+    sortIndex: 432,
     name: "MCH Verse Mainnet",
     themeColor: "#bd40f5",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/mch_verse.webp",
@@ -100480,7 +100512,7 @@ export const evmNetworks = [
   {
     id: "333000333",
     isTestnet: false,
-    sortIndex: 436,
+    sortIndex: 433,
     name: "Meld",
     themeColor: "#e71845",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/meld.webp",
@@ -100510,7 +100542,7 @@ export const evmNetworks = [
   {
     id: "1909",
     isTestnet: false,
-    sortIndex: 437,
+    sortIndex: 434,
     name: "Merkle Scan",
     themeColor: "#b1e40f",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/merklescan.webp",
@@ -100539,7 +100571,7 @@ export const evmNetworks = [
   {
     id: "4200",
     isTestnet: false,
-    sortIndex: 438,
+    sortIndex: 435,
     name: "Merlin Mainnet",
     themeColor: "#ffffff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/merlin.webp",
@@ -100656,7 +100688,7 @@ export const evmNetworks = [
   {
     id: "571",
     isTestnet: false,
-    sortIndex: 439,
+    sortIndex: 436,
     name: "MetaChain Mainnet",
     themeColor: "#8f8f91",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/metachain.svg",
@@ -100685,7 +100717,7 @@ export const evmNetworks = [
   {
     id: "112358",
     isTestnet: false,
-    sortIndex: 440,
+    sortIndex: 437,
     name: "Metachain One Mainnet",
     themeColor: "#ff8b8c",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/metao.webp",
@@ -100717,7 +100749,7 @@ export const evmNetworks = [
   {
     id: "91120",
     isTestnet: false,
-    sortIndex: 441,
+    sortIndex: 438,
     name: "MetaDAP Enterprise Mainnet",
     themeColor: "#ff9900",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/metadap.svg",
@@ -100746,7 +100778,7 @@ export const evmNetworks = [
   {
     id: "11",
     isTestnet: false,
-    sortIndex: 442,
+    sortIndex: 439,
     name: "Metadium Mainnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -100776,7 +100808,7 @@ export const evmNetworks = [
   {
     id: "381931",
     isTestnet: false,
-    sortIndex: 444,
+    sortIndex: 441,
     name: "Metal C-Chain",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -100806,7 +100838,7 @@ export const evmNetworks = [
   {
     id: "381932",
     isTestnet: false,
-    sortIndex: 445,
+    sortIndex: 442,
     name: "Metal Tahoe C-Chain",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -100836,7 +100868,7 @@ export const evmNetworks = [
   {
     id: "1088",
     isTestnet: false,
-    sortIndex: 447,
+    sortIndex: 444,
     name: "Metis Andromeda Mainnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -101252,7 +101284,7 @@ export const evmNetworks = [
   {
     id: "7518",
     isTestnet: false,
-    sortIndex: 448,
+    sortIndex: 445,
     name: "MEVerse Chain Mainnet",
     themeColor: "#fd722f",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/meverse.webp",
@@ -101282,7 +101314,7 @@ export const evmNetworks = [
   {
     id: "761412",
     isTestnet: false,
-    sortIndex: 449,
+    sortIndex: 446,
     name: "Miexs Smartchain",
     themeColor: "#3146ec",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/miexs.webp",
@@ -101311,7 +101343,7 @@ export const evmNetworks = [
   {
     id: "2002",
     isTestnet: false,
-    sortIndex: 450,
+    sortIndex: 447,
     name: "Milkomeda A1 Mainnet",
     themeColor: "#f1983e",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/milkomeda.svg",
@@ -101340,7 +101372,7 @@ export const evmNetworks = [
   {
     id: "2001",
     isTestnet: false,
-    sortIndex: 451,
+    sortIndex: 448,
     name: "Milkomeda C1 Mainnet",
     themeColor: "#f1983e",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/milkomeda.svg",
@@ -101585,7 +101617,7 @@ export const evmNetworks = [
   {
     id: "9322253",
     isTestnet: false,
-    sortIndex: 452,
+    sortIndex: 449,
     name: "Milvine",
     themeColor: "#7c8393",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/xcap.webp",
@@ -101614,7 +101646,7 @@ export const evmNetworks = [
   {
     id: "9996",
     isTestnet: false,
-    sortIndex: 453,
+    sortIndex: 450,
     name: "Mind Smart Chain Mainnet",
     themeColor: "#bbac54",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/mindchain.webp",
@@ -101649,7 +101681,7 @@ export const evmNetworks = [
   {
     id: "1080",
     isTestnet: false,
-    sortIndex: 454,
+    sortIndex: 451,
     name: "Mintara Mainnet",
     themeColor: "#00a892",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/mintara.webp",
@@ -101678,7 +101710,7 @@ export const evmNetworks = [
   {
     id: "24734",
     isTestnet: false,
-    sortIndex: 455,
+    sortIndex: 452,
     name: "MintMe.com Coin",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -101708,7 +101740,7 @@ export const evmNetworks = [
   {
     id: "73927",
     isTestnet: false,
-    sortIndex: 456,
+    sortIndex: 453,
     name: "Mixin Virtual Machine",
     themeColor: "#5959d9",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/mvm.webp",
@@ -101737,7 +101769,7 @@ export const evmNetworks = [
   {
     id: "34443",
     isTestnet: false,
-    sortIndex: 457,
+    sortIndex: 454,
     name: "Mode",
     themeColor: "#ffffff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/mode.webp",
@@ -101849,7 +101881,7 @@ export const evmNetworks = [
   {
     id: "776877",
     isTestnet: false,
-    sortIndex: 458,
+    sortIndex: 455,
     name: "Modularium",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -101879,7 +101911,7 @@ export const evmNetworks = [
   {
     id: "1284",
     isTestnet: false,
-    sortIndex: 461,
+    sortIndex: 458,
     name: "Moonbeam",
     themeColor: "#53cbc9",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/moonbeam.svg",
@@ -102307,7 +102339,7 @@ export const evmNetworks = [
   {
     id: "1285",
     isTestnet: false,
-    sortIndex: 463,
+    sortIndex: 460,
     name: "Moonriver",
     themeColor: "#f2b705",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/moonriver.svg",
@@ -102649,7 +102681,7 @@ export const evmNetworks = [
   {
     id: "1288",
     isTestnet: false,
-    sortIndex: 464,
+    sortIndex: 461,
     name: "Moonrock",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -102678,7 +102710,7 @@ export const evmNetworks = [
   {
     id: "2049",
     isTestnet: false,
-    sortIndex: 465,
+    sortIndex: 462,
     name: "Movo Smart Chain Mainnet",
     themeColor: "#eb1a23",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/movo.webp",
@@ -102713,7 +102745,7 @@ export const evmNetworks = [
   {
     id: "62621",
     isTestnet: false,
-    sortIndex: 466,
+    sortIndex: 463,
     name: "MultiVAC Mainnet",
     themeColor: "#23d8cf",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/multivac.webp",
@@ -102746,7 +102778,7 @@ export const evmNetworks = [
   {
     id: "4078",
     isTestnet: false,
-    sortIndex: 468,
+    sortIndex: 465,
     name: "Muster Mainnet",
     themeColor: "#ffffff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/muster.webp",
@@ -102775,7 +102807,7 @@ export const evmNetworks = [
   {
     id: "18686",
     isTestnet: false,
-    sortIndex: 469,
+    sortIndex: 466,
     name: "MXC zkEVM Moonchain",
     themeColor: "#ee3678",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/mxczkevm.webp",
@@ -102804,7 +102836,7 @@ export const evmNetworks = [
   {
     id: "5551",
     isTestnet: false,
-    sortIndex: 472,
+    sortIndex: 469,
     name: "Nahmii Mainnet",
     themeColor: "#ec1c9f",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/nahmii.webp",
@@ -102834,7 +102866,7 @@ export const evmNetworks = [
   {
     id: "399",
     isTestnet: false,
-    sortIndex: 473,
+    sortIndex: 470,
     name: "Nativ3 Mainnet",
     themeColor: "#ffffff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/nativ3.webp",
@@ -102863,7 +102895,7 @@ export const evmNetworks = [
   {
     id: "22222",
     isTestnet: false,
-    sortIndex: 474,
+    sortIndex: 471,
     name: "Nautilus Mainnet",
     themeColor: "#ffffff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/nautilus.webp",
@@ -102892,7 +102924,7 @@ export const evmNetworks = [
   {
     id: "245022934",
     isTestnet: false,
-    sortIndex: 476,
+    sortIndex: 473,
     name: "Neon EVM Mainnet",
     themeColor: "#e041ab",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/neon.webp",
@@ -103052,7 +103084,7 @@ export const evmNetworks = [
   {
     id: "313",
     isTestnet: false,
-    sortIndex: 478,
+    sortIndex: 475,
     name: "Neurochain Mainnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -103084,7 +103116,7 @@ export const evmNetworks = [
   {
     id: "1012",
     isTestnet: false,
-    sortIndex: 479,
+    sortIndex: 477,
     name: "Newton",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -103113,7 +103145,7 @@ export const evmNetworks = [
   {
     id: "9025",
     isTestnet: false,
-    sortIndex: 480,
+    sortIndex: 478,
     name: "Nexa Mainnet Block",
     themeColor: "#5e6efa",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/nexaChain.webp",
@@ -103145,7 +103177,7 @@ export const evmNetworks = [
   {
     id: "4243",
     isTestnet: false,
-    sortIndex: 482,
+    sortIndex: 480,
     name: "Nexi V2 Mainnet",
     themeColor: "#0854c0",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/nexi.webp",
@@ -103174,7 +103206,7 @@ export const evmNetworks = [
   {
     id: "81041",
     isTestnet: false,
-    sortIndex: 485,
+    sortIndex: 483,
     name: "Nordek Mainnet",
     themeColor: "#78cae7",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/nordek.webp",
@@ -103203,7 +103235,7 @@ export const evmNetworks = [
   {
     id: "87",
     isTestnet: false,
-    sortIndex: 486,
+    sortIndex: 484,
     name: "Nova Network",
     themeColor: "#9f3b3a",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/novanetwork.webp",
@@ -103235,7 +103267,7 @@ export const evmNetworks = [
   {
     id: "197710212030",
     isTestnet: false,
-    sortIndex: 487,
+    sortIndex: 485,
     name: "Ntity Mainnet",
     themeColor: "#ffffff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/ntity.svg",
@@ -103264,7 +103296,7 @@ export const evmNetworks = [
   {
     id: "10507",
     isTestnet: false,
-    sortIndex: 488,
+    sortIndex: 486,
     name: "Numbers Mainnet",
     themeColor: "#ffffff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/num.webp",
@@ -103294,7 +103326,7 @@ export const evmNetworks = [
   {
     id: "7100",
     isTestnet: false,
-    sortIndex: 489,
+    sortIndex: 487,
     name: "Nume",
     themeColor: "#ffffff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/nume.webp",
@@ -103323,7 +103355,7 @@ export const evmNetworks = [
   {
     id: "42262",
     isTestnet: false,
-    sortIndex: 491,
+    sortIndex: 488,
     name: "Oasis Emerald",
     themeColor: "#018adb",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/oasis.webp",
@@ -103456,7 +103488,7 @@ export const evmNetworks = [
   {
     id: "23294",
     isTestnet: false,
-    sortIndex: 492,
+    sortIndex: 489,
     name: "Oasis Sapphire",
     themeColor: "#018adb",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/oasis.webp",
@@ -103533,7 +103565,7 @@ export const evmNetworks = [
   {
     id: "248",
     isTestnet: false,
-    sortIndex: 493,
+    sortIndex: 490,
     name: "Oasys Mainnet",
     themeColor: "#01a550",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/oasys.webp",
@@ -103562,7 +103594,7 @@ export const evmNetworks = [
   {
     id: "800001",
     isTestnet: false,
-    sortIndex: 494,
+    sortIndex: 491,
     name: "OctaSpace",
     themeColor: "#2f0159",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/octaspace.webp",
@@ -103592,7 +103624,7 @@ export const evmNetworks = [
   {
     id: "39815",
     isTestnet: false,
-    sortIndex: 495,
+    sortIndex: 492,
     name: "OHO Mainnet",
     themeColor: "#7b6bb0",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/oho.webp",
@@ -103622,7 +103654,7 @@ export const evmNetworks = [
   {
     id: "66",
     isTestnet: false,
-    sortIndex: 496,
+    sortIndex: 493,
     name: "OKXChain Mainnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -103782,7 +103814,7 @@ export const evmNetworks = [
   {
     id: "1246",
     isTestnet: false,
-    sortIndex: 497,
+    sortIndex: 494,
     name: "OM Platform Mainnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -103811,7 +103843,7 @@ export const evmNetworks = [
   {
     id: "21816",
     isTestnet: false,
-    sortIndex: 498,
+    sortIndex: 495,
     name: "omChain Mainnet",
     themeColor: "#00b2e3",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/omlira.webp",
@@ -103841,7 +103873,7 @@ export const evmNetworks = [
   {
     id: "311752642",
     isTestnet: false,
-    sortIndex: 500,
+    sortIndex: 496,
     name: "OneLedger Mainnet",
     themeColor: "#ffffff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/oneledger.webp",
@@ -103871,7 +103903,7 @@ export const evmNetworks = [
   {
     id: "58",
     isTestnet: false,
-    sortIndex: 501,
+    sortIndex: 497,
     name: "Ontology Mainnet",
     themeColor: "#31198e",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/ontology.webp",
@@ -103910,7 +103942,7 @@ export const evmNetworks = [
   {
     id: "1975",
     isTestnet: false,
-    sortIndex: 502,
+    sortIndex: 498,
     name: "ONUS Chain Mainnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -103940,7 +103972,7 @@ export const evmNetworks = [
   {
     id: "972",
     isTestnet: false,
-    sortIndex: 503,
+    sortIndex: 499,
     name: "Oort Ascraeus",
     themeColor: "#ffffff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/oort.webp",
@@ -103969,7 +104001,7 @@ export const evmNetworks = [
   {
     id: "970",
     isTestnet: false,
-    sortIndex: 504,
+    sortIndex: 500,
     name: "Oort Mainnet",
     themeColor: "#ffffff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/oort.webp",
@@ -103998,7 +104030,7 @@ export const evmNetworks = [
   {
     id: "9700",
     isTestnet: false,
-    sortIndex: 505,
+    sortIndex: 501,
     name: "Oort MainnetDev",
     themeColor: "#ffffff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/oort.webp",
@@ -104027,7 +104059,7 @@ export const evmNetworks = [
   {
     id: "123420111",
     isTestnet: false,
-    sortIndex: 506,
+    sortIndex: 502,
     name: "OP Celestia Raspberry",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -104056,7 +104088,7 @@ export const evmNetworks = [
   {
     id: "10",
     isTestnet: false,
-    sortIndex: 507,
+    sortIndex: 503,
     name: "OP Mainnet",
     themeColor: "#ff0420",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/10.svg",
@@ -105667,7 +105699,7 @@ export const evmNetworks = [
   {
     id: "204",
     isTestnet: false,
-    sortIndex: 508,
+    sortIndex: 504,
     name: "opBNB Mainnet",
     themeColor: "#f1b90a",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/bnbchain.webp",
@@ -105812,7 +105844,7 @@ export const evmNetworks = [
   {
     id: "537",
     isTestnet: false,
-    sortIndex: 511,
+    sortIndex: 507,
     name: "OpTrust Mainnet",
     themeColor: "#efb90c",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/optrust.webp",
@@ -105841,7 +105873,7 @@ export const evmNetworks = [
   {
     id: "291",
     isTestnet: false,
-    sortIndex: 513,
+    sortIndex: 509,
     name: "Orderly Mainnet",
     themeColor: "#644989",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/orderly.webp",
@@ -105874,7 +105906,7 @@ export const evmNetworks = [
   {
     id: "7778",
     isTestnet: false,
-    sortIndex: 514,
+    sortIndex: 510,
     name: "Orenium Mainnet Protocol",
     themeColor: "#e0cfff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/ore.webp",
@@ -105909,7 +105941,7 @@ export const evmNetworks = [
   {
     id: "2043",
     isTestnet: false,
-    sortIndex: 516,
+    sortIndex: 511,
     name: "OriginTrail Parachain",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -105939,7 +105971,7 @@ export const evmNetworks = [
   {
     id: "4000",
     isTestnet: false,
-    sortIndex: 518,
+    sortIndex: 513,
     name: "Ozone Chain Mainnet",
     themeColor: "#a4e303",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/ozonechain.webp",
@@ -105969,7 +106001,7 @@ export const evmNetworks = [
   {
     id: "20736",
     isTestnet: false,
-    sortIndex: 519,
+    sortIndex: 514,
     name: "P12 Chain",
     themeColor: "#3ed693",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/p12.webp",
@@ -105998,7 +106030,7 @@ export const evmNetworks = [
   {
     id: "1718",
     isTestnet: false,
-    sortIndex: 520,
+    sortIndex: 515,
     name: "Palette Chain Mainnet",
     themeColor: "#009fcb",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/PLT.webp",
@@ -106028,7 +106060,7 @@ export const evmNetworks = [
   {
     id: "11297108109",
     isTestnet: false,
-    sortIndex: 521,
+    sortIndex: 516,
     name: "Palm",
     themeColor: "#ffffff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/palm.svg",
@@ -106057,7 +106089,7 @@ export const evmNetworks = [
   {
     id: "3601",
     isTestnet: false,
-    sortIndex: 522,
+    sortIndex: 517,
     name: "PandoProject Mainnet",
     themeColor: "#01e1da",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/pando.webp",
@@ -106087,7 +106119,7 @@ export const evmNetworks = [
   {
     id: "3400",
     isTestnet: false,
-    sortIndex: 525,
+    sortIndex: 520,
     name: "Paribu Net Mainnet",
     themeColor: "#95a925",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/prb.webp",
@@ -106117,7 +106149,7 @@ export const evmNetworks = [
   {
     id: "789",
     isTestnet: false,
-    sortIndex: 527,
+    sortIndex: 522,
     name: "Patex",
     themeColor: "#909092",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/patex.webp",
@@ -106146,7 +106178,7 @@ export const evmNetworks = [
   {
     id: "6701",
     isTestnet: false,
-    sortIndex: 528,
+    sortIndex: 523,
     name: "PAXB Mainnet",
     themeColor: "#1171a7",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/paxb.webp",
@@ -106175,7 +106207,7 @@ export const evmNetworks = [
   {
     id: "666301171999",
     isTestnet: false,
-    sortIndex: 529,
+    sortIndex: 524,
     name: "PDC Mainnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -106204,7 +106236,7 @@ export const evmNetworks = [
   {
     id: "6502",
     isTestnet: false,
-    sortIndex: 530,
+    sortIndex: 525,
     name: "Peerpay",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -106233,7 +106265,7 @@ export const evmNetworks = [
   {
     id: "20201022",
     isTestnet: false,
-    sortIndex: 531,
+    sortIndex: 526,
     name: "Pego Network",
     themeColor: "#ff9e00",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/pego.webp",
@@ -106272,7 +106304,7 @@ export const evmNetworks = [
   {
     id: "424",
     isTestnet: false,
-    sortIndex: 535,
+    sortIndex: 530,
     name: "PGN (Public Goods Network)",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -106302,7 +106334,7 @@ export const evmNetworks = [
   {
     id: "144",
     isTestnet: false,
-    sortIndex: 537,
+    sortIndex: 532,
     name: "PHI Network v2",
     themeColor: "#feff25",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/phi.webp",
@@ -106331,7 +106363,7 @@ export const evmNetworks = [
   {
     id: "13381",
     isTestnet: false,
-    sortIndex: 538,
+    sortIndex: 533,
     name: "Phoenix Mainnet",
     themeColor: "#f4852d",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/phoenix.webp",
@@ -106361,7 +106393,7 @@ export const evmNetworks = [
   {
     id: "6626",
     isTestnet: false,
-    sortIndex: 541,
+    sortIndex: 536,
     name: "Pixie Chain Mainnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -106391,7 +106423,7 @@ export const evmNetworks = [
   {
     id: "7070",
     isTestnet: false,
-    sortIndex: 542,
+    sortIndex: 537,
     name: "Planq Mainnet",
     themeColor: "#3d587a",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/planq.webp",
@@ -106421,7 +106453,7 @@ export const evmNetworks = [
   {
     id: "210425",
     isTestnet: false,
-    sortIndex: 543,
+    sortIndex: 538,
     name: "PlatON Mainnet",
     themeColor: "#f8f9fd",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/platon.webp",
@@ -106451,7 +106483,7 @@ export const evmNetworks = [
   {
     id: "3011",
     isTestnet: false,
-    sortIndex: 544,
+    sortIndex: 539,
     name: "PLAYA3ULL GAMES",
     themeColor: "#47a067",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/playa3ull.webp",
@@ -106481,7 +106513,7 @@ export const evmNetworks = [
   {
     id: "2099156",
     isTestnet: false,
-    sortIndex: 545,
+    sortIndex: 540,
     name: "Plian Mainnet Main",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -106511,7 +106543,7 @@ export const evmNetworks = [
   {
     id: "8007736",
     isTestnet: false,
-    sortIndex: 546,
+    sortIndex: 541,
     name: "Plian Mainnet Subchain 1",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -106540,7 +106572,7 @@ export const evmNetworks = [
   {
     id: "2606",
     isTestnet: false,
-    sortIndex: 549,
+    sortIndex: 544,
     name: "PoCRNet",
     themeColor: "#91b265",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/pocr.webp",
@@ -106569,7 +106601,7 @@ export const evmNetworks = [
   {
     id: "137",
     isTestnet: false,
-    sortIndex: 555,
+    sortIndex: 550,
     name: "Polygon",
     themeColor: "#8f5ae8",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/137.svg",
@@ -115654,7 +115686,7 @@ export const evmNetworks = [
   {
     id: "94204209",
     isTestnet: false,
-    sortIndex: 556,
+    sortIndex: 551,
     name: "Polygon Blackberry",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -115683,7 +115715,7 @@ export const evmNetworks = [
   {
     id: "11891",
     isTestnet: false,
-    sortIndex: 557,
+    sortIndex: 552,
     name: "Polygon Supernet Arianee",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -115713,7 +115745,7 @@ export const evmNetworks = [
   {
     id: "1101",
     isTestnet: false,
-    sortIndex: 558,
+    sortIndex: 553,
     name: "Polygon zkEVM",
     themeColor: "#8a37d7",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/zkevm.webp",
@@ -115945,7 +115977,7 @@ export const evmNetworks = [
   {
     id: "6999",
     isTestnet: false,
-    sortIndex: 560,
+    sortIndex: 555,
     name: "PolySmartChain",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -115980,7 +116012,7 @@ export const evmNetworks = [
   {
     id: "1213",
     isTestnet: false,
-    sortIndex: 561,
+    sortIndex: 556,
     name: "Popcateum Mainnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -116009,7 +116041,7 @@ export const evmNetworks = [
   {
     id: "900000",
     isTestnet: false,
-    sortIndex: 562,
+    sortIndex: 557,
     name: "Posichain Mainnet Shard 0",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -116041,7 +116073,7 @@ export const evmNetworks = [
   {
     id: "1313161560",
     isTestnet: false,
-    sortIndex: 563,
+    sortIndex: 558,
     name: "PowerGold",
     themeColor: "#ffffff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/powergold.webp",
@@ -116070,7 +116102,7 @@ export const evmNetworks = [
   {
     id: "78",
     isTestnet: false,
-    sortIndex: 564,
+    sortIndex: 559,
     name: "PrimusChain mainnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -116099,7 +116131,7 @@ export const evmNetworks = [
   {
     id: "70700",
     isTestnet: false,
-    sortIndex: 566,
+    sortIndex: 561,
     name: "Proof of Play - Apex",
     themeColor: "#8d12fd",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/pop-apex.webp",
@@ -116128,7 +116160,7 @@ export const evmNetworks = [
   {
     id: "889910246",
     isTestnet: false,
-    sortIndex: 567,
+    sortIndex: 562,
     name: "PTCESCAN Mainnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -116157,7 +116189,7 @@ export const evmNetworks = [
   {
     id: "2020",
     isTestnet: false,
-    sortIndex: 568,
+    sortIndex: 563,
     name: "PublicMint Mainnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -116186,7 +116218,7 @@ export const evmNetworks = [
   {
     id: "369",
     isTestnet: false,
-    sortIndex: 569,
+    sortIndex: 564,
     name: "PulseChain",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -116869,7 +116901,7 @@ export const evmNetworks = [
   {
     id: "35441",
     isTestnet: false,
-    sortIndex: 570,
+    sortIndex: 565,
     name: "Q Mainnet",
     themeColor: "#0a2545",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/q.webp",
@@ -116898,7 +116930,7 @@ export const evmNetworks = [
   {
     id: "5656",
     isTestnet: false,
-    sortIndex: 571,
+    sortIndex: 566,
     name: "QIE Blockchain",
     themeColor: "#6868ac",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/qie.webp",
@@ -116930,7 +116962,7 @@ export const evmNetworks = [
   {
     id: "813",
     isTestnet: false,
-    sortIndex: 572,
+    sortIndex: 567,
     name: "Qitmeer Network Mainnet",
     themeColor: "#58e7a2",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/meer.webp",
@@ -116981,7 +117013,7 @@ export const evmNetworks = [
   {
     id: "10946",
     isTestnet: false,
-    sortIndex: 574,
+    sortIndex: 569,
     name: "Quadrans Blockchain",
     themeColor: "#13fbc8",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/quadrans.webp",
@@ -117016,7 +117048,7 @@ export const evmNetworks = [
   {
     id: "81720",
     isTestnet: false,
-    sortIndex: 575,
+    sortIndex: 570,
     name: "Quantum Chain Mainnet",
     themeColor: "#8f7bbb",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/qnet.webp",
@@ -117045,7 +117077,7 @@ export const evmNetworks = [
   {
     id: "44445",
     isTestnet: false,
-    sortIndex: 576,
+    sortIndex: 571,
     name: "Quantum Network",
     themeColor: "#ffffff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/quantum.webp",
@@ -117074,7 +117106,7 @@ export const evmNetworks = [
   {
     id: "20181205",
     isTestnet: false,
-    sortIndex: 578,
+    sortIndex: 572,
     name: "quarkblockchain",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -117115,7 +117147,7 @@ export const evmNetworks = [
   {
     id: "110001",
     isTestnet: false,
-    sortIndex: 579,
+    sortIndex: 573,
     name: "QuarkChain Devnet Shard 0",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -117144,7 +117176,7 @@ export const evmNetworks = [
   {
     id: "110002",
     isTestnet: false,
-    sortIndex: 580,
+    sortIndex: 574,
     name: "QuarkChain Devnet Shard 1",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -117173,7 +117205,7 @@ export const evmNetworks = [
   {
     id: "110003",
     isTestnet: false,
-    sortIndex: 581,
+    sortIndex: 575,
     name: "QuarkChain Devnet Shard 2",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -117202,7 +117234,7 @@ export const evmNetworks = [
   {
     id: "110004",
     isTestnet: false,
-    sortIndex: 582,
+    sortIndex: 576,
     name: "QuarkChain Devnet Shard 3",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -117231,7 +117263,7 @@ export const evmNetworks = [
   {
     id: "110005",
     isTestnet: false,
-    sortIndex: 583,
+    sortIndex: 577,
     name: "QuarkChain Devnet Shard 4",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -117260,7 +117292,7 @@ export const evmNetworks = [
   {
     id: "110006",
     isTestnet: false,
-    sortIndex: 584,
+    sortIndex: 578,
     name: "QuarkChain Devnet Shard 5",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -117289,7 +117321,7 @@ export const evmNetworks = [
   {
     id: "110007",
     isTestnet: false,
-    sortIndex: 585,
+    sortIndex: 579,
     name: "QuarkChain Devnet Shard 6",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -117318,7 +117350,7 @@ export const evmNetworks = [
   {
     id: "110008",
     isTestnet: false,
-    sortIndex: 586,
+    sortIndex: 580,
     name: "QuarkChain Devnet Shard 7",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -117347,7 +117379,7 @@ export const evmNetworks = [
   {
     id: "100001",
     isTestnet: false,
-    sortIndex: 587,
+    sortIndex: 581,
     name: "QuarkChain Mainnet Shard 0",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -117376,7 +117408,7 @@ export const evmNetworks = [
   {
     id: "100002",
     isTestnet: false,
-    sortIndex: 588,
+    sortIndex: 582,
     name: "QuarkChain Mainnet Shard 1",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -117405,7 +117437,7 @@ export const evmNetworks = [
   {
     id: "100003",
     isTestnet: false,
-    sortIndex: 589,
+    sortIndex: 583,
     name: "QuarkChain Mainnet Shard 2",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -117434,7 +117466,7 @@ export const evmNetworks = [
   {
     id: "100004",
     isTestnet: false,
-    sortIndex: 590,
+    sortIndex: 584,
     name: "QuarkChain Mainnet Shard 3",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -117463,7 +117495,7 @@ export const evmNetworks = [
   {
     id: "100005",
     isTestnet: false,
-    sortIndex: 591,
+    sortIndex: 585,
     name: "QuarkChain Mainnet Shard 4",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -117492,7 +117524,7 @@ export const evmNetworks = [
   {
     id: "100006",
     isTestnet: false,
-    sortIndex: 592,
+    sortIndex: 586,
     name: "QuarkChain Mainnet Shard 5",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -117521,7 +117553,7 @@ export const evmNetworks = [
   {
     id: "100007",
     isTestnet: false,
-    sortIndex: 593,
+    sortIndex: 587,
     name: "QuarkChain Mainnet Shard 6",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -117550,7 +117582,7 @@ export const evmNetworks = [
   {
     id: "100008",
     isTestnet: false,
-    sortIndex: 594,
+    sortIndex: 588,
     name: "QuarkChain Mainnet Shard 7",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -117579,7 +117611,7 @@ export const evmNetworks = [
   {
     id: "8881",
     isTestnet: false,
-    sortIndex: 596,
+    sortIndex: 590,
     name: "Quartz by Unique",
     themeColor: "#ff4d6a",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/quartz.svg",
@@ -117618,7 +117650,7 @@ export const evmNetworks = [
   {
     id: "7484",
     isTestnet: false,
-    sortIndex: 598,
+    sortIndex: 592,
     name: "Raba Network Mainnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -117647,7 +117679,7 @@ export const evmNetworks = [
   {
     id: "2025",
     isTestnet: false,
-    sortIndex: 599,
+    sortIndex: 593,
     name: "Rangers Protocol Mainnet",
     themeColor: "#fbca12",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/rangers.webp",
@@ -117677,7 +117709,7 @@ export const evmNetworks = [
   {
     id: "1380012617",
     isTestnet: false,
-    sortIndex: 600,
+    sortIndex: 594,
     name: "RARI Chain Mainnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -117706,7 +117738,7 @@ export const evmNetworks = [
   {
     id: "111188",
     isTestnet: false,
-    sortIndex: 601,
+    sortIndex: 595,
     name: "re.al",
     themeColor: "#ffffff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/real.webp",
@@ -117735,7 +117767,7 @@ export const evmNetworks = [
   {
     id: "121",
     isTestnet: false,
-    sortIndex: 602,
+    sortIndex: 596,
     name: "Realchain Mainnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -117773,7 +117805,7 @@ export const evmNetworks = [
   {
     id: "221230",
     isTestnet: false,
-    sortIndex: 603,
+    sortIndex: 597,
     name: "Reapchain Mainnet",
     themeColor: "#6bc8f2",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/reapchain.webp",
@@ -117803,7 +117835,7 @@ export const evmNetworks = [
   {
     id: "1972",
     isTestnet: false,
-    sortIndex: 604,
+    sortIndex: 598,
     name: "RedeCoin",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -117832,7 +117864,7 @@ export const evmNetworks = [
   {
     id: "2611",
     isTestnet: false,
-    sortIndex: 605,
+    sortIndex: 599,
     name: "Redlight Chain Mainnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -117862,7 +117894,7 @@ export const evmNetworks = [
   {
     id: "47805",
     isTestnet: false,
-    sortIndex: 606,
+    sortIndex: 600,
     name: "REI Network",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -117892,7 +117924,7 @@ export const evmNetworks = [
   {
     id: "888882",
     isTestnet: false,
-    sortIndex: 607,
+    sortIndex: 601,
     name: "REXX Mainnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -117921,7 +117953,7 @@ export const evmNetworks = [
   {
     id: "1729",
     isTestnet: false,
-    sortIndex: 608,
+    sortIndex: 602,
     name: "Reya Network",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -117950,7 +117982,7 @@ export const evmNetworks = [
   {
     id: "158",
     isTestnet: false,
-    sortIndex: 610,
+    sortIndex: 604,
     name: "Roburna Mainnet",
     themeColor: "#7aa12f",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/roburna.webp",
@@ -117979,7 +118011,7 @@ export const evmNetworks = [
   {
     id: "30",
     isTestnet: false,
-    sortIndex: 611,
+    sortIndex: 605,
     name: "Rootstock Mainnet",
     themeColor: "#ff941d",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/rootstock.webp",
@@ -118091,7 +118123,7 @@ export const evmNetworks = [
   {
     id: "12553",
     isTestnet: false,
-    sortIndex: 612,
+    sortIndex: 606,
     name: "RSS3 VSL Mainnet",
     themeColor: "#1477fb",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/rss3.svg",
@@ -118120,7 +118152,7 @@ export const evmNetworks = [
   {
     id: "7225878",
     isTestnet: false,
-    sortIndex: 614,
+    sortIndex: 608,
     name: "Saakuru Mainnet",
     themeColor: "#e131b3",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/saakuru.webp",
@@ -118149,7 +118181,7 @@ export const evmNetworks = [
   {
     id: "8883",
     isTestnet: false,
-    sortIndex: 617,
+    sortIndex: 610,
     name: "Sapphire by Unique",
     themeColor: "#5d59ff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/sapphire.svg",
@@ -118187,7 +118219,7 @@ export const evmNetworks = [
   {
     id: "3109",
     isTestnet: false,
-    sortIndex: 618,
+    sortIndex: 611,
     name: "SatoshiVM Alpha Mainnet",
     themeColor: "#f89618",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/satoshivm.webp",
@@ -118216,7 +118248,7 @@ export const evmNetworks = [
   {
     id: "65450",
     isTestnet: false,
-    sortIndex: 620,
+    sortIndex: 613,
     name: "Scolcoin Mainnet",
     themeColor: "#e8580b",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/scolcoin.webp",
@@ -118245,7 +118277,7 @@ export const evmNetworks = [
   {
     id: "534352",
     isTestnet: false,
-    sortIndex: 621,
+    sortIndex: 614,
     name: "Scroll",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -118488,7 +118520,7 @@ export const evmNetworks = [
   {
     id: "34",
     isTestnet: false,
-    sortIndex: 622,
+    sortIndex: 615,
     name: "SecureChain Mainnet",
     themeColor: "#fe0095",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/scaiIcon.webp",
@@ -118517,7 +118549,7 @@ export const evmNetworks = [
   {
     id: "186",
     isTestnet: false,
-    sortIndex: 623,
+    sortIndex: 616,
     name: "Seele Mainnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -118547,7 +118579,7 @@ export const evmNetworks = [
   {
     id: "1961",
     isTestnet: false,
-    sortIndex: 624,
+    sortIndex: 617,
     name: "Selendra Network Mainnet",
     themeColor: "#01bcff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/selendra.webp",
@@ -118579,7 +118611,7 @@ export const evmNetworks = [
   {
     id: "58008",
     isTestnet: false,
-    sortIndex: 625,
+    sortIndex: 618,
     name: "Sepolia PGN (Public Goods Network)",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -118608,7 +118640,7 @@ export const evmNetworks = [
   {
     id: "109",
     isTestnet: false,
-    sortIndex: 628,
+    sortIndex: 621,
     name: "Shibarium",
     themeColor: "#f48d3e",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/shibarium.webp",
@@ -118637,7 +118669,7 @@ export const evmNetworks = [
   {
     id: "336",
     isTestnet: false,
-    sortIndex: 631,
+    sortIndex: 624,
     name: "Shiden",
     themeColor: "#bba5e1",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/shiden-kusama.svg",
@@ -118669,7 +118701,7 @@ export const evmNetworks = [
   {
     id: "9008",
     isTestnet: false,
-    sortIndex: 632,
+    sortIndex: 625,
     name: "Shido Mainnet Block",
     themeColor: "#0071ff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/shidoChain.webp",
@@ -118701,7 +118733,7 @@ export const evmNetworks = [
   {
     id: "148",
     isTestnet: false,
-    sortIndex: 633,
+    sortIndex: 626,
     name: "ShimmerEVM",
     themeColor: "#ffffff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/shimmerevm.webp",
@@ -118834,7 +118866,7 @@ export const evmNetworks = [
   {
     id: "214",
     isTestnet: false,
-    sortIndex: 634,
+    sortIndex: 627,
     name: "Shinarium Mainnet",
     themeColor: "#fef2bf",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/shinarium.webp",
@@ -118863,7 +118895,7 @@ export const evmNetworks = [
   {
     id: "11221",
     isTestnet: false,
-    sortIndex: 635,
+    sortIndex: 628,
     name: "Shine Chain",
     themeColor: "#0d375b",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/shine.webp",
@@ -118892,7 +118924,7 @@ export const evmNetworks = [
   {
     id: "2044",
     isTestnet: false,
-    sortIndex: 636,
+    sortIndex: 629,
     name: "Shrapnel Subnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -118921,7 +118953,7 @@ export const evmNetworks = [
   {
     id: "7341",
     isTestnet: false,
-    sortIndex: 637,
+    sortIndex: 630,
     name: "Shyft Mainnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -118951,7 +118983,7 @@ export const evmNetworks = [
   {
     id: "111111",
     isTestnet: false,
-    sortIndex: 638,
+    sortIndex: 631,
     name: "Siberium Network",
     themeColor: "#00e458",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/siberium.svg",
@@ -118983,7 +119015,7 @@ export const evmNetworks = [
   {
     id: "111000",
     isTestnet: false,
-    sortIndex: 639,
+    sortIndex: 632,
     name: "Siberium Test Network",
     themeColor: "#00e458",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/siberium.svg",
@@ -119012,7 +119044,7 @@ export const evmNetworks = [
   {
     id: "217",
     isTestnet: false,
-    sortIndex: 640,
+    sortIndex: 633,
     name: "SiriusNet V2",
     themeColor: "#1ea2a1",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/siriusnet.webp",
@@ -119041,7 +119073,7 @@ export const evmNetworks = [
   {
     id: "98",
     isTestnet: false,
-    sortIndex: 641,
+    sortIndex: 634,
     name: "Six Protocol",
     themeColor: "#3cb7f8",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/six.webp",
@@ -119071,7 +119103,7 @@ export const evmNetworks = [
   {
     id: "10000",
     isTestnet: false,
-    sortIndex: 642,
+    sortIndex: 635,
     name: "Smart Bitcoin Cash",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -119183,7 +119215,7 @@ export const evmNetworks = [
   {
     id: "5169",
     isTestnet: false,
-    sortIndex: 643,
+    sortIndex: 636,
     name: "Smart Layer Network",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -119212,7 +119244,7 @@ export const evmNetworks = [
   {
     id: "18122",
     isTestnet: false,
-    sortIndex: 644,
+    sortIndex: 637,
     name: "Smart Trade Networks",
     themeColor: "#c29056",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/stn.webp",
@@ -119241,7 +119273,7 @@ export const evmNetworks = [
   {
     id: "20180430",
     isTestnet: false,
-    sortIndex: 645,
+    sortIndex: 638,
     name: "SmartMesh Mainnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -119271,7 +119303,7 @@ export const evmNetworks = [
   {
     id: "281121",
     isTestnet: false,
-    sortIndex: 646,
+    sortIndex: 639,
     name: "Social Smart Chain Mainnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -119300,7 +119332,7 @@ export const evmNetworks = [
   {
     id: "19",
     isTestnet: false,
-    sortIndex: 647,
+    sortIndex: 640,
     name: "Songbird Canary-Network",
     themeColor: "#4981a3",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/songbird.webp",
@@ -119408,7 +119440,7 @@ export const evmNetworks = [
   {
     id: "1904",
     isTestnet: false,
-    sortIndex: 651,
+    sortIndex: 644,
     name: "Sports Chain Network",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -119437,7 +119469,7 @@ export const evmNetworks = [
   {
     id: "1234",
     isTestnet: false,
-    sortIndex: 653,
+    sortIndex: 646,
     name: "Step Network",
     themeColor: "#ffffff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/step.webp",
@@ -119467,7 +119499,7 @@ export const evmNetworks = [
   {
     id: "8726",
     isTestnet: false,
-    sortIndex: 654,
+    sortIndex: 647,
     name: "Storagechain Mainnet",
     themeColor: "#ffa600",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/storagechain.webp",
@@ -119496,7 +119528,7 @@ export const evmNetworks = [
   {
     id: "105105",
     isTestnet: false,
-    sortIndex: 655,
+    sortIndex: 648,
     name: "Stratis Mainnet",
     themeColor: "#151217",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/stratis.svg",
@@ -119525,7 +119557,7 @@ export const evmNetworks = [
   {
     id: "2048",
     isTestnet: false,
-    sortIndex: 656,
+    sortIndex: 649,
     name: "Stratos",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -119555,7 +119587,7 @@ export const evmNetworks = [
   {
     id: "8866",
     isTestnet: false,
-    sortIndex: 662,
+    sortIndex: 654,
     name: "SuperLumio",
     themeColor: "#fffffe",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/superlumio.webp",
@@ -119584,7 +119616,7 @@ export const evmNetworks = [
   {
     id: "262",
     isTestnet: false,
-    sortIndex: 663,
+    sortIndex: 655,
     name: "SUR Blockchain Network",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -119613,7 +119645,7 @@ export const evmNetworks = [
   {
     id: "45454",
     isTestnet: false,
-    sortIndex: 664,
+    sortIndex: 656,
     name: "Swamps L2",
     themeColor: "#1a97d1",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/swamps.webp",
@@ -119642,7 +119674,7 @@ export const evmNetworks = [
   {
     id: "94",
     isTestnet: false,
-    sortIndex: 665,
+    sortIndex: 657,
     name: "SwissDLT",
     themeColor: "#0077fe",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/bcts.webp",
@@ -119671,7 +119703,7 @@ export const evmNetworks = [
   {
     id: "416",
     isTestnet: false,
-    sortIndex: 666,
+    sortIndex: 658,
     name: "SX Network Mainnet",
     themeColor: "#bcf8e6",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/SX.webp",
@@ -119701,7 +119733,7 @@ export const evmNetworks = [
   {
     id: "1149",
     isTestnet: false,
-    sortIndex: 667,
+    sortIndex: 659,
     name: "Symplexia Smart Chain",
     themeColor: "#fcae19",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/plexchain.webp",
@@ -119730,7 +119762,7 @@ export const evmNetworks = [
   {
     id: "5101",
     isTestnet: false,
-    sortIndex: 669,
+    sortIndex: 661,
     name: "Syndicate Frame Chain",
     themeColor: "#ffffff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/syndicate.webp",
@@ -119759,7 +119791,7 @@ export const evmNetworks = [
   {
     id: "404",
     isTestnet: false,
-    sortIndex: 670,
+    sortIndex: 662,
     name: "Syndr L3",
     themeColor: "#ffffff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/syndr.webp",
@@ -119788,7 +119820,7 @@ export const evmNetworks = [
   {
     id: "444444",
     isTestnet: false,
-    sortIndex: 671,
+    sortIndex: 663,
     name: "Syndr L3 Sepolia",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -119817,7 +119849,7 @@ export const evmNetworks = [
   {
     id: "88888888",
     isTestnet: false,
-    sortIndex: 673,
+    sortIndex: 665,
     name: "T.E.A.M Blockchain",
     themeColor: "#2aff2f",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/team.webp",
@@ -119846,7 +119878,7 @@ export const evmNetworks = [
   {
     id: "224168",
     isTestnet: false,
-    sortIndex: 676,
+    sortIndex: 667,
     name: "Taf ECO Chain Mainnet",
     themeColor: "#ffc400",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/taf.webp",
@@ -119875,7 +119907,7 @@ export const evmNetworks = [
   {
     id: "167009",
     isTestnet: false,
-    sortIndex: 677,
+    sortIndex: 668,
     name: "Taiko Hekla L2",
     themeColor: "#e8189a",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/taiko.webp",
@@ -119904,7 +119936,7 @@ export const evmNetworks = [
   {
     id: "167008",
     isTestnet: false,
-    sortIndex: 678,
+    sortIndex: 669,
     name: "Taiko Katla L2",
     themeColor: "#e8189a",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/taiko.webp",
@@ -119936,7 +119968,7 @@ export const evmNetworks = [
   {
     id: "5845",
     isTestnet: false,
-    sortIndex: 680,
+    sortIndex: 671,
     name: "Tangle Network",
     themeColor: "#7578fb",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/tangle.svg",
@@ -119967,7 +119999,7 @@ export const evmNetworks = [
   {
     id: "5678",
     isTestnet: false,
-    sortIndex: 681,
+    sortIndex: 672,
     name: "Tanssi EVM ContainerChain",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -119996,7 +120028,7 @@ export const evmNetworks = [
   {
     id: "911",
     isTestnet: false,
-    sortIndex: 682,
+    sortIndex: 673,
     name: "TAPROOT Mainnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -120025,7 +120057,7 @@ export const evmNetworks = [
   {
     id: "841",
     isTestnet: false,
-    sortIndex: 683,
+    sortIndex: 674,
     name: "Taraxa Mainnet",
     themeColor: "#25d477",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/taraxa.webp",
@@ -120055,7 +120087,7 @@ export const evmNetworks = [
   {
     id: "22023",
     isTestnet: false,
-    sortIndex: 684,
+    sortIndex: 675,
     name: "Taycan",
     themeColor: "#08c8ce",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/shuffle.webp",
@@ -120084,7 +120116,7 @@ export const evmNetworks = [
   {
     id: "1707",
     isTestnet: false,
-    sortIndex: 685,
+    sortIndex: 676,
     name: "TBSI Mainnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -120113,7 +120145,7 @@ export const evmNetworks = [
   {
     id: "2400",
     isTestnet: false,
-    sortIndex: 687,
+    sortIndex: 678,
     name: "TCG Verse Mainnet",
     themeColor: "#f0ed85",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/tcg_verse.webp",
@@ -120142,7 +120174,7 @@ export const evmNetworks = [
   {
     id: "1003",
     isTestnet: false,
-    sortIndex: 689,
+    sortIndex: 680,
     name: "Tectum Emission Token",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -120171,7 +120203,7 @@ export const evmNetworks = [
   {
     id: "40",
     isTestnet: false,
-    sortIndex: 691,
+    sortIndex: 682,
     name: "Telos EVM Mainnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -120204,7 +120236,7 @@ export const evmNetworks = [
   {
     id: "1559",
     isTestnet: false,
-    sortIndex: 692,
+    sortIndex: 683,
     name: "Tenet",
     themeColor: "#ffffff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/tenet.svg",
@@ -120252,7 +120284,7 @@ export const evmNetworks = [
   {
     id: "7",
     isTestnet: false,
-    sortIndex: 695,
+    sortIndex: 685,
     name: "ThaiChain",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -120284,7 +120316,7 @@ export const evmNetworks = [
   {
     id: "7668",
     isTestnet: false,
-    sortIndex: 698,
+    sortIndex: 688,
     name: "The Root Network - Mainnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -120313,7 +120345,7 @@ export const evmNetworks = [
   {
     id: "361",
     isTestnet: false,
-    sortIndex: 699,
+    sortIndex: 689,
     name: "Theta Mainnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -120398,7 +120430,7 @@ export const evmNetworks = [
   {
     id: "70001",
     isTestnet: false,
-    sortIndex: 701,
+    sortIndex: 691,
     name: "Thinkium Mainnet Chain 1",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -120427,7 +120459,7 @@ export const evmNetworks = [
   {
     id: "70103",
     isTestnet: false,
-    sortIndex: 702,
+    sortIndex: 692,
     name: "Thinkium Mainnet Chain 103",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -120456,7 +120488,7 @@ export const evmNetworks = [
   {
     id: "70002",
     isTestnet: false,
-    sortIndex: 703,
+    sortIndex: 693,
     name: "Thinkium Mainnet Chain 2",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -120485,7 +120517,7 @@ export const evmNetworks = [
   {
     id: "108",
     isTestnet: false,
-    sortIndex: 704,
+    sortIndex: 694,
     name: "ThunderCore Mainnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -120592,7 +120624,7 @@ export const evmNetworks = [
   {
     id: "710420",
     isTestnet: false,
-    sortIndex: 705,
+    sortIndex: 695,
     name: "Tiltyard Mainnet Subnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -120621,7 +120653,7 @@ export const evmNetworks = [
   {
     id: "55004",
     isTestnet: false,
-    sortIndex: 706,
+    sortIndex: 696,
     name: "Titan",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -120650,7 +120682,7 @@ export const evmNetworks = [
   {
     id: "18888",
     isTestnet: false,
-    sortIndex: 707,
+    sortIndex: 697,
     name: "Titan (TKX)",
     themeColor: "#ff6820",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/titan_tkx.webp",
@@ -120679,7 +120711,7 @@ export const evmNetworks = [
   {
     id: "6969",
     isTestnet: false,
-    sortIndex: 710,
+    sortIndex: 700,
     name: "Tomb Chain Mainnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -120708,7 +120740,7 @@ export const evmNetworks = [
   {
     id: "980",
     isTestnet: false,
-    sortIndex: 712,
+    sortIndex: 702,
     name: "TOP Mainnet EVM",
     themeColor: "#f9d02c",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/top.webp",
@@ -120737,7 +120769,7 @@ export const evmNetworks = [
   {
     id: "8192",
     isTestnet: false,
-    sortIndex: 713,
+    sortIndex: 703,
     name: "Torus Mainnet",
     themeColor: "#4c3b5c",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/torus.webp",
@@ -120766,7 +120798,7 @@ export const evmNetworks = [
   {
     id: "5002",
     isTestnet: false,
-    sortIndex: 714,
+    sortIndex: 704,
     name: "Treasurenet Mainnet Alpha",
     themeColor: "#215bfb",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/treasurenet.webp",
@@ -120804,7 +120836,7 @@ export const evmNetworks = [
   {
     id: "6066",
     isTestnet: false,
-    sortIndex: 715,
+    sortIndex: 705,
     name: "Tres Mainnet",
     themeColor: "#d3b16d",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/tresleches.webp",
@@ -120837,7 +120869,7 @@ export const evmNetworks = [
   {
     id: "1731313",
     isTestnet: false,
-    sortIndex: 717,
+    sortIndex: 707,
     name: "Turkey Demo Dev",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -120866,7 +120898,7 @@ export const evmNetworks = [
   {
     id: "39",
     isTestnet: false,
-    sortIndex: 718,
+    sortIndex: 708,
     name: "U2U Solaris Mainnet",
     themeColor: "#fcffff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/u2u.webp",
@@ -120895,7 +120927,7 @@ export const evmNetworks = [
   {
     id: "99999",
     isTestnet: false,
-    sortIndex: 719,
+    sortIndex: 709,
     name: "UB Smart Chain",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -120924,7 +120956,7 @@ export const evmNetworks = [
   {
     id: "8",
     isTestnet: false,
-    sortIndex: 720,
+    sortIndex: 710,
     name: "Ubiq",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -120957,7 +120989,7 @@ export const evmNetworks = [
   {
     id: "473861",
     isTestnet: false,
-    sortIndex: 721,
+    sortIndex: 711,
     name: "Ultra Pro Mainnet",
     themeColor: "#ffcc00",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/ultrapro.webp",
@@ -120986,7 +121018,7 @@ export const evmNetworks = [
   {
     id: "1231",
     isTestnet: false,
-    sortIndex: 722,
+    sortIndex: 712,
     name: "Ultron Mainnet",
     themeColor: "#ffffff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/ultron.webp",
@@ -121016,7 +121048,7 @@ export const evmNetworks = [
   {
     id: "8880",
     isTestnet: false,
-    sortIndex: 724,
+    sortIndex: 714,
     name: "Unique",
     themeColor: "#00bfff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/unique.svg",
@@ -121055,7 +121087,7 @@ export const evmNetworks = [
   {
     id: "88819",
     isTestnet: false,
-    sortIndex: 725,
+    sortIndex: 715,
     name: "Unit Zero Stagenet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -121084,7 +121116,7 @@ export const evmNetworks = [
   {
     id: "18233",
     isTestnet: false,
-    sortIndex: 726,
+    sortIndex: 716,
     name: "unreal",
     themeColor: "#9b9eaa",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/unreal.webp",
@@ -121113,7 +121145,7 @@ export const evmNetworks = [
   {
     id: "117",
     isTestnet: false,
-    sortIndex: 727,
+    sortIndex: 717,
     name: "Uptick Mainnet",
     themeColor: "#fbf7ff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/uptick.webp",
@@ -121142,7 +121174,7 @@ export const evmNetworks = [
   {
     id: "2040",
     isTestnet: false,
-    sortIndex: 730,
+    sortIndex: 720,
     name: "Vanar Mainnet",
     themeColor: "#03d9ae",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/vanar.webp",
@@ -121171,7 +121203,7 @@ export const evmNetworks = [
   {
     id: "106",
     isTestnet: false,
-    sortIndex: 734,
+    sortIndex: 724,
     name: "Velas EVM Mainnet",
     themeColor: "#0037c2",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/velas.webp",
@@ -121355,7 +121387,7 @@ export const evmNetworks = [
   {
     id: "4919",
     isTestnet: false,
-    sortIndex: 735,
+    sortIndex: 725,
     name: "Venidium Mainnet",
     themeColor: "#ffffff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/venidium.webp",
@@ -121384,7 +121416,7 @@ export const evmNetworks = [
   {
     id: "88",
     isTestnet: false,
-    sortIndex: 736,
+    sortIndex: 726,
     name: "Viction",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -121557,7 +121589,7 @@ export const evmNetworks = [
   {
     id: "207",
     isTestnet: false,
-    sortIndex: 737,
+    sortIndex: 727,
     name: "VinuChain Network",
     themeColor: "#ffffff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/vitainu.webp",
@@ -121586,7 +121618,7 @@ export const evmNetworks = [
   {
     id: "422",
     isTestnet: false,
-    sortIndex: 738,
+    sortIndex: 728,
     name: "Viridis Mainnet",
     themeColor: "#0fde72",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/viridis.webp",
@@ -121615,7 +121647,7 @@ export const evmNetworks = [
   {
     id: "888888",
     isTestnet: false,
-    sortIndex: 739,
+    sortIndex: 729,
     name: "Vision - Mainnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -121645,7 +121677,7 @@ export const evmNetworks = [
   {
     id: "1490",
     isTestnet: false,
-    sortIndex: 740,
+    sortIndex: 730,
     name: "Vitruveo Mainnet",
     themeColor: "#6c93ff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/vitruveo.webp",
@@ -121674,7 +121706,7 @@ export const evmNetworks = [
   {
     id: "28518",
     isTestnet: false,
-    sortIndex: 741,
+    sortIndex: 731,
     name: "Vizing Mainnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -121703,7 +121735,7 @@ export const evmNetworks = [
   {
     id: "713",
     isTestnet: false,
-    sortIndex: 742,
+    sortIndex: 732,
     name: "Vrcscan Mainnet",
     themeColor: "#b69039",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/vrcscan.webp",
@@ -121741,7 +121773,7 @@ export const evmNetworks = [
   {
     id: "3102",
     isTestnet: false,
-    sortIndex: 743,
+    sortIndex: 734,
     name: "Vulture EVM Beta",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -121770,7 +121802,7 @@ export const evmNetworks = [
   {
     id: "8889",
     isTestnet: false,
-    sortIndex: 744,
+    sortIndex: 735,
     name: "Vyvo Smart Chain",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -121800,7 +121832,7 @@ export const evmNetworks = [
   {
     id: "888",
     isTestnet: false,
-    sortIndex: 745,
+    sortIndex: 736,
     name: "Wanchain",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -121830,7 +121862,7 @@ export const evmNetworks = [
   {
     id: "3334",
     isTestnet: false,
-    sortIndex: 747,
+    sortIndex: 738,
     name: "Web3Q Galileo",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -121859,7 +121891,7 @@ export const evmNetworks = [
   {
     id: "5869",
     isTestnet: false,
-    sortIndex: 749,
+    sortIndex: 740,
     name: "Wegochain Rubidium Mainnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -121889,7 +121921,7 @@ export const evmNetworks = [
   {
     id: "1111",
     isTestnet: false,
-    sortIndex: 750,
+    sortIndex: 741,
     name: "WEMIX3.0 Mainnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -121958,7 +121990,7 @@ export const evmNetworks = [
   {
     id: "1875",
     isTestnet: false,
-    sortIndex: 751,
+    sortIndex: 742,
     name: "Whitechain",
     themeColor: "#0066fe",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/whitechain.webp",
@@ -121988,7 +122020,7 @@ export const evmNetworks = [
   {
     id: "139",
     isTestnet: false,
-    sortIndex: 752,
+    sortIndex: 743,
     name: "WoopChain Mainnet",
     themeColor: "#9319ab",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/woopchain.webp",
@@ -122017,7 +122049,7 @@ export const evmNetworks = [
   {
     id: "103",
     isTestnet: false,
-    sortIndex: 754,
+    sortIndex: 745,
     name: "Worldland Mainnet",
     themeColor: "#e2312b",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/worldland.webp",
@@ -122046,7 +122078,7 @@ export const evmNetworks = [
   {
     id: "196",
     isTestnet: false,
-    sortIndex: 756,
+    sortIndex: 747,
     name: "X Layer Mainnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -122079,7 +122111,7 @@ export const evmNetworks = [
   {
     id: "8888",
     isTestnet: false,
-    sortIndex: 759,
+    sortIndex: 750,
     name: "XANAChain",
     themeColor: "#fe27ff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/xeta.webp",
@@ -122109,7 +122141,7 @@ export const evmNetworks = [
   {
     id: "9322252",
     isTestnet: false,
-    sortIndex: 760,
+    sortIndex: 751,
     name: "XCAP",
     themeColor: "#7c8393",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/xcap.webp",
@@ -122138,7 +122170,7 @@ export const evmNetworks = [
   {
     id: "50",
     isTestnet: false,
-    sortIndex: 761,
+    sortIndex: 752,
     name: "XDC Network",
     themeColor: "#b7b7b5",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/xdc.webp",
@@ -122177,7 +122209,7 @@ export const evmNetworks = [
   {
     id: "1313500",
     isTestnet: false,
-    sortIndex: 762,
+    sortIndex: 753,
     name: "Xerom",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -122206,7 +122238,7 @@ export const evmNetworks = [
   {
     id: "2415",
     isTestnet: false,
-    sortIndex: 764,
+    sortIndex: 755,
     name: "XODEX",
     themeColor: "#01eba9",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/xodex.webp",
@@ -122239,7 +122271,7 @@ export const evmNetworks = [
   {
     id: "37",
     isTestnet: false,
-    sortIndex: 765,
+    sortIndex: 756,
     name: "Xpla Mainnet",
     themeColor: "#fdffff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/xpla.webp",
@@ -122269,7 +122301,7 @@ export const evmNetworks = [
   {
     id: "927",
     isTestnet: false,
-    sortIndex: 767,
+    sortIndex: 758,
     name: "Yidark Chain Mainnet",
     themeColor: "#42ec8e",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/ydk.webp",
@@ -122298,7 +122330,7 @@ export const evmNetworks = [
   {
     id: "50005",
     isTestnet: false,
-    sortIndex: 768,
+    sortIndex: 759,
     name: "Yooldo Verse Mainnet",
     themeColor: "#838b9d",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/yooldo_verse.webp",
@@ -122327,7 +122359,7 @@ export const evmNetworks = [
   {
     id: "3999",
     isTestnet: false,
-    sortIndex: 769,
+    sortIndex: 760,
     name: "YuanChain Mainnet",
     themeColor: "#579df2",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/ycc.webp",
@@ -122357,7 +122389,7 @@ export const evmNetworks = [
   {
     id: "83872",
     isTestnet: false,
-    sortIndex: 770,
+    sortIndex: 761,
     name: "ZEDXION",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -122386,7 +122418,7 @@ export const evmNetworks = [
   {
     id: "79",
     isTestnet: false,
-    sortIndex: 774,
+    sortIndex: 765,
     name: "Zenith Mainnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -122434,7 +122466,7 @@ export const evmNetworks = [
   {
     id: "7000",
     isTestnet: false,
-    sortIndex: 775,
+    sortIndex: 766,
     name: "ZetaChain Mainnet",
     themeColor: "#005740",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/zetachain.webp",
@@ -122546,7 +122578,7 @@ export const evmNetworks = [
   {
     id: "32769",
     isTestnet: false,
-    sortIndex: 776,
+    sortIndex: 767,
     name: "Zilliqa EVM",
     themeColor: "#ffffff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/zilliqa.webp",
@@ -122576,7 +122608,7 @@ export const evmNetworks = [
   {
     id: "381",
     isTestnet: false,
-    sortIndex: 777,
+    sortIndex: 768,
     name: "ZKAmoeba Mainnet",
     themeColor: "#ffffff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/zkamoeba-micro.webp",
@@ -122605,7 +122637,7 @@ export const evmNetworks = [
   {
     id: "42766",
     isTestnet: false,
-    sortIndex: 778,
+    sortIndex: 769,
     name: "ZKFair Mainnet",
     themeColor: "#ffffff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/zkfair.webp",
@@ -122634,7 +122666,7 @@ export const evmNetworks = [
   {
     id: "810180",
     isTestnet: false,
-    sortIndex: 779,
+    sortIndex: 770,
     name: "zkLink Nova Mainnet",
     themeColor: "#01d699",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/zklink-nova.webp",
@@ -122663,7 +122695,7 @@ export const evmNetworks = [
   {
     id: "305",
     isTestnet: false,
-    sortIndex: 780,
+    sortIndex: 771,
     name: "ZKSats Mainnet",
     themeColor: "#7c55f1",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/zksats.webp",
@@ -122692,7 +122724,7 @@ export const evmNetworks = [
   {
     id: "324",
     isTestnet: false,
-    sortIndex: 781,
+    sortIndex: 772,
     name: "zkSync Mainnet",
     themeColor: "#ffffff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/zksync-era.svg",
@@ -123532,7 +123564,7 @@ export const evmNetworks = [
   {
     id: "7777777",
     isTestnet: false,
-    sortIndex: 782,
+    sortIndex: 773,
     name: "Zora",
     themeColor: "#ceb3ea",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/zora.webp",
@@ -123593,7 +123625,7 @@ export const evmNetworks = [
   {
     id: "9998",
     isTestnet: false,
-    sortIndex: 783,
+    sortIndex: 774,
     name: "Ztc Mainnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -123622,7 +123654,7 @@ export const evmNetworks = [
   {
     id: "55",
     isTestnet: false,
-    sortIndex: 784,
+    sortIndex: 775,
     name: "Zyx Mainnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -123667,7 +123699,7 @@ export const evmNetworks = [
   {
     id: "77787778",
     isTestnet: true,
-    sortIndex: 787,
+    sortIndex: 778,
     name: "0xHash Testnet",
     themeColor: "#ffffff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/ethereum.webp",
@@ -123696,7 +123728,7 @@ export const evmNetworks = [
   {
     id: "997",
     isTestnet: true,
-    sortIndex: 788,
+    sortIndex: 779,
     name: "5ireChain Thunder",
     themeColor: "#010b3a",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/5ireChain.svg",
@@ -123725,7 +123757,7 @@ export const evmNetworks = [
   {
     id: "597",
     isTestnet: true,
-    sortIndex: 789,
+    sortIndex: 780,
     name: "Acala Network Testnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -123754,7 +123786,7 @@ export const evmNetworks = [
   {
     id: "7575",
     isTestnet: true,
-    sortIndex: 791,
+    sortIndex: 782,
     name: "ADIL Testnet",
     themeColor: "#ffcc00",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/adil.webp",
@@ -123783,7 +123815,7 @@ export const evmNetworks = [
   {
     id: "1320",
     isTestnet: true,
-    sortIndex: 793,
+    sortIndex: 784,
     name: "AIA Testnet",
     themeColor: "#2261e6",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/aia.webp",
@@ -123812,7 +123844,7 @@ export const evmNetworks = [
   {
     id: "4102",
     isTestnet: true,
-    sortIndex: 795,
+    sortIndex: 786,
     name: "AIOZ Network Testnet",
     themeColor: "#27201e",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/aioz.webp",
@@ -123842,7 +123874,7 @@ export const evmNetworks = [
   {
     id: "22040",
     isTestnet: true,
-    sortIndex: 796,
+    sortIndex: 787,
     name: "AirDAO Testnet",
     themeColor: "#ffffff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/airdao.webp",
@@ -123871,7 +123903,7 @@ export const evmNetworks = [
   {
     id: "21133",
     isTestnet: true,
-    sortIndex: 800,
+    sortIndex: 790,
     name: "All About Healthy",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -123900,7 +123932,7 @@ export const evmNetworks = [
   {
     id: "420692",
     isTestnet: true,
-    sortIndex: 801,
+    sortIndex: 791,
     name: "Alterium L2 Testnet",
     themeColor: "#08e0e2",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/alterium.webp",
@@ -123929,7 +123961,7 @@ export const evmNetworks = [
   {
     id: "25839",
     isTestnet: true,
-    sortIndex: 803,
+    sortIndex: 793,
     name: "AlveyChain Testnet",
     themeColor: "#f7fd13",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/alveychain.webp",
@@ -123958,7 +123990,7 @@ export const evmNetworks = [
   {
     id: "135",
     isTestnet: true,
-    sortIndex: 804,
+    sortIndex: 794,
     name: "Alyx Chain Testnet",
     themeColor: "#70abf7",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/alyx.webp",
@@ -123987,7 +124019,7 @@ export const evmNetworks = [
   {
     id: "80002",
     isTestnet: true,
-    sortIndex: 805,
+    sortIndex: 795,
     name: "Amoy",
     themeColor: "#8347e6",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/polygon.webp",
@@ -124019,7 +124051,7 @@ export const evmNetworks = [
   {
     id: "78430",
     isTestnet: true,
-    sortIndex: 806,
+    sortIndex: 796,
     name: "Amplify Subnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -124048,7 +124080,7 @@ export const evmNetworks = [
   {
     id: "1138",
     isTestnet: true,
-    sortIndex: 808,
+    sortIndex: 798,
     name: "AmStar Testnet",
     themeColor: "#23bfca",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/amstar.webp",
@@ -124077,7 +124109,7 @@ export const evmNetworks = [
   {
     id: "28122024",
     isTestnet: true,
-    sortIndex: 809,
+    sortIndex: 799,
     name: "Ancient8 Testnet",
     themeColor: "#aee862",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/ancient8.webp",
@@ -124106,7 +124138,7 @@ export const evmNetworks = [
   {
     id: "2202",
     isTestnet: true,
-    sortIndex: 810,
+    sortIndex: 800,
     name: "Antofy Mainnet",
     themeColor: "#875795",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/antofy.webp",
@@ -124135,7 +124167,7 @@ export const evmNetworks = [
   {
     id: "23006",
     isTestnet: true,
-    sortIndex: 811,
+    sortIndex: 801,
     name: "Antofy Testnet",
     themeColor: "#875795",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/antofy.webp",
@@ -124164,7 +124196,7 @@ export const evmNetworks = [
   {
     id: "3993",
     isTestnet: true,
-    sortIndex: 813,
+    sortIndex: 803,
     name: "APEX Testnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -124193,7 +124225,7 @@ export const evmNetworks = [
   {
     id: "61717561",
     isTestnet: true,
-    sortIndex: 814,
+    sortIndex: 804,
     name: "Aquachain",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -124226,7 +124258,7 @@ export const evmNetworks = [
   {
     id: "1244",
     isTestnet: true,
-    sortIndex: 816,
+    sortIndex: 806,
     name: "ARC Testnet",
     themeColor: "#fde3a0",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/arc.webp",
@@ -124255,7 +124287,7 @@ export const evmNetworks = [
   {
     id: "5615",
     isTestnet: true,
-    sortIndex: 818,
+    sortIndex: 808,
     name: "Arcturus Testneet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -124284,7 +124316,7 @@ export const evmNetworks = [
   {
     id: "462",
     isTestnet: true,
-    sortIndex: 820,
+    sortIndex: 810,
     name: "Areon Network Testnet",
     themeColor: "#ffffff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/areon.webp",
@@ -124325,7 +124357,7 @@ export const evmNetworks = [
   {
     id: "161",
     isTestnet: true,
-    sortIndex: 821,
+    sortIndex: 811,
     name: "Armonia Eva Chain Testnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -124354,7 +124386,7 @@ export const evmNetworks = [
   {
     id: "10243",
     isTestnet: true,
-    sortIndex: 822,
+    sortIndex: 812,
     name: "Arthera Testnet",
     themeColor: "#5171e1",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/arthera.webp",
@@ -124383,7 +124415,7 @@ export const evmNetworks = [
   {
     id: "246785",
     isTestnet: true,
-    sortIndex: 823,
+    sortIndex: 813,
     name: "ARTIS Testnet tau1",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -124412,7 +124444,7 @@ export const evmNetworks = [
   {
     id: "912559",
     isTestnet: true,
-    sortIndex: 825,
+    sortIndex: 815,
     name: "Astria EVM Dusknet",
     themeColor: "#ffffff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/astria.webp",
@@ -124441,7 +124473,7 @@ export const evmNetworks = [
   {
     id: "12020",
     isTestnet: true,
-    sortIndex: 826,
+    sortIndex: 816,
     name: "Aternos",
     themeColor: "#95e191",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/aternos.webp",
@@ -124470,7 +124502,7 @@ export const evmNetworks = [
   {
     id: "43110",
     isTestnet: true,
-    sortIndex: 827,
+    sortIndex: 817,
     name: "Athereum",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -124499,7 +124531,7 @@ export const evmNetworks = [
   {
     id: "2340",
     isTestnet: true,
-    sortIndex: 828,
+    sortIndex: 818,
     name: "Atleta Testnet",
     themeColor: "#ffffff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/atleta.webp",
@@ -124529,7 +124561,7 @@ export const evmNetworks = [
   {
     id: "167",
     isTestnet: true,
-    sortIndex: 829,
+    sortIndex: 819,
     name: "Atoshi Testnet",
     themeColor: "#1b3160",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/atoshi.webp",
@@ -124558,7 +124590,7 @@ export const evmNetworks = [
   {
     id: "1313161555",
     isTestnet: true,
-    sortIndex: 830,
+    sortIndex: 820,
     name: "Aurora Testnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -124590,7 +124622,7 @@ export const evmNetworks = [
   {
     id: "205205",
     isTestnet: true,
-    sortIndex: 831,
+    sortIndex: 821,
     name: "Auroria Testnet",
     themeColor: "#ffffff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/auroria.webp",
@@ -124619,7 +124651,7 @@ export const evmNetworks = [
   {
     id: "65010002",
     isTestnet: true,
-    sortIndex: 833,
+    sortIndex: 823,
     name: "Autonity Bakerloo (Sumida) Testnet",
     themeColor: "#ffffff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/autonity.webp",
@@ -124648,7 +124680,7 @@ export const evmNetworks = [
   {
     id: "65100002",
     isTestnet: true,
-    sortIndex: 834,
+    sortIndex: 824,
     name: "Autonity Piccadilly (Sumida) Testnet",
     themeColor: "#ffffff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/autonity.webp",
@@ -124677,7 +124709,7 @@ export const evmNetworks = [
   {
     id: "43113",
     isTestnet: true,
-    sortIndex: 836,
+    sortIndex: 826,
     name: "Avalanche Fuji Testnet",
     themeColor: "#e84143",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/avax.webp",
@@ -124709,7 +124741,7 @@ export const evmNetworks = [
   {
     id: "333331",
     isTestnet: true,
-    sortIndex: 838,
+    sortIndex: 828,
     name: "Aves Testnet",
     themeColor: "#ffffff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/aves.webp",
@@ -124738,7 +124770,7 @@ export const evmNetworks = [
   {
     id: "5106",
     isTestnet: true,
-    sortIndex: 839,
+    sortIndex: 829,
     name: "Azra Testnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -124767,7 +124799,7 @@ export const evmNetworks = [
   {
     id: "1123",
     isTestnet: true,
-    sortIndex: 840,
+    sortIndex: 830,
     name: "B2 Habitat Testnet",
     themeColor: "#ffb752",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/bsquare.webp",
@@ -124799,7 +124831,7 @@ export const evmNetworks = [
   {
     id: "1113",
     isTestnet: true,
-    sortIndex: 841,
+    sortIndex: 831,
     name: "B2 Hub Habitat Testnet",
     themeColor: "#ffb752",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/bsquare.webp",
@@ -124828,7 +124860,7 @@ export const evmNetworks = [
   {
     id: "84531",
     isTestnet: true,
-    sortIndex: 843,
+    sortIndex: 833,
     name: "Base Goerli Testnet",
     themeColor: "#0051fe",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/baseTestnet.webp",
@@ -124863,7 +124895,7 @@ export const evmNetworks = [
   {
     id: "84532",
     isTestnet: true,
-    sortIndex: 844,
+    sortIndex: 834,
     name: "Base Sepolia Testnet",
     themeColor: "#0051fe",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/baseTestnet.webp",
@@ -124895,7 +124927,7 @@ export const evmNetworks = [
   {
     id: "1515",
     isTestnet: true,
-    sortIndex: 846,
+    sortIndex: 836,
     name: "Beagle Messaging Chain",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -124924,7 +124956,7 @@ export const evmNetworks = [
   {
     id: "4337",
     isTestnet: true,
-    sortIndex: 847,
+    sortIndex: 837,
     name: "Beam",
     themeColor: "#bbfeca",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/beam.webp",
@@ -125020,7 +125052,7 @@ export const evmNetworks = [
   {
     id: "13337",
     isTestnet: true,
-    sortIndex: 848,
+    sortIndex: 838,
     name: "Beam Testnet",
     themeColor: "#bbfeca",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/beam.webp",
@@ -125052,7 +125084,7 @@ export const evmNetworks = [
   {
     id: "751230",
     isTestnet: true,
-    sortIndex: 849,
+    sortIndex: 839,
     name: "Bear Network Chain Testnet",
     themeColor: "#ffc437",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/brnkc.webp",
@@ -125081,7 +125113,7 @@ export const evmNetworks = [
   {
     id: "80085",
     isTestnet: true,
-    sortIndex: 850,
+    sortIndex: 840,
     name: "Berachain Artio",
     themeColor: "#fc6f1a",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/berachain.webp",
@@ -125113,7 +125145,7 @@ export const evmNetworks = [
   {
     id: "2022",
     isTestnet: true,
-    sortIndex: 851,
+    sortIndex: 842,
     name: "Beresheet BereEVM Testnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -125142,7 +125174,7 @@ export const evmNetworks = [
   {
     id: "11503",
     isTestnet: true,
-    sortIndex: 853,
+    sortIndex: 844,
     name: "BEVM Testnet",
     themeColor: "#fef6dd",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/bevm.webp",
@@ -125171,7 +125203,7 @@ export const evmNetworks = [
   {
     id: "49088",
     isTestnet: true,
-    sortIndex: 855,
+    sortIndex: 846,
     name: "Bifrost Testnet",
     themeColor: "#ff484c",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/bifrost.webp",
@@ -125203,7 +125235,7 @@ export const evmNetworks = [
   {
     id: "1908",
     isTestnet: true,
-    sortIndex: 856,
+    sortIndex: 847,
     name: "Bitcichain Testnet",
     themeColor: "#ea5615",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/bitci.svg",
@@ -125232,7 +125264,7 @@ export const evmNetworks = [
   {
     id: "355113",
     isTestnet: true,
-    sortIndex: 857,
+    sortIndex: 848,
     name: "Bitfinity Network Testnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -125261,7 +125293,7 @@ export const evmNetworks = [
   {
     id: "25925",
     isTestnet: true,
-    sortIndex: 860,
+    sortIndex: 851,
     name: "Bitkub Chain Testnet",
     themeColor: "#01d866",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/bkc.webp",
@@ -125290,7 +125322,7 @@ export const evmNetworks = [
   {
     id: "200810",
     isTestnet: true,
-    sortIndex: 861,
+    sortIndex: 852,
     name: "Bitlayer Testnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -125325,7 +125357,7 @@ export const evmNetworks = [
   {
     id: "7771",
     isTestnet: true,
-    sortIndex: 862,
+    sortIndex: 853,
     name: "Bitrock Testnet",
     themeColor: "#a0a1a3",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/bitrock.svg",
@@ -125354,7 +125386,7 @@ export const evmNetworks = [
   {
     id: "808080",
     isTestnet: true,
-    sortIndex: 864,
+    sortIndex: 855,
     name: "BIZ Smart Chain Testnet",
     themeColor: "#4b4f6e",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/biz.webp",
@@ -125383,7 +125415,7 @@ export const evmNetworks = [
   {
     id: "4777",
     isTestnet: true,
-    sortIndex: 865,
+    sortIndex: 856,
     name: "BlackFort Exchange Network Testnet",
     themeColor: "#14b9f8",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/bxn.webp",
@@ -125412,7 +125444,7 @@ export const evmNetworks = [
   {
     id: "168587773",
     isTestnet: true,
-    sortIndex: 866,
+    sortIndex: 857,
     name: "Blast Sepolia Testnet",
     themeColor: "#fcfe05",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/blast.webp",
@@ -125444,7 +125476,7 @@ export const evmNetworks = [
   {
     id: "12321",
     isTestnet: true,
-    sortIndex: 867,
+    sortIndex: 858,
     name: "BLG Testnet",
     themeColor: "#26a9e0",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/blg.svg",
@@ -125473,7 +125505,7 @@ export const evmNetworks = [
   {
     id: "1343",
     isTestnet: true,
-    sortIndex: 868,
+    sortIndex: 859,
     name: "Blitz Subnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -125502,7 +125534,7 @@ export const evmNetworks = [
   {
     id: "8272",
     isTestnet: true,
-    sortIndex: 870,
+    sortIndex: 861,
     name: "Blockton Blockchain",
     themeColor: "#fce109",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/bton.webp",
@@ -125532,7 +125564,7 @@ export const evmNetworks = [
   {
     id: "323213",
     isTestnet: true,
-    sortIndex: 871,
+    sortIndex: 862,
     name: "Bloom Genesis Testnet",
     themeColor: "#5dbdff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/bloom.webp",
@@ -125561,7 +125593,7 @@ export const evmNetworks = [
   {
     id: "8995",
     isTestnet: true,
-    sortIndex: 872,
+    sortIndex: 863,
     name: "bloxberg",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -125590,7 +125622,7 @@ export const evmNetworks = [
   {
     id: "1107",
     isTestnet: true,
-    sortIndex: 873,
+    sortIndex: 864,
     name: "BLXq Testnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -125619,7 +125651,7 @@ export const evmNetworks = [
   {
     id: "97",
     isTestnet: true,
-    sortIndex: 875,
+    sortIndex: 866,
     name: "BNB Smart Chain Testnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -125666,7 +125698,7 @@ export const evmNetworks = [
   {
     id: "9728",
     isTestnet: true,
-    sortIndex: 876,
+    sortIndex: 867,
     name: "Boba BNB Testnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -125701,7 +125733,7 @@ export const evmNetworks = [
   {
     id: "28882",
     isTestnet: true,
-    sortIndex: 877,
+    sortIndex: 868,
     name: "Boba Sepolia",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -125736,7 +125768,7 @@ export const evmNetworks = [
   {
     id: "3637",
     isTestnet: true,
-    sortIndex: 878,
+    sortIndex: 869,
     name: "Botanix Mainnet",
     themeColor: "#ffffff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/botanix.webp",
@@ -125765,7 +125797,7 @@ export const evmNetworks = [
   {
     id: "3636",
     isTestnet: true,
-    sortIndex: 879,
+    sortIndex: 870,
     name: "Botanix Testnet",
     themeColor: "#ffffff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/botanix.webp",
@@ -125794,7 +125826,7 @@ export const evmNetworks = [
   {
     id: "6000",
     isTestnet: true,
-    sortIndex: 880,
+    sortIndex: 871,
     name: "BounceBit Testnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -125823,7 +125855,7 @@ export const evmNetworks = [
   {
     id: "12123",
     isTestnet: true,
-    sortIndex: 881,
+    sortIndex: 872,
     name: "BRC Chain Mainnet",
     themeColor: "#5773f9",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/brcchain.webp",
@@ -125852,7 +125884,7 @@ export const evmNetworks = [
   {
     id: "78431",
     isTestnet: true,
-    sortIndex: 883,
+    sortIndex: 874,
     name: "Bulletin Subnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -125881,7 +125913,7 @@ export const evmNetworks = [
   {
     id: "21004",
     isTestnet: true,
-    sortIndex: 884,
+    sortIndex: 875,
     name: "C4EI",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -125910,7 +125942,7 @@ export const evmNetworks = [
   {
     id: "72778",
     isTestnet: true,
-    sortIndex: 885,
+    sortIndex: 876,
     name: "CAGA crypto Ankara testnet",
     themeColor: "#ffffff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/ankaracaga.webp",
@@ -125939,7 +125971,7 @@ export const evmNetworks = [
   {
     id: "20729",
     isTestnet: true,
-    sortIndex: 886,
+    sortIndex: 877,
     name: "Callisto Testnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -125968,7 +126000,7 @@ export const evmNetworks = [
   {
     id: "95",
     isTestnet: true,
-    sortIndex: 887,
+    sortIndex: 878,
     name: "CamDL Mainnet",
     themeColor: "#00937a",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/camdl.webp",
@@ -125997,7 +126029,7 @@ export const evmNetworks = [
   {
     id: "395",
     isTestnet: true,
-    sortIndex: 888,
+    sortIndex: 879,
     name: "CamDL Testnet",
     themeColor: "#00937a",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/camdl.webp",
@@ -126026,7 +126058,7 @@ export const evmNetworks = [
   {
     id: "7701",
     isTestnet: true,
-    sortIndex: 889,
+    sortIndex: 880,
     name: "Canto Tesnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -126055,7 +126087,7 @@ export const evmNetworks = [
   {
     id: "9792",
     isTestnet: true,
-    sortIndex: 890,
+    sortIndex: 881,
     name: "Carbon EVM Testnet",
     themeColor: "#4ebbbf",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/carbon.webp",
@@ -126084,7 +126116,7 @@ export const evmNetworks = [
   {
     id: "44787",
     isTestnet: true,
-    sortIndex: 892,
+    sortIndex: 883,
     name: "Celo Alfajores Testnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -126113,7 +126145,7 @@ export const evmNetworks = [
   {
     id: "62320",
     isTestnet: true,
-    sortIndex: 893,
+    sortIndex: 884,
     name: "Celo Baklava Testnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -126142,7 +126174,7 @@ export const evmNetworks = [
   {
     id: "3001",
     isTestnet: true,
-    sortIndex: 894,
+    sortIndex: 885,
     name: "CENNZnet Nikau",
     themeColor: "#ffffff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/cennz.svg",
@@ -126171,7 +126203,7 @@ export const evmNetworks = [
   {
     id: "30103",
     isTestnet: true,
-    sortIndex: 895,
+    sortIndex: 886,
     name: "Cerium Testnet",
     themeColor: "#4212ad",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/canxium.webp",
@@ -126200,7 +126232,7 @@ export const evmNetworks = [
   {
     id: "1351057110",
     isTestnet: true,
-    sortIndex: 897,
+    sortIndex: 888,
     name: "Chaos (SKALE Testnet)",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -126229,7 +126261,7 @@ export const evmNetworks = [
   {
     id: "5104",
     isTestnet: true,
-    sortIndex: 898,
+    sortIndex: 889,
     name: "Charmverse Testnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -126258,7 +126290,7 @@ export const evmNetworks = [
   {
     id: "1252",
     isTestnet: true,
-    sortIndex: 900,
+    sortIndex: 891,
     name: "CIC Chain Testnet",
     themeColor: "#3cbdc4",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/cicchain.webp",
@@ -126287,7 +126319,7 @@ export const evmNetworks = [
   {
     id: "31224",
     isTestnet: true,
-    sortIndex: 901,
+    sortIndex: 892,
     name: "CloudTx Testnet",
     themeColor: "#3f51ea",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/cloudtx.webp",
@@ -126316,7 +126348,7 @@ export const evmNetworks = [
   {
     id: "512512",
     isTestnet: true,
-    sortIndex: 902,
+    sortIndex: 893,
     name: "CMP-Testnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -126345,7 +126377,7 @@ export const evmNetworks = [
   {
     id: "53",
     isTestnet: true,
-    sortIndex: 903,
+    sortIndex: 894,
     name: "CoinEx Smart Chain Testnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -126374,7 +126406,7 @@ export const evmNetworks = [
   {
     id: "91715",
     isTestnet: true,
-    sortIndex: 905,
+    sortIndex: 896,
     name: "Combo Testnet",
     themeColor: "#b497ca",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/combo.webp",
@@ -126403,7 +126435,7 @@ export const evmNetworks = [
   {
     id: "188881",
     isTestnet: true,
-    sortIndex: 906,
+    sortIndex: 897,
     name: "Condor Test Network",
     themeColor: "#612687",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/condor.webp",
@@ -126430,9 +126462,38 @@ export const evmNetworks = [
     isDefault: false,
   },
   {
+    id: "69420",
+    isTestnet: true,
+    sortIndex: 898,
+    name: "Condrieu",
+    themeColor: "#505050",
+    logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
+    nativeToken: null,
+    tokens: [],
+    explorerUrl: "https://explorer.condrieu.ethdevops.io",
+    rpcs: [
+      {
+        url: "https://rpc.condrieu.ethdevops.io:8545",
+      },
+    ],
+    substrateChain: null,
+    balancesConfig: [
+      {
+        moduleType: "evm-native",
+        moduleConfig: {
+          symbol: "CTE",
+          decimals: 18,
+          logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/unknown.svg",
+        },
+      },
+    ],
+    balancesMetadata: [],
+    isDefault: false,
+  },
+  {
     id: "78432",
     isTestnet: true,
-    sortIndex: 908,
+    sortIndex: 899,
     name: "Conduit Subnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -126461,7 +126522,7 @@ export const evmNetworks = [
   {
     id: "71",
     isTestnet: true,
-    sortIndex: 910,
+    sortIndex: 901,
     name: "Conflux eSpace (Testnet)",
     themeColor: "#ffffff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/conflux.webp",
@@ -126490,7 +126551,7 @@ export const evmNetworks = [
   {
     id: "38401",
     isTestnet: true,
-    sortIndex: 911,
+    sortIndex: 902,
     name: "ConnectorManager Robin",
     themeColor: "#fbca12",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/rangers.webp",
@@ -126519,7 +126580,7 @@ export const evmNetworks = [
   {
     id: "371",
     isTestnet: true,
-    sortIndex: 912,
+    sortIndex: 903,
     name: "Consta Testnet",
     themeColor: "#ffffff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/constachain.webp",
@@ -126548,7 +126609,7 @@ export const evmNetworks = [
   {
     id: "5103",
     isTestnet: true,
-    sortIndex: 914,
+    sortIndex: 905,
     name: "Coordinape Testnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -126577,7 +126638,7 @@ export const evmNetworks = [
   {
     id: "1115",
     isTestnet: true,
-    sortIndex: 915,
+    sortIndex: 906,
     name: "Core Blockchain Testnet",
     themeColor: "#ffd402",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/core.webp",
@@ -126606,7 +126667,7 @@ export const evmNetworks = [
   {
     id: "102031",
     isTestnet: true,
-    sortIndex: 917,
+    sortIndex: 910,
     name: "Creditcoin Testnet",
     themeColor: "#ffffff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/creditcoin.webp",
@@ -126635,7 +126696,7 @@ export const evmNetworks = [
   {
     id: "338",
     isTestnet: true,
-    sortIndex: 918,
+    sortIndex: 911,
     name: "Cronos Testnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -126667,7 +126728,7 @@ export const evmNetworks = [
   {
     id: "282",
     isTestnet: true,
-    sortIndex: 919,
+    sortIndex: 912,
     name: "Cronos zkEVM Testnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -126696,7 +126757,7 @@ export const evmNetworks = [
   {
     id: "3737",
     isTestnet: true,
-    sortIndex: 920,
+    sortIndex: 913,
     name: "Crossbell",
     themeColor: "#e7b75b",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/crossbell.svg",
@@ -126725,7 +126786,7 @@ export const evmNetworks = [
   {
     id: "4157",
     isTestnet: true,
-    sortIndex: 921,
+    sortIndex: 914,
     name: "CrossFi Testnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -126754,7 +126815,7 @@ export const evmNetworks = [
   {
     id: "1455",
     isTestnet: true,
-    sortIndex: 922,
+    sortIndex: 915,
     name: "Ctex Scan Blockchain",
     themeColor: "#ffde18",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/ctex.webp",
@@ -126783,7 +126844,7 @@ export const evmNetworks = [
   {
     id: "1819",
     isTestnet: true,
-    sortIndex: 923,
+    sortIndex: 916,
     name: "Cube Chain Testnet",
     themeColor: "#428f8e",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/cube.webp",
@@ -126821,7 +126882,7 @@ export const evmNetworks = [
   {
     id: "6666",
     isTestnet: true,
-    sortIndex: 924,
+    sortIndex: 918,
     name: "Cybria Testnet",
     themeColor: "#ffffff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/cybria.svg",
@@ -126850,7 +126911,7 @@ export const evmNetworks = [
   {
     id: "43",
     isTestnet: true,
-    sortIndex: 926,
+    sortIndex: 920,
     name: "Darwinia Pangolin Testnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -126879,7 +126940,7 @@ export const evmNetworks = [
   {
     id: "45",
     isTestnet: true,
-    sortIndex: 927,
+    sortIndex: 921,
     name: "Darwinia Pangoro Testnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -126908,7 +126969,7 @@ export const evmNetworks = [
   {
     id: "236",
     isTestnet: true,
-    sortIndex: 928,
+    sortIndex: 922,
     name: "Deamchain Testnet",
     themeColor: "#6bbe66",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/deam.svg",
@@ -126937,7 +126998,7 @@ export const evmNetworks = [
   {
     id: "20240324",
     isTestnet: true,
-    sortIndex: 929,
+    sortIndex: 923,
     name: "DeBank Sepolia Testnet",
     themeColor: "#fe8260",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/debank.webp",
@@ -126966,7 +127027,7 @@ export const evmNetworks = [
   {
     id: "202020",
     isTestnet: true,
-    sortIndex: 932,
+    sortIndex: 926,
     name: "Decimal Smart Chain Testnet",
     themeColor: "#06d99b",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/dsc.webp",
@@ -126995,7 +127056,7 @@ export const evmNetworks = [
   {
     id: "45510",
     isTestnet: true,
-    sortIndex: 933,
+    sortIndex: 927,
     name: "Deelance Mainnet",
     themeColor: "#06a552",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/deelance.webp",
@@ -127024,7 +127085,7 @@ export const evmNetworks = [
   {
     id: "222666",
     isTestnet: true,
-    sortIndex: 934,
+    sortIndex: 928,
     name: "DeepL Testnet",
     themeColor: "#4aadc0",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/deepl.webp",
@@ -127053,7 +127114,7 @@ export const evmNetworks = [
   {
     id: "1133",
     isTestnet: true,
-    sortIndex: 936,
+    sortIndex: 930,
     name: "DeFiMetaChain Changi Testnet",
     themeColor: "#ff00af",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/defichain-network.svg",
@@ -127086,7 +127147,7 @@ export const evmNetworks = [
   {
     id: "9393",
     isTestnet: true,
-    sortIndex: 938,
+    sortIndex: 932,
     name: "Dela Sepolia Testnet",
     themeColor: "#ffffff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/delaTestnet.webp",
@@ -127115,7 +127176,7 @@ export const evmNetworks = [
   {
     id: "432201",
     isTestnet: true,
-    sortIndex: 939,
+    sortIndex: 933,
     name: "Dexalot Subnet Testnet",
     themeColor: "#e71772",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/dexalot.webp",
@@ -127144,7 +127205,7 @@ export const evmNetworks = [
   {
     id: "335",
     isTestnet: true,
-    sortIndex: 941,
+    sortIndex: 935,
     name: "DFK Chain Test",
     themeColor: "#fdc524",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/dfk.webp",
@@ -127174,7 +127235,7 @@ export const evmNetworks = [
   {
     id: "13",
     isTestnet: true,
-    sortIndex: 942,
+    sortIndex: 936,
     name: "Diode Testnet Staging",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -127203,7 +127264,7 @@ export const evmNetworks = [
   {
     id: "568",
     isTestnet: true,
-    sortIndex: 945,
+    sortIndex: 939,
     name: "Dogechain Testnet",
     themeColor: "#786dbc",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/dogechain.webp",
@@ -127232,7 +127293,7 @@ export const evmNetworks = [
   {
     id: "56797",
     isTestnet: true,
-    sortIndex: 946,
+    sortIndex: 940,
     name: "DOID Testnet",
     themeColor: "#ffffff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/doid.svg",
@@ -127261,7 +127322,7 @@ export const evmNetworks = [
   {
     id: "513",
     isTestnet: true,
-    sortIndex: 947,
+    sortIndex: 941,
     name: "Double-A Chain Testnet",
     themeColor: "#fdcc04",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/aac.webp",
@@ -127290,7 +127351,7 @@ export const evmNetworks = [
   {
     id: "23452",
     isTestnet: true,
-    sortIndex: 949,
+    sortIndex: 943,
     name: "DreyerX Testnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -127319,7 +127380,7 @@ export const evmNetworks = [
   {
     id: "3270",
     isTestnet: true,
-    sortIndex: 950,
+    sortIndex: 944,
     name: "Dubxcoin testnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -127348,7 +127409,7 @@ export const evmNetworks = [
   {
     id: "3966",
     isTestnet: true,
-    sortIndex: 952,
+    sortIndex: 946,
     name: "DYNO Mainnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -127377,7 +127438,7 @@ export const evmNetworks = [
   {
     id: "17172",
     isTestnet: true,
-    sortIndex: 954,
+    sortIndex: 948,
     name: "Eclipse Subnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -127406,7 +127467,7 @@ export const evmNetworks = [
   {
     id: "555666",
     isTestnet: true,
-    sortIndex: 955,
+    sortIndex: 949,
     name: "Eclipse Testnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -127435,7 +127496,7 @@ export const evmNetworks = [
   {
     id: "2101",
     isTestnet: true,
-    sortIndex: 956,
+    sortIndex: 950,
     name: "Ecoball Testnet Espuma",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -127464,7 +127525,7 @@ export const evmNetworks = [
   {
     id: "63001",
     isTestnet: true,
-    sortIndex: 957,
+    sortIndex: 951,
     name: "eCredits Testnet",
     themeColor: "#ffffff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/ecredits.webp",
@@ -127493,7 +127554,7 @@ export const evmNetworks = [
   {
     id: "1995",
     isTestnet: true,
-    sortIndex: 958,
+    sortIndex: 952,
     name: "edeXa Testnet",
     themeColor: "#015397",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/edexa.webp",
@@ -127525,7 +127586,7 @@ export const evmNetworks = [
   {
     id: "202",
     isTestnet: true,
-    sortIndex: 959,
+    sortIndex: 953,
     name: "Edgeless Testnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -127554,7 +127615,7 @@ export const evmNetworks = [
   {
     id: "271271",
     isTestnet: true,
-    sortIndex: 960,
+    sortIndex: 954,
     name: "EgonCoin Testnet",
     themeColor: "#fb6a02",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/egonicon.webp",
@@ -127583,7 +127644,7 @@ export const evmNetworks = [
   {
     id: "21",
     isTestnet: true,
-    sortIndex: 961,
+    sortIndex: 955,
     name: "Elastos Smart Chain Testnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -127612,7 +127673,7 @@ export const evmNetworks = [
   {
     id: "1967",
     isTestnet: true,
-    sortIndex: 962,
+    sortIndex: 956,
     name: "Eleanor",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -127641,7 +127702,7 @@ export const evmNetworks = [
   {
     id: "990",
     isTestnet: true,
-    sortIndex: 964,
+    sortIndex: 958,
     name: "eLiberty Mainnet",
     themeColor: "#d7bf2e",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/eLiberty.webp",
@@ -127670,7 +127731,7 @@ export const evmNetworks = [
   {
     id: "99099",
     isTestnet: true,
-    sortIndex: 965,
+    sortIndex: 959,
     name: "eLiberty Testnet",
     themeColor: "#d7bf2e",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/eLiberty.webp",
@@ -127699,7 +127760,7 @@ export const evmNetworks = [
   {
     id: "2731",
     isTestnet: true,
-    sortIndex: 966,
+    sortIndex: 960,
     name: "Elizabeth Testnet",
     themeColor: "#edf7e6",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/timenet.webp",
@@ -127728,7 +127789,7 @@ export const evmNetworks = [
   {
     id: "1338",
     isTestnet: true,
-    sortIndex: 967,
+    sortIndex: 961,
     name: "Elysium Testnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -127757,7 +127818,7 @@ export const evmNetworks = [
   {
     id: "4544",
     isTestnet: true,
-    sortIndex: 968,
+    sortIndex: 962,
     name: "Emoney Network Testnet",
     themeColor: "#1a6af3",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/emoney.webp",
@@ -127786,7 +127847,7 @@ export const evmNetworks = [
   {
     id: "49797",
     isTestnet: true,
-    sortIndex: 971,
+    sortIndex: 965,
     name: "Energi Testnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -127815,7 +127876,7 @@ export const evmNetworks = [
   {
     id: "73799",
     isTestnet: true,
-    sortIndex: 972,
+    sortIndex: 966,
     name: "Energy Web Volta Testnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -127844,7 +127905,7 @@ export const evmNetworks = [
   {
     id: "131",
     isTestnet: true,
-    sortIndex: 973,
+    sortIndex: 967,
     name: "Engram Testnet",
     themeColor: "#ffffff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/engram.svg",
@@ -127876,7 +127937,7 @@ export const evmNetworks = [
   {
     id: "120",
     isTestnet: true,
-    sortIndex: 977,
+    sortIndex: 971,
     name: "ENULS Testnet",
     themeColor: "#01e385",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/enuls.svg",
@@ -127905,7 +127966,7 @@ export const evmNetworks = [
   {
     id: "15557",
     isTestnet: true,
-    sortIndex: 978,
+    sortIndex: 972,
     name: "EOS EVM Network Testnet",
     themeColor: "#ffffff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/eos.webp",
@@ -127934,7 +127995,7 @@ export const evmNetworks = [
   {
     id: "128123",
     isTestnet: true,
-    sortIndex: 979,
+    sortIndex: 973,
     name: "Etherlink Testnet",
     themeColor: "#b7ffdb",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/etherlink.webp",
@@ -127963,7 +128024,7 @@ export const evmNetworks = [
   {
     id: "111",
     isTestnet: true,
-    sortIndex: 980,
+    sortIndex: 974,
     name: "EtherLite Chain",
     themeColor: "#ffffff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/etherlite.webp",
@@ -127993,7 +128054,7 @@ export const evmNetworks = [
   {
     id: "61803",
     isTestnet: true,
-    sortIndex: 981,
+    sortIndex: 975,
     name: "Etica Mainnet",
     themeColor: "#31aaa8",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/etica.webp",
@@ -128025,7 +128086,7 @@ export const evmNetworks = [
   {
     id: "1201",
     isTestnet: true,
-    sortIndex: 983,
+    sortIndex: 977,
     name: "Evanesco Testnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -128054,7 +128115,7 @@ export const evmNetworks = [
   {
     id: "9000",
     isTestnet: true,
-    sortIndex: 984,
+    sortIndex: 978,
     name: "Evmos Testnet",
     themeColor: "#fbf2e5",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/evmos.webp",
@@ -128086,7 +128147,7 @@ export const evmNetworks = [
   {
     id: "31414",
     isTestnet: true,
-    sortIndex: 985,
+    sortIndex: 979,
     name: "Evoke Testnet",
     themeColor: "#ea3232",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/mthn.webp",
@@ -128115,7 +128176,7 @@ export const evmNetworks = [
   {
     id: "14324",
     isTestnet: true,
-    sortIndex: 986,
+    sortIndex: 980,
     name: "EVOLVE Testnet",
     themeColor: "#f1fefe",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/evolveIcon.webp",
@@ -128144,7 +128205,7 @@ export const evmNetworks = [
   {
     id: "90001",
     isTestnet: true,
-    sortIndex: 988,
+    sortIndex: 982,
     name: "F(x)Core Testnet Network",
     themeColor: "#1f7ae6",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/fxcore.webp",
@@ -128173,7 +128234,7 @@ export const evmNetworks = [
   {
     id: "4002",
     isTestnet: true,
-    sortIndex: 989,
+    sortIndex: 983,
     name: "Fantom Testnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -128208,7 +128269,7 @@ export const evmNetworks = [
   {
     id: "4090",
     isTestnet: true,
-    sortIndex: 990,
+    sortIndex: 984,
     name: "Fastex Chain (Bahamut) Oasis Testnet",
     themeColor: "#ff008c",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/bahamut.webp",
@@ -128237,7 +128298,7 @@ export const evmNetworks = [
   {
     id: "12306",
     isTestnet: true,
-    sortIndex: 991,
+    sortIndex: 985,
     name: "Fibonacci Mainnet",
     themeColor: "#ffffff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/fibonacci.webp",
@@ -128306,7 +128367,7 @@ export const evmNetworks = [
   {
     id: "314159",
     isTestnet: true,
-    sortIndex: 992,
+    sortIndex: 986,
     name: "Filecoin - Calibration testnet",
     themeColor: "#008ffe",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/filecoin.webp",
@@ -128347,7 +128408,7 @@ export const evmNetworks = [
   {
     id: "5675",
     isTestnet: true,
-    sortIndex: 993,
+    sortIndex: 987,
     name: "Filenova Testnet",
     themeColor: "#409ae9",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/filenova.webp",
@@ -128376,7 +128437,7 @@ export const evmNetworks = [
   {
     id: "2153",
     isTestnet: true,
-    sortIndex: 994,
+    sortIndex: 988,
     name: "Findora Testnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -128405,7 +128466,7 @@ export const evmNetworks = [
   {
     id: "3885",
     isTestnet: true,
-    sortIndex: 995,
+    sortIndex: 989,
     name: "Firechain zkEVM Ghostrider",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -128434,7 +128495,7 @@ export const evmNetworks = [
   {
     id: "114",
     isTestnet: true,
-    sortIndex: 996,
+    sortIndex: 990,
     name: "Flare Testnet Coston2",
     themeColor: "#ff9866",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/coston2.webp",
@@ -128481,7 +128542,7 @@ export const evmNetworks = [
   {
     id: "73",
     isTestnet: true,
-    sortIndex: 997,
+    sortIndex: 991,
     name: "FNCY",
     themeColor: "#52b7fb",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/fncy.webp",
@@ -128510,7 +128571,7 @@ export const evmNetworks = [
   {
     id: "923018",
     isTestnet: true,
-    sortIndex: 998,
+    sortIndex: 992,
     name: "FNCY Testnet",
     themeColor: "#52b7fb",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/fncy.webp",
@@ -128539,7 +128600,7 @@ export const evmNetworks = [
   {
     id: "77238",
     isTestnet: true,
-    sortIndex: 999,
+    sortIndex: 993,
     name: "Foundry Chain Testnet",
     themeColor: "#f3ffff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/fnc.webp",
@@ -128568,7 +128629,7 @@ export const evmNetworks = [
   {
     id: "68840142",
     isTestnet: true,
-    sortIndex: 1001,
+    sortIndex: 995,
     name: "Frame Testnet",
     themeColor: "#ffffff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/frameTestnet.webp",
@@ -128597,7 +128658,7 @@ export const evmNetworks = [
   {
     id: "2522",
     isTestnet: true,
-    sortIndex: 1002,
+    sortIndex: 996,
     name: "Fraxtal Testnet",
     themeColor: "#ffffff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/fraxtal.webp",
@@ -128626,7 +128687,7 @@ export const evmNetworks = [
   {
     id: "18000",
     isTestnet: true,
-    sortIndex: 1004,
+    sortIndex: 998,
     name: "Frontier of Dreams Testnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -128655,7 +128716,7 @@ export const evmNetworks = [
   {
     id: "123",
     isTestnet: true,
-    sortIndex: 1005,
+    sortIndex: 999,
     name: "Fuse Sparknet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -128684,7 +128745,7 @@ export const evmNetworks = [
   {
     id: "46688",
     isTestnet: true,
-    sortIndex: 1006,
+    sortIndex: 1000,
     name: "Fusion Testnet",
     themeColor: "#251d5b",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/fusion.svg",
@@ -128713,7 +128774,7 @@ export const evmNetworks = [
   {
     id: "17171",
     isTestnet: true,
-    sortIndex: 1007,
+    sortIndex: 1001,
     name: "G8Chain Mainnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -128742,7 +128803,7 @@ export const evmNetworks = [
   {
     id: "18181",
     isTestnet: true,
-    sortIndex: 1008,
+    sortIndex: 1002,
     name: "G8Chain Testnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -128771,7 +128832,7 @@ export const evmNetworks = [
   {
     id: "696969",
     isTestnet: true,
-    sortIndex: 1009,
+    sortIndex: 1003,
     name: "Galadriel Devnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -128800,7 +128861,7 @@ export const evmNetworks = [
   {
     id: "900",
     isTestnet: true,
-    sortIndex: 1010,
+    sortIndex: 1004,
     name: "Garizon Testnet Stage0",
     themeColor: "#b6ce4b",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/garizon.webp",
@@ -128829,7 +128890,7 @@ export const evmNetworks = [
   {
     id: "901",
     isTestnet: true,
-    sortIndex: 1011,
+    sortIndex: 1005,
     name: "Garizon Testnet Stage1",
     themeColor: "#b6ce4b",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/garizon.webp",
@@ -128858,7 +128919,7 @@ export const evmNetworks = [
   {
     id: "902",
     isTestnet: true,
-    sortIndex: 1012,
+    sortIndex: 1006,
     name: "Garizon Testnet Stage2",
     themeColor: "#b6ce4b",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/garizon.webp",
@@ -128887,7 +128948,7 @@ export const evmNetworks = [
   {
     id: "903",
     isTestnet: true,
-    sortIndex: 1013,
+    sortIndex: 1007,
     name: "Garizon Testnet Stage3",
     themeColor: "#b6ce4b",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/garizon.webp",
@@ -128916,7 +128977,7 @@ export const evmNetworks = [
   {
     id: "86",
     isTestnet: true,
-    sortIndex: 1014,
+    sortIndex: 1008,
     name: "GateChain Mainnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -128946,7 +129007,7 @@ export const evmNetworks = [
   {
     id: "356256156",
     isTestnet: true,
-    sortIndex: 1016,
+    sortIndex: 1010,
     name: "Gather Testnet Network",
     themeColor: "#394edd",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/gather.svg",
@@ -128975,7 +129036,7 @@ export const evmNetworks = [
   {
     id: "266256",
     isTestnet: true,
-    sortIndex: 1017,
+    sortIndex: 1011,
     name: "Gear Zero Network Testnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -129004,7 +129065,7 @@ export const evmNetworks = [
   {
     id: "26",
     isTestnet: true,
-    sortIndex: 1018,
+    sortIndex: 1012,
     name: "Genesis L1 testnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -129033,7 +129094,7 @@ export const evmNetworks = [
   {
     id: "42801",
     isTestnet: true,
-    sortIndex: 1019,
+    sortIndex: 1013,
     name: "Gesoten Verse Testnet",
     themeColor: "#90fffb",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/gesoten.webp",
@@ -129062,7 +129123,7 @@ export const evmNetworks = [
   {
     id: "1452",
     isTestnet: true,
-    sortIndex: 1020,
+    sortIndex: 1015,
     name: "GIL Testnet",
     themeColor: "#a72247",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/gauss.svg",
@@ -129091,7 +129152,7 @@ export const evmNetworks = [
   {
     id: "10200",
     isTestnet: true,
-    sortIndex: 1022,
+    sortIndex: 1017,
     name: "Gnosis Chiado Testnet",
     themeColor: "#04795b",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/gnosis.webp",
@@ -129129,7 +129190,7 @@ export const evmNetworks = [
   {
     id: "31337",
     isTestnet: true,
-    sortIndex: 1023,
+    sortIndex: 1018,
     name: "GoChain Testnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -129159,7 +129220,7 @@ export const evmNetworks = [
   {
     id: "71401",
     isTestnet: true,
-    sortIndex: 1024,
+    sortIndex: 1019,
     name: "Godwoken Testnet v1",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -129191,7 +129252,7 @@ export const evmNetworks = [
   {
     id: "5",
     isTestnet: true,
-    sortIndex: 1025,
+    sortIndex: 1020,
     name: "Goerli",
     themeColor: "#8a92b2",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/5.svg",
@@ -129221,7 +129282,7 @@ export const evmNetworks = [
   {
     id: "6789",
     isTestnet: true,
-    sortIndex: 1026,
+    sortIndex: 1021,
     name: "Gold Smart Chain Mainnet",
     themeColor: "#fbfabd",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/stand.webp",
@@ -129250,7 +129311,7 @@ export const evmNetworks = [
   {
     id: "79879",
     isTestnet: true,
-    sortIndex: 1027,
+    sortIndex: 1022,
     name: "Gold Smart Chain Testnet",
     themeColor: "#fbfabd",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/standTestnet.webp",
@@ -129279,7 +129340,7 @@ export const evmNetworks = [
   {
     id: "22324",
     isTestnet: true,
-    sortIndex: 1028,
+    sortIndex: 1023,
     name: "GoldXChain Testnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -129308,7 +129369,7 @@ export const evmNetworks = [
   {
     id: "10024",
     isTestnet: true,
-    sortIndex: 1029,
+    sortIndex: 1024,
     name: "Gon Chain",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -129349,7 +129410,7 @@ export const evmNetworks = [
   {
     id: "50021",
     isTestnet: true,
-    sortIndex: 1031,
+    sortIndex: 1026,
     name: "GTON Testnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -129378,7 +129439,7 @@ export const evmNetworks = [
   {
     id: "49321",
     isTestnet: true,
-    sortIndex: 1032,
+    sortIndex: 1027,
     name: "GUNZ Testnet",
     themeColor: "#d113b7",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/guntestnet.webp",
@@ -129407,7 +129468,7 @@ export const evmNetworks = [
   {
     id: "373737",
     isTestnet: true,
-    sortIndex: 1033,
+    sortIndex: 1028,
     name: "HAPchain Testnet",
     themeColor: "#3fa9f4",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/hap.webp",
@@ -129436,7 +129497,7 @@ export const evmNetworks = [
   {
     id: "54211",
     isTestnet: true,
-    sortIndex: 1034,
+    sortIndex: 1029,
     name: "Haqq Chain Testnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -129465,7 +129526,7 @@ export const evmNetworks = [
   {
     id: "197710212031",
     isTestnet: true,
-    sortIndex: 1035,
+    sortIndex: 1030,
     name: "Haradev Testnet",
     themeColor: "#ffffff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/ntity.svg",
@@ -129494,7 +129555,7 @@ export const evmNetworks = [
   {
     id: "1666700000",
     isTestnet: true,
-    sortIndex: 1036,
+    sortIndex: 1032,
     name: "Harmony Testnet Shard 0",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -129523,7 +129584,7 @@ export const evmNetworks = [
   {
     id: "1666700001",
     isTestnet: true,
-    sortIndex: 1037,
+    sortIndex: 1033,
     name: "Harmony Testnet Shard 1",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -129552,7 +129613,7 @@ export const evmNetworks = [
   {
     id: "810",
     isTestnet: true,
-    sortIndex: 1039,
+    sortIndex: 1035,
     name: "Haven1 Testnet",
     themeColor: "#104499",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/haven1.svg",
@@ -129581,7 +129642,7 @@ export const evmNetworks = [
   {
     id: "297",
     isTestnet: true,
-    sortIndex: 1042,
+    sortIndex: 1038,
     name: "Hedera Previewnet",
     themeColor: "#ffffff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/hedera.webp",
@@ -129610,7 +129671,7 @@ export const evmNetworks = [
   {
     id: "296",
     isTestnet: true,
-    sortIndex: 1043,
+    sortIndex: 1039,
     name: "Hedera Testnet",
     themeColor: "#ffffff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/hedera.webp",
@@ -129639,7 +129700,7 @@ export const evmNetworks = [
   {
     id: "666888",
     isTestnet: true,
-    sortIndex: 1044,
+    sortIndex: 1040,
     name: "Hela Official Runtime Testnet",
     themeColor: "#6f6e71",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/hela.webp",
@@ -129668,7 +129729,7 @@ export const evmNetworks = [
   {
     id: "743111",
     isTestnet: true,
-    sortIndex: 1045,
+    sortIndex: 1041,
     name: "Hemi Sepolia",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -129697,7 +129758,7 @@ export const evmNetworks = [
   {
     id: "269",
     isTestnet: true,
-    sortIndex: 1046,
+    sortIndex: 1042,
     name: "High Performance Blockchain",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -129727,7 +129788,7 @@ export const evmNetworks = [
   {
     id: "5729",
     isTestnet: true,
-    sortIndex: 1047,
+    sortIndex: 1043,
     name: "Hika Network Testnet",
     themeColor: "#fcfbfc",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/hik.webp",
@@ -129756,7 +129817,7 @@ export const evmNetworks = [
   {
     id: "20482050",
     isTestnet: true,
-    sortIndex: 1048,
+    sortIndex: 1044,
     name: "Hokum Testnet",
     themeColor: "#ffffff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/hokum.webp",
@@ -129785,7 +129846,7 @@ export const evmNetworks = [
   {
     id: "17000",
     isTestnet: true,
-    sortIndex: 1049,
+    sortIndex: 1045,
     name: "Holesky",
     themeColor: "#ffffff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/ethereum.webp",
@@ -129820,7 +129881,7 @@ export const evmNetworks = [
   {
     id: "170",
     isTestnet: true,
-    sortIndex: 1050,
+    sortIndex: 1046,
     name: "HOO Smart Chain Testnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -129849,7 +129910,7 @@ export const evmNetworks = [
   {
     id: "1663",
     isTestnet: true,
-    sortIndex: 1051,
+    sortIndex: 1047,
     name: "Horizen Gobi Testnet",
     themeColor: "#0f9ee4",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/eon.webp",
@@ -129881,7 +129942,7 @@ export const evmNetworks = [
   {
     id: "4444",
     isTestnet: true,
-    sortIndex: 1052,
+    sortIndex: 1048,
     name: "Htmlcoin Mainnet",
     themeColor: "#f7a72c",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/htmlcoin.webp",
@@ -129911,7 +129972,7 @@ export const evmNetworks = [
   {
     id: "1273227453",
     isTestnet: true,
-    sortIndex: 1053,
+    sortIndex: 1049,
     name: "HUMAN Protocol",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -129940,7 +130001,7 @@ export const evmNetworks = [
   {
     id: "14853",
     isTestnet: true,
-    sortIndex: 1054,
+    sortIndex: 1050,
     name: "Humanode Testnet 5 Israfel",
     themeColor: "#ffb687",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/humanode.webp",
@@ -129969,7 +130030,7 @@ export const evmNetworks = [
   {
     id: "4139",
     isTestnet: true,
-    sortIndex: 1055,
+    sortIndex: 1051,
     name: "Humans.ai Testnet",
     themeColor: "#ffffff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/humans-dark.webp",
@@ -129998,7 +130059,7 @@ export const evmNetworks = [
   {
     id: "1224",
     isTestnet: true,
-    sortIndex: 1059,
+    sortIndex: 1055,
     name: "Hybrid Testnet",
     themeColor: "#272224",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/hybridIcon.webp",
@@ -130027,7 +130088,7 @@ export const evmNetworks = [
   {
     id: "29112",
     isTestnet: true,
-    sortIndex: 1060,
+    sortIndex: 1056,
     name: "HYCHAIN Testnet",
     themeColor: "#ffa808",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/hychain.webp",
@@ -130056,7 +130117,7 @@ export const evmNetworks = [
   {
     id: "73114",
     isTestnet: true,
-    sortIndex: 1063,
+    sortIndex: 1060,
     name: "ICB Testnet",
     themeColor: "#bcbec0",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/icbnetwork.webp",
@@ -130088,7 +130149,7 @@ export const evmNetworks = [
   {
     id: "13371",
     isTestnet: true,
-    sortIndex: 1064,
+    sortIndex: 1061,
     name: "Immutable zkEVM",
     themeColor: "#ffffff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/immutable.webp",
@@ -130152,7 +130213,7 @@ export const evmNetworks = [
   {
     id: "15003",
     isTestnet: true,
-    sortIndex: 1065,
+    sortIndex: 1062,
     name: "Immutable zkEVM Devnet",
     themeColor: "#ffffff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/immutable.webp",
@@ -130181,7 +130242,7 @@ export const evmNetworks = [
   {
     id: "13473",
     isTestnet: true,
-    sortIndex: 1066,
+    sortIndex: 1063,
     name: "Immutable zkEVM Testnet",
     themeColor: "#ffffff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/immutable.webp",
@@ -130213,7 +130274,7 @@ export const evmNetworks = [
   {
     id: "5555558",
     isTestnet: true,
-    sortIndex: 1067,
+    sortIndex: 1064,
     name: "Imversed Testnet",
     themeColor: "#6d76e7",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/imversed.webp",
@@ -130245,7 +130306,7 @@ export const evmNetworks = [
   {
     id: "4690",
     isTestnet: true,
-    sortIndex: 1070,
+    sortIndex: 1066,
     name: "IoTeX Network Testnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -130274,7 +130335,7 @@ export const evmNetworks = [
   {
     id: "16688",
     isTestnet: true,
-    sortIndex: 1072,
+    sortIndex: 1067,
     name: "IRIShub Testnet",
     themeColor: "#1873e1",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/nyancat.webp",
@@ -130303,7 +130364,7 @@ export const evmNetworks = [
   {
     id: "88888",
     isTestnet: true,
-    sortIndex: 1073,
+    sortIndex: 1068,
     name: "IVAR Chain Mainnet",
     themeColor: "#a67c52",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/ivar.svg",
@@ -130332,7 +130393,7 @@ export const evmNetworks = [
   {
     id: "16888",
     isTestnet: true,
-    sortIndex: 1074,
+    sortIndex: 1069,
     name: "IVAR Chain Testnet",
     themeColor: "#a67c52",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/ivar.svg",
@@ -130361,7 +130422,7 @@ export const evmNetworks = [
   {
     id: "10081",
     isTestnet: true,
-    sortIndex: 1076,
+    sortIndex: 1071,
     name: "Japan Open Chain Testnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -130393,7 +130454,7 @@ export const evmNetworks = [
   {
     id: "20765",
     isTestnet: true,
-    sortIndex: 1077,
+    sortIndex: 1072,
     name: "Jono11 Subnet",
     themeColor: "#ffffff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/jono11.webp",
@@ -130422,7 +130483,7 @@ export const evmNetworks = [
   {
     id: "955081",
     isTestnet: true,
-    sortIndex: 1078,
+    sortIndex: 1073,
     name: "Jono12 Subnet",
     themeColor: "#ffffff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/jono12.webp",
@@ -130451,7 +130512,7 @@ export const evmNetworks = [
   {
     id: "669",
     isTestnet: true,
-    sortIndex: 1080,
+    sortIndex: 1075,
     name: "JuncaChain testnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -130480,7 +130541,7 @@ export const evmNetworks = [
   {
     id: "29536",
     isTestnet: true,
-    sortIndex: 1083,
+    sortIndex: 1078,
     name: "KaiChain Testnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -130509,7 +130570,7 @@ export const evmNetworks = [
   {
     id: "653",
     isTestnet: true,
-    sortIndex: 1084,
+    sortIndex: 1079,
     name: "Kalichain Testnet",
     themeColor: "#e5bb99",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/kalichain.webp",
@@ -130538,7 +130599,7 @@ export const evmNetworks = [
   {
     id: "3889",
     isTestnet: true,
-    sortIndex: 1085,
+    sortIndex: 1080,
     name: "KalyChain Testnet",
     themeColor: "#d7a015",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/kalychain.webp",
@@ -130567,7 +130628,7 @@ export const evmNetworks = [
   {
     id: "222000222",
     isTestnet: true,
-    sortIndex: 1086,
+    sortIndex: 1081,
     name: "Kanazawa",
     themeColor: "#e71845",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/meld.webp",
@@ -130596,7 +130657,7 @@ export const evmNetworks = [
   {
     id: "596",
     isTestnet: true,
-    sortIndex: 1088,
+    sortIndex: 1082,
     name: "Karura Network Testnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -130625,7 +130686,7 @@ export const evmNetworks = [
   {
     id: "2221",
     isTestnet: true,
-    sortIndex: 1089,
+    sortIndex: 1083,
     name: "Kava Testnet",
     themeColor: "#ff564f",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/kava.svg",
@@ -130657,7 +130718,7 @@ export const evmNetworks = [
   {
     id: "322",
     isTestnet: true,
-    sortIndex: 1090,
+    sortIndex: 1084,
     name: "KCC Testnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -130686,7 +130747,7 @@ export const evmNetworks = [
   {
     id: "1804",
     isTestnet: true,
-    sortIndex: 1091,
+    sortIndex: 1085,
     name: "Kerleano",
     themeColor: "#91b265",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/pocr.webp",
@@ -130715,7 +130776,7 @@ export const evmNetworks = [
   {
     id: "2037",
     isTestnet: true,
-    sortIndex: 1096,
+    sortIndex: 1090,
     name: "Kiwi Subnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -130744,7 +130805,7 @@ export const evmNetworks = [
   {
     id: "1001",
     isTestnet: true,
-    sortIndex: 1097,
+    sortIndex: 1091,
     name: "Klaytn Testnet Baobab",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -130776,7 +130837,7 @@ export const evmNetworks = [
   {
     id: "1998",
     isTestnet: true,
-    sortIndex: 1098,
+    sortIndex: 1092,
     name: "Kyoto Testnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -130805,7 +130866,7 @@ export const evmNetworks = [
   {
     id: "226",
     isTestnet: true,
-    sortIndex: 1099,
+    sortIndex: 1093,
     name: "LACHAIN Testnet",
     themeColor: "#5e48bf",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/lachain-io.webp",
@@ -130834,7 +130895,7 @@ export const evmNetworks = [
   {
     id: "92001",
     isTestnet: true,
-    sortIndex: 1100,
+    sortIndex: 1094,
     name: "Lambda Testnet",
     themeColor: "#b92c55",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/lambda.webp",
@@ -130863,7 +130924,7 @@ export const evmNetworks = [
   {
     id: "6660",
     isTestnet: true,
-    sortIndex: 1102,
+    sortIndex: 1096,
     name: "Latest Chain Testnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -130892,7 +130953,7 @@ export const evmNetworks = [
   {
     id: "418",
     isTestnet: true,
-    sortIndex: 1103,
+    sortIndex: 1097,
     name: "LaTestnet",
     themeColor: "#5e48bf",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/lachain-network.webp",
@@ -130924,7 +130985,7 @@ export const evmNetworks = [
   {
     id: "1891",
     isTestnet: true,
-    sortIndex: 1104,
+    sortIndex: 1099,
     name: "Lightlink Pegasus Testnet",
     themeColor: "#3cbaff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/lightlink.webp",
@@ -130953,7 +131014,7 @@ export const evmNetworks = [
   {
     id: "59140",
     isTestnet: true,
-    sortIndex: 1105,
+    sortIndex: 1100,
     name: "Linea Goerli",
     themeColor: "#ffffff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/linea.svg",
@@ -130982,7 +131043,7 @@ export const evmNetworks = [
   {
     id: "93572",
     isTestnet: true,
-    sortIndex: 1106,
+    sortIndex: 1101,
     name: "LiquidLayer Testnet",
     themeColor: "#ffffff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/lila.webp",
@@ -131011,7 +131072,7 @@ export const evmNetworks = [
   {
     id: "4202",
     isTestnet: true,
-    sortIndex: 1108,
+    sortIndex: 1103,
     name: "Lisk Sepolia Testnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -131040,7 +131101,7 @@ export const evmNetworks = [
   {
     id: "307",
     isTestnet: true,
-    sortIndex: 1112,
+    sortIndex: 1106,
     name: "Lovely Network Testnet",
     themeColor: "#ed628c",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/lovely.webp",
@@ -131069,7 +131130,7 @@ export const evmNetworks = [
   {
     id: "4201",
     isTestnet: true,
-    sortIndex: 1114,
+    sortIndex: 1108,
     name: "LUKSO Testnet",
     themeColor: "#513ba7",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/lukso.webp",
@@ -131098,7 +131159,7 @@ export const evmNetworks = [
   {
     id: "51178",
     isTestnet: true,
-    sortIndex: 1115,
+    sortIndex: 1109,
     name: "Lumoz Testnet Alpha",
     themeColor: "#befe00",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/opside-new.webp",
@@ -131127,7 +131188,7 @@ export const evmNetworks = [
   {
     id: "7860",
     isTestnet: true,
-    sortIndex: 1116,
+    sortIndex: 1110,
     name: "MaalChain Testnet",
     themeColor: "#034485",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/maal-test.webp",
@@ -131159,7 +131220,7 @@ export const evmNetworks = [
   {
     id: "9768",
     isTestnet: true,
-    sortIndex: 1117,
+    sortIndex: 1111,
     name: "MainnetZ Testnet",
     themeColor: "#fdf8ec",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/mainnetzTestnet.webp",
@@ -131188,7 +131249,7 @@ export const evmNetworks = [
   {
     id: "8898",
     isTestnet: true,
-    sortIndex: 1118,
+    sortIndex: 1112,
     name: "Mammoth Mainnet",
     themeColor: "#682979",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/mmt.webp",
@@ -131217,8 +131278,8 @@ export const evmNetworks = [
   {
     id: "595",
     isTestnet: true,
-    sortIndex: 1119,
-    name: "Mandala Acala Testnet",
+    sortIndex: 1113,
+    name: "Mandala",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
     nativeToken: null,
@@ -131246,7 +131307,7 @@ export const evmNetworks = [
   {
     id: "3441006",
     isTestnet: true,
-    sortIndex: 1120,
+    sortIndex: 1115,
     name: "Manta Pacific Sepolia Testnet",
     themeColor: "#e76abd",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/manta.webp",
@@ -131275,7 +131336,7 @@ export const evmNetworks = [
   {
     id: "3441005",
     isTestnet: true,
-    sortIndex: 1121,
+    sortIndex: 1116,
     name: "Manta Pacific Testnet",
     themeColor: "#e76abd",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/manta.webp",
@@ -131307,7 +131368,7 @@ export const evmNetworks = [
   {
     id: "96970",
     isTestnet: true,
-    sortIndex: 1122,
+    sortIndex: 1117,
     name: "Mantis Testnet (Hexapod)",
     themeColor: "#bdae3c",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/mantis.webp",
@@ -131342,7 +131403,7 @@ export const evmNetworks = [
   {
     id: "5003",
     isTestnet: true,
-    sortIndex: 1123,
+    sortIndex: 1118,
     name: "Mantle Sepolia Testnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -131371,7 +131432,7 @@ export const evmNetworks = [
   {
     id: "5001",
     isTestnet: true,
-    sortIndex: 1124,
+    sortIndex: 1119,
     name: "Mantle Testnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -131400,7 +131461,7 @@ export const evmNetworks = [
   {
     id: "212",
     isTestnet: true,
-    sortIndex: 1125,
+    sortIndex: 1120,
     name: "MAPO Makalu",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -131429,7 +131490,7 @@ export const evmNetworks = [
   {
     id: "103454",
     isTestnet: true,
-    sortIndex: 1126,
+    sortIndex: 1121,
     name: "Masa Testnet",
     themeColor: "#ba9456",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/masa.webp",
@@ -131458,7 +131519,7 @@ export const evmNetworks = [
   {
     id: "898",
     isTestnet: true,
-    sortIndex: 1128,
+    sortIndex: 1123,
     name: "MAXI Chain Testnet",
     themeColor: "#ffcb09",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/maxi.webp",
@@ -131487,7 +131548,7 @@ export const evmNetworks = [
   {
     id: "10201",
     isTestnet: true,
-    sortIndex: 1129,
+    sortIndex: 1124,
     name: "MaxxChain Mainnet",
     themeColor: "#ffffff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/pwr.webp",
@@ -131523,7 +131584,7 @@ export const evmNetworks = [
   {
     id: "985",
     isTestnet: true,
-    sortIndex: 1132,
+    sortIndex: 1126,
     name: "Memo Smart Chain Mainnet",
     themeColor: "#f6f8fe",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/memo.webp",
@@ -131552,7 +131613,7 @@ export const evmNetworks = [
   {
     id: "1453",
     isTestnet: true,
-    sortIndex: 1133,
+    sortIndex: 1127,
     name: "MetaChain Istanbul",
     themeColor: "#8f8f91",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/metachain.svg",
@@ -131581,7 +131642,7 @@ export const evmNetworks = [
   {
     id: "119139",
     isTestnet: true,
-    sortIndex: 1134,
+    sortIndex: 1128,
     name: "MetaDAP Enterprise Testnet",
     themeColor: "#ff9900",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/metadap.svg",
@@ -131610,7 +131671,7 @@ export const evmNetworks = [
   {
     id: "12",
     isTestnet: true,
-    sortIndex: 1135,
+    sortIndex: 1129,
     name: "Metadium Testnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -131639,7 +131700,7 @@ export const evmNetworks = [
   {
     id: "2124",
     isTestnet: true,
-    sortIndex: 1137,
+    sortIndex: 1131,
     name: "Metaplayerone Dubai Testnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -131668,7 +131729,7 @@ export const evmNetworks = [
   {
     id: "82",
     isTestnet: true,
-    sortIndex: 1138,
+    sortIndex: 1132,
     name: "Meter Mainnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -131817,7 +131878,7 @@ export const evmNetworks = [
   {
     id: "83",
     isTestnet: true,
-    sortIndex: 1139,
+    sortIndex: 1133,
     name: "Meter Testnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -131846,7 +131907,7 @@ export const evmNetworks = [
   {
     id: "4759",
     isTestnet: true,
-    sortIndex: 1141,
+    sortIndex: 1135,
     name: "MEVerse Chain Testnet",
     themeColor: "#fd722f",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/meverse.webp",
@@ -131875,7 +131936,7 @@ export const evmNetworks = [
   {
     id: "200101",
     isTestnet: true,
-    sortIndex: 1142,
+    sortIndex: 1136,
     name: "Milkomeda C1 Testnet",
     themeColor: "#f1983e",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/milkomeda.svg",
@@ -131904,7 +131965,7 @@ export const evmNetworks = [
   {
     id: "9977",
     isTestnet: true,
-    sortIndex: 1143,
+    sortIndex: 1137,
     name: "Mind Smart Chain Testnet",
     themeColor: "#bbac54",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/mindchain.webp",
@@ -131933,7 +131994,7 @@ export const evmNetworks = [
   {
     id: "1687",
     isTestnet: true,
-    sortIndex: 1144,
+    sortIndex: 1138,
     name: "Mint Sepolia Testnet",
     themeColor: "#ffffff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/mintTestnet.webp",
@@ -131962,7 +132023,7 @@ export const evmNetworks = [
   {
     id: "1686",
     isTestnet: true,
-    sortIndex: 1145,
+    sortIndex: 1139,
     name: "Mint Testnet",
     themeColor: "#ffffff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/mintTestnet.webp",
@@ -131991,7 +132052,7 @@ export const evmNetworks = [
   {
     id: "1079",
     isTestnet: true,
-    sortIndex: 1146,
+    sortIndex: 1140,
     name: "Mintara Testnet",
     themeColor: "#00a892",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/mintara.webp",
@@ -132020,7 +132081,7 @@ export const evmNetworks = [
   {
     id: "919",
     isTestnet: true,
-    sortIndex: 1148,
+    sortIndex: 1142,
     name: "Mode Testnet",
     themeColor: "#ffffff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/modeTestnet.webp",
@@ -132049,7 +132110,7 @@ export const evmNetworks = [
   {
     id: "1287",
     isTestnet: true,
-    sortIndex: 1150,
+    sortIndex: 1144,
     name: "Moonbase Alpha",
     themeColor: "#4cb1b3",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/moonbase-alpha-testnet.svg",
@@ -132084,7 +132145,7 @@ export const evmNetworks = [
   {
     id: "5167004",
     isTestnet: true,
-    sortIndex: 1151,
+    sortIndex: 1145,
     name: "Moonchain Geneva Testnet",
     themeColor: "#ee3678",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/mxc.webp",
@@ -132113,7 +132174,7 @@ export const evmNetworks = [
   {
     id: "63",
     isTestnet: true,
-    sortIndex: 1153,
+    sortIndex: 1147,
     name: "Mordor Testnet",
     themeColor: "#ffffff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/ethereumclassictestnet.webp",
@@ -132145,7 +132206,7 @@ export const evmNetworks = [
   {
     id: "2710",
     isTestnet: true,
-    sortIndex: 1154,
+    sortIndex: 1148,
     name: "Morph Testnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -132175,7 +132236,7 @@ export const evmNetworks = [
   {
     id: "80001",
     isTestnet: true,
-    sortIndex: 1155,
+    sortIndex: 1149,
     name: "Mumbai",
     themeColor: "#8347e6",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/polygon.webp",
@@ -132210,7 +132271,7 @@ export const evmNetworks = [
   {
     id: "333333",
     isTestnet: true,
-    sortIndex: 1160,
+    sortIndex: 1155,
     name: "Nativ3 Testnet",
     themeColor: "#ffffff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/nativ3.webp",
@@ -132239,7 +132300,7 @@ export const evmNetworks = [
   {
     id: "88002",
     isTestnet: true,
-    sortIndex: 1161,
+    sortIndex: 1156,
     name: "Nautilus Proteus Testnet",
     themeColor: "#ffffff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/nautilus.webp",
@@ -132268,7 +132329,7 @@ export const evmNetworks = [
   {
     id: "245022926",
     isTestnet: true,
-    sortIndex: 1164,
+    sortIndex: 1159,
     name: "Neon EVM Devnet",
     themeColor: "#e041ab",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/neon.webp",
@@ -132300,7 +132361,7 @@ export const evmNetworks = [
   {
     id: "977",
     isTestnet: true,
-    sortIndex: 1166,
+    sortIndex: 1161,
     name: "Nepal Blockchain Network",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -132329,7 +132390,7 @@ export const evmNetworks = [
   {
     id: "1100789",
     isTestnet: true,
-    sortIndex: 1167,
+    sortIndex: 1162,
     name: "Netmind Chain Testnet",
     themeColor: "#feaf06",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/netmind.webp",
@@ -132358,7 +132419,7 @@ export const evmNetworks = [
   {
     id: "303",
     isTestnet: true,
-    sortIndex: 1168,
+    sortIndex: 1163,
     name: "Neurochain Testnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -132387,7 +132448,7 @@ export const evmNetworks = [
   {
     id: "197",
     isTestnet: true,
-    sortIndex: 1169,
+    sortIndex: 1165,
     name: "Neutrinos TestNet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -132416,7 +132477,7 @@ export const evmNetworks = [
   {
     id: "1007",
     isTestnet: true,
-    sortIndex: 1170,
+    sortIndex: 1166,
     name: "Newton Testnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -132445,7 +132506,7 @@ export const evmNetworks = [
   {
     id: "9024",
     isTestnet: true,
-    sortIndex: 1171,
+    sortIndex: 1167,
     name: "Nexa Testnet Block",
     themeColor: "#5e6efa",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/nexaChain.webp",
@@ -132474,7 +132535,7 @@ export const evmNetworks = [
   {
     id: "5051",
     isTestnet: true,
-    sortIndex: 1174,
+    sortIndex: 1170,
     name: "Nollie Skatechain Testnet",
     themeColor: "#c7ff36",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/nollie.webp",
@@ -132503,7 +132564,7 @@ export const evmNetworks = [
   {
     id: "10508",
     isTestnet: true,
-    sortIndex: 1175,
+    sortIndex: 1171,
     name: "Numbers Testnet",
     themeColor: "#ffffff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/num.webp",
@@ -132532,7 +132593,7 @@ export const evmNetworks = [
   {
     id: "42261",
     isTestnet: true,
-    sortIndex: 1176,
+    sortIndex: 1172,
     name: "Oasis Emerald Testnet",
     themeColor: "#018adb",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/oasis.webp",
@@ -132561,7 +132622,7 @@ export const evmNetworks = [
   {
     id: "23295",
     isTestnet: true,
-    sortIndex: 1177,
+    sortIndex: 1173,
     name: "Oasis Sapphire Testnet",
     themeColor: "#018adb",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/oasis.webp",
@@ -132590,7 +132651,7 @@ export const evmNetworks = [
   {
     id: "26863",
     isTestnet: true,
-    sortIndex: 1178,
+    sortIndex: 1174,
     name: "OasisChain Mainnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -132625,7 +132686,7 @@ export const evmNetworks = [
   {
     id: "131313",
     isTestnet: true,
-    sortIndex: 1179,
+    sortIndex: 1175,
     name: "Odyssey Chain (Testnet)",
     themeColor: "#0cbed0",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/odyssey.svg",
@@ -132654,7 +132715,7 @@ export const evmNetworks = [
   {
     id: "65",
     isTestnet: true,
-    sortIndex: 1181,
+    sortIndex: 1177,
     name: "OKExChain Testnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -132683,7 +132744,7 @@ export const evmNetworks = [
   {
     id: "311",
     isTestnet: true,
-    sortIndex: 1182,
+    sortIndex: 1178,
     name: "Omax Mainnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -132736,7 +132797,7 @@ export const evmNetworks = [
   {
     id: "2342",
     isTestnet: true,
-    sortIndex: 1184,
+    sortIndex: 1180,
     name: "Omnia Chain",
     themeColor: "#05f9eb",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/omnia.webp",
@@ -132765,7 +132826,7 @@ export const evmNetworks = [
   {
     id: "4216137055",
     isTestnet: true,
-    sortIndex: 1185,
+    sortIndex: 1181,
     name: "OneLedger Testnet Frankenstein",
     themeColor: "#ffffff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/oneledger.webp",
@@ -132794,7 +132855,7 @@ export const evmNetworks = [
   {
     id: "5039",
     isTestnet: true,
-    sortIndex: 1186,
+    sortIndex: 1182,
     name: "ONIGIRI Test Subnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -132823,7 +132884,7 @@ export const evmNetworks = [
   {
     id: "5851",
     isTestnet: true,
-    sortIndex: 1187,
+    sortIndex: 1183,
     name: "Ontology Testnet",
     themeColor: "#31198e",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/ontology.webp",
@@ -132861,7 +132922,7 @@ export const evmNetworks = [
   {
     id: "1945",
     isTestnet: true,
-    sortIndex: 1188,
+    sortIndex: 1184,
     name: "ONUS Chain Testnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -132890,7 +132951,7 @@ export const evmNetworks = [
   {
     id: "333777",
     isTestnet: true,
-    sortIndex: 1189,
+    sortIndex: 1185,
     name: "Oone Chain Devnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -132919,7 +132980,7 @@ export const evmNetworks = [
   {
     id: "333666",
     isTestnet: true,
-    sortIndex: 1190,
+    sortIndex: 1186,
     name: "Oone Chain Testnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -132948,7 +133009,7 @@ export const evmNetworks = [
   {
     id: "11155420",
     isTestnet: true,
-    sortIndex: 1191,
+    sortIndex: 1187,
     name: "OP Sepolia Testnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -132980,7 +133041,7 @@ export const evmNetworks = [
   {
     id: "8882",
     isTestnet: true,
-    sortIndex: 1193,
+    sortIndex: 1189,
     name: "Opal testnet by Unique",
     themeColor: "#0cb6b8",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/opal.svg",
@@ -133018,7 +133079,7 @@ export const evmNetworks = [
   {
     id: "5611",
     isTestnet: true,
-    sortIndex: 1194,
+    sortIndex: 1190,
     name: "opBNB Testnet",
     themeColor: "#f1b90a",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/bnbchain.webp",
@@ -133056,7 +133117,7 @@ export const evmNetworks = [
   {
     id: "7798",
     isTestnet: true,
-    sortIndex: 1195,
+    sortIndex: 1191,
     name: "OpenEX LONG Testnet",
     themeColor: "#ffffff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/oex.webp",
@@ -133085,7 +133146,7 @@ export const evmNetworks = [
   {
     id: "141",
     isTestnet: true,
-    sortIndex: 1196,
+    sortIndex: 1192,
     name: "Openpiece Testnet",
     themeColor: "#d4d1c6",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/openpiece.webp",
@@ -133114,7 +133175,7 @@ export const evmNetworks = [
   {
     id: "420",
     isTestnet: true,
-    sortIndex: 1199,
+    sortIndex: 1195,
     name: "Optimism Goerli Testnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -133149,7 +133210,7 @@ export const evmNetworks = [
   {
     id: "62049",
     isTestnet: true,
-    sortIndex: 1201,
+    sortIndex: 1197,
     name: "OPTOPIA Testnet",
     themeColor: "#ff1a2c",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/optopia.webp",
@@ -133178,7 +133239,7 @@ export const evmNetworks = [
   {
     id: "5317",
     isTestnet: true,
-    sortIndex: 1202,
+    sortIndex: 1198,
     name: "OpTrust Testnet",
     themeColor: "#efb90c",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/optrust.webp",
@@ -133207,7 +133268,7 @@ export const evmNetworks = [
   {
     id: "4460",
     isTestnet: true,
-    sortIndex: 1203,
+    sortIndex: 1199,
     name: "Orderly Sepolia Testnet",
     themeColor: "#644989",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/orderlyTestnet.webp",
@@ -133236,7 +133297,7 @@ export const evmNetworks = [
   {
     id: "8890",
     isTestnet: true,
-    sortIndex: 1204,
+    sortIndex: 1200,
     name: "Orenium Testnet Protocol",
     themeColor: "#e0cfff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/ore.webp",
@@ -133277,7 +133338,7 @@ export const evmNetworks = [
   {
     id: "1170",
     isTestnet: true,
-    sortIndex: 1205,
+    sortIndex: 1201,
     name: "Origin Testnet",
     themeColor: "#fbf7ff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/origin.webp",
@@ -133306,7 +133367,7 @@ export const evmNetworks = [
   {
     id: "401",
     isTestnet: true,
-    sortIndex: 1209,
+    sortIndex: 1204,
     name: "Ozone Chain Testnet",
     themeColor: "#a4e303",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/ozonechain.webp",
@@ -133335,7 +133396,7 @@ export const evmNetworks = [
   {
     id: "17180",
     isTestnet: true,
-    sortIndex: 1210,
+    sortIndex: 1205,
     name: "Palette Chain Testnet",
     themeColor: "#009fcb",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/PLT.webp",
@@ -133364,7 +133425,7 @@ export const evmNetworks = [
   {
     id: "11297108099",
     isTestnet: true,
-    sortIndex: 1211,
+    sortIndex: 1206,
     name: "Palm Testnet",
     themeColor: "#ffffff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/palm.svg",
@@ -133393,7 +133454,7 @@ export const evmNetworks = [
   {
     id: "3602",
     isTestnet: true,
-    sortIndex: 1212,
+    sortIndex: 1207,
     name: "PandoProject Testnet",
     themeColor: "#01e1da",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/pando.webp",
@@ -133422,7 +133483,7 @@ export const evmNetworks = [
   {
     id: "3500",
     isTestnet: true,
-    sortIndex: 1215,
+    sortIndex: 1209,
     name: "Paribu Net Testnet",
     themeColor: "#95a925",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/prb.webp",
@@ -133451,7 +133512,7 @@ export const evmNetworks = [
   {
     id: "471100",
     isTestnet: true,
-    sortIndex: 1217,
+    sortIndex: 1211,
     name: "Patex Sepolia Testnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -133480,7 +133541,7 @@ export const evmNetworks = [
   {
     id: "542",
     isTestnet: true,
-    sortIndex: 1218,
+    sortIndex: 1212,
     name: "PAWCHAIN Testnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -133509,7 +133570,7 @@ export const evmNetworks = [
   {
     id: "4001",
     isTestnet: true,
-    sortIndex: 1219,
+    sortIndex: 1215,
     name: "Peperium Chain Testnet",
     themeColor: "#bad1de",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/peperium.webp",
@@ -133538,7 +133599,7 @@ export const evmNetworks = [
   {
     id: "30067",
     isTestnet: true,
-    sortIndex: 1224,
+    sortIndex: 1217,
     name: "Piece testnet",
     themeColor: "#fdffff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/piecechain.webp",
@@ -133567,7 +133628,7 @@ export const evmNetworks = [
   {
     id: "666",
     isTestnet: true,
-    sortIndex: 1225,
+    sortIndex: 1218,
     name: "Pixie Chain Testnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -133596,7 +133657,7 @@ export const evmNetworks = [
   {
     id: "2206132",
     isTestnet: true,
-    sortIndex: 1226,
+    sortIndex: 1219,
     name: "PlatON Dev Testnet2",
     themeColor: "#f8f9fd",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/platon.webp",
@@ -133625,7 +133686,7 @@ export const evmNetworks = [
   {
     id: "1612127",
     isTestnet: true,
-    sortIndex: 1227,
+    sortIndex: 1220,
     name: "PlayFi Albireo Testnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -133654,7 +133715,7 @@ export const evmNetworks = [
   {
     id: "16658437",
     isTestnet: true,
-    sortIndex: 1228,
+    sortIndex: 1221,
     name: "Plian Testnet Main",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -133683,7 +133744,7 @@ export const evmNetworks = [
   {
     id: "10067275",
     isTestnet: true,
-    sortIndex: 1229,
+    sortIndex: 1222,
     name: "Plian Testnet Subchain 1",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -133712,7 +133773,7 @@ export const evmNetworks = [
   {
     id: "161221135",
     isTestnet: true,
-    sortIndex: 1230,
+    sortIndex: 1223,
     name: "Plume Testnet",
     themeColor: "#fcddd5",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/plume.webp",
@@ -133741,7 +133802,7 @@ export const evmNetworks = [
   {
     id: "2442",
     isTestnet: true,
-    sortIndex: 1232,
+    sortIndex: 1225,
     name: "Polygon zkEVM Cardona Testnet",
     themeColor: "#8a37d7",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/zkevm.webp",
@@ -133770,7 +133831,7 @@ export const evmNetworks = [
   {
     id: "1442",
     isTestnet: true,
-    sortIndex: 1233,
+    sortIndex: 1226,
     name: "Polygon zkEVM Testnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -133799,7 +133860,7 @@ export const evmNetworks = [
   {
     id: "910000",
     isTestnet: true,
-    sortIndex: 1238,
+    sortIndex: 1231,
     name: "Posichain Testnet Shard 0",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -133828,7 +133889,7 @@ export const evmNetworks = [
   {
     id: "646",
     isTestnet: true,
-    sortIndex: 1239,
+    sortIndex: 1232,
     name: "Previewnet",
     themeColor: "#00ef8c",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/flowevm.webp",
@@ -133857,7 +133918,7 @@ export const evmNetworks = [
   {
     id: "234",
     isTestnet: true,
-    sortIndex: 1240,
+    sortIndex: 1233,
     name: "ProtoJumbo Testnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -133886,7 +133947,7 @@ export const evmNetworks = [
   {
     id: "110",
     isTestnet: true,
-    sortIndex: 1241,
+    sortIndex: 1234,
     name: "Proton Testnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -133915,7 +133976,7 @@ export const evmNetworks = [
   {
     id: "889910245",
     isTestnet: true,
-    sortIndex: 1242,
+    sortIndex: 1235,
     name: "PTCESCAN Testnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -133944,7 +134005,7 @@ export const evmNetworks = [
   {
     id: "2019",
     isTestnet: true,
-    sortIndex: 1243,
+    sortIndex: 1236,
     name: "PublicMint Testnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -133973,7 +134034,7 @@ export const evmNetworks = [
   {
     id: "943",
     isTestnet: true,
-    sortIndex: 1244,
+    sortIndex: 1237,
     name: "PulseChain Testnet v4",
     themeColor: "#009bff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/pulsechain.webp",
@@ -134008,7 +134069,7 @@ export const evmNetworks = [
   {
     id: "157",
     isTestnet: true,
-    sortIndex: 1245,
+    sortIndex: 1238,
     name: "Puppynet Shibarium",
     themeColor: "#f48d3e",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/shibarium.webp",
@@ -134037,7 +134098,7 @@ export const evmNetworks = [
   {
     id: "35443",
     isTestnet: true,
-    sortIndex: 1246,
+    sortIndex: 1239,
     name: "Q Testnet",
     themeColor: "#0a2545",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/q.webp",
@@ -134066,7 +134127,7 @@ export const evmNetworks = [
   {
     id: "8131",
     isTestnet: true,
-    sortIndex: 1248,
+    sortIndex: 1241,
     name: "Qitmeer Network Testnet",
     themeColor: "#58e7a2",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/meer.webp",
@@ -134101,7 +134162,7 @@ export const evmNetworks = [
   {
     id: "7668378",
     isTestnet: true,
-    sortIndex: 1249,
+    sortIndex: 1242,
     name: "QL1 Testnet",
     themeColor: "#fbfdff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/qom.webp",
@@ -134130,7 +134191,7 @@ export const evmNetworks = [
   {
     id: "10947",
     isTestnet: true,
-    sortIndex: 1250,
+    sortIndex: 1243,
     name: "Quadrans Blockchain Testnet",
     themeColor: "#13fbc8",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/quadrans.webp",
@@ -134162,7 +134223,7 @@ export const evmNetworks = [
   {
     id: "9527",
     isTestnet: true,
-    sortIndex: 1253,
+    sortIndex: 1246,
     name: "Rangers Protocol Testnet Robin",
     themeColor: "#fbca12",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/rangers.webp",
@@ -134191,7 +134252,7 @@ export const evmNetworks = [
   {
     id: "1918988905",
     isTestnet: true,
-    sortIndex: 1254,
+    sortIndex: 1247,
     name: "RARI Chain Testnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -134220,7 +134281,7 @@ export const evmNetworks = [
   {
     id: "278611351",
     isTestnet: true,
-    sortIndex: 1255,
+    sortIndex: 1248,
     name: "Razor Skale Chain",
     themeColor: "#ffffff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/razornetwork.webp",
@@ -134249,7 +134310,7 @@ export const evmNetworks = [
   {
     id: "221231",
     isTestnet: true,
-    sortIndex: 1256,
+    sortIndex: 1249,
     name: "Reapchain Testnet",
     themeColor: "#6bc8f2",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/reapchain.webp",
@@ -134278,7 +134339,7 @@ export const evmNetworks = [
   {
     id: "17001",
     isTestnet: true,
-    sortIndex: 1257,
+    sortIndex: 1250,
     name: "Redstone Holesky Testnet",
     themeColor: "#fcd1cf",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/redstone.webp",
@@ -134307,7 +134368,7 @@ export const evmNetworks = [
   {
     id: "55555",
     isTestnet: true,
-    sortIndex: 1258,
+    sortIndex: 1251,
     name: "REI Chain Mainnet",
     themeColor: "#ffffff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/reichain.svg",
@@ -134336,7 +134397,7 @@ export const evmNetworks = [
   {
     id: "55556",
     isTestnet: true,
-    sortIndex: 1259,
+    sortIndex: 1252,
     name: "REI Chain Testnet",
     themeColor: "#ffffff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/reichain.svg",
@@ -134365,7 +134426,7 @@ export const evmNetworks = [
   {
     id: "7777",
     isTestnet: true,
-    sortIndex: 1264,
+    sortIndex: 1257,
     name: "Rise of the Warbots Testnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -134407,7 +134468,7 @@ export const evmNetworks = [
   {
     id: "159",
     isTestnet: true,
-    sortIndex: 1265,
+    sortIndex: 1258,
     name: "Roburna Testnet",
     themeColor: "#7aa12f",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/roburna.webp",
@@ -134436,7 +134497,7 @@ export const evmNetworks = [
   {
     id: "570",
     isTestnet: true,
-    sortIndex: 1268,
+    sortIndex: 1261,
     name: "Rollux Mainnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -134468,7 +134529,7 @@ export const evmNetworks = [
   {
     id: "57000",
     isTestnet: true,
-    sortIndex: 1269,
+    sortIndex: 1262,
     name: "Rollux Testnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -134500,7 +134561,7 @@ export const evmNetworks = [
   {
     id: "31",
     isTestnet: true,
-    sortIndex: 1270,
+    sortIndex: 1263,
     name: "Rootstock Testnet",
     themeColor: "#ff941d",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/rootstock.webp",
@@ -134532,7 +134593,7 @@ export const evmNetworks = [
   {
     id: "2331",
     isTestnet: true,
-    sortIndex: 1271,
+    sortIndex: 1264,
     name: "RSS3 VSL Sepolia Testnet",
     themeColor: "#ffffff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/rss3-testnet.svg",
@@ -134561,7 +134622,7 @@ export const evmNetworks = [
   {
     id: "1912",
     isTestnet: true,
-    sortIndex: 1272,
+    sortIndex: 1265,
     name: "Ruby Smart Chain Testnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -134590,7 +134651,7 @@ export const evmNetworks = [
   {
     id: "822",
     isTestnet: true,
-    sortIndex: 1273,
+    sortIndex: 1266,
     name: "Runic Chain Testnet",
     themeColor: "#ffffff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/runic-testnet.webp",
@@ -134619,7 +134680,7 @@ export const evmNetworks = [
   {
     id: "799",
     isTestnet: true,
-    sortIndex: 1274,
+    sortIndex: 1267,
     name: "Rupaya Testnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -134648,7 +134709,7 @@ export const evmNetworks = [
   {
     id: "247253",
     isTestnet: true,
-    sortIndex: 1275,
+    sortIndex: 1268,
     name: "Saakuru Testnet",
     themeColor: "#e131b3",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/saakuru.webp",
@@ -134677,7 +134738,7 @@ export const evmNetworks = [
   {
     id: "51712",
     isTestnet: true,
-    sortIndex: 1277,
+    sortIndex: 1270,
     name: "Sardis Mainnet",
     themeColor: "#008dff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/sardis.webp",
@@ -134706,7 +134767,7 @@ export const evmNetworks = [
   {
     id: "11612",
     isTestnet: true,
-    sortIndex: 1278,
+    sortIndex: 1271,
     name: "Sardis Testnet",
     themeColor: "#008dff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/sardisTestnet.webp",
@@ -134735,7 +134796,7 @@ export const evmNetworks = [
   {
     id: "3110",
     isTestnet: true,
-    sortIndex: 1280,
+    sortIndex: 1273,
     name: "SatoshiVM Testnet",
     themeColor: "#f89618",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/satoshivm.webp",
@@ -134764,7 +134825,7 @@ export const evmNetworks = [
   {
     id: "742",
     isTestnet: true,
-    sortIndex: 1283,
+    sortIndex: 1276,
     name: "Script Testnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -134793,7 +134854,7 @@ export const evmNetworks = [
   {
     id: "534351",
     isTestnet: true,
-    sortIndex: 1284,
+    sortIndex: 1277,
     name: "Scroll Sepolia Testnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -134831,7 +134892,7 @@ export const evmNetworks = [
   {
     id: "3434",
     isTestnet: true,
-    sortIndex: 1285,
+    sortIndex: 1278,
     name: "SecureChain Testnet",
     themeColor: "#fe0095",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/scaiIcon.webp",
@@ -134860,7 +134921,7 @@ export const evmNetworks = [
   {
     id: "713715",
     isTestnet: true,
-    sortIndex: 1286,
+    sortIndex: 1279,
     name: "Sei Devnet",
     themeColor: "#9d1e19",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/sei.webp",
@@ -134892,7 +134953,7 @@ export const evmNetworks = [
   {
     id: "1953",
     isTestnet: true,
-    sortIndex: 1287,
+    sortIndex: 1280,
     name: "Selendra Network Testnet",
     themeColor: "#01bcff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/selendra.webp",
@@ -134924,7 +134985,7 @@ export const evmNetworks = [
   {
     id: "3698",
     isTestnet: true,
-    sortIndex: 1289,
+    sortIndex: 1282,
     name: "SenjePowers Testnet",
     themeColor: "#dba63b",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/SenjePowers.webp",
@@ -134953,7 +135014,7 @@ export const evmNetworks = [
   {
     id: "11155111",
     isTestnet: true,
-    sortIndex: 1290,
+    sortIndex: 1283,
     name: "Sepolia",
     themeColor: "#8a92b2",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/11155111.svg",
@@ -134982,7 +135043,7 @@ export const evmNetworks = [
   {
     id: "8082",
     isTestnet: true,
-    sortIndex: 1293,
+    sortIndex: 1286,
     name: "Shardeum Sphinx 1.X",
     themeColor: "#ffffff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/shardeum.webp",
@@ -135011,7 +135072,7 @@ export const evmNetworks = [
   {
     id: "81",
     isTestnet: true,
-    sortIndex: 1296,
+    sortIndex: 1289,
     name: "Shibuya",
     themeColor: "#bba5e1",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/shibuya-testnet.svg",
@@ -135042,7 +135103,7 @@ export const evmNetworks = [
   {
     id: "9007",
     isTestnet: true,
-    sortIndex: 1297,
+    sortIndex: 1290,
     name: "Shido Testnet Block",
     themeColor: "#0071ff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/shidoChain.webp",
@@ -135071,7 +135132,7 @@ export const evmNetworks = [
   {
     id: "1073",
     isTestnet: true,
-    sortIndex: 1298,
+    sortIndex: 1291,
     name: "ShimmerEVM Testnet",
     themeColor: "#ffffff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/shimmerevm.webp",
@@ -135100,7 +135161,7 @@ export const evmNetworks = [
   {
     id: "534849",
     isTestnet: true,
-    sortIndex: 1299,
+    sortIndex: 1292,
     name: "Shinarium Beta",
     themeColor: "#fef2bf",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/shinarium.webp",
@@ -135129,7 +135190,7 @@ export const evmNetworks = [
   {
     id: "2038",
     isTestnet: true,
-    sortIndex: 1300,
+    sortIndex: 1293,
     name: "Shrapnel Testnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -135158,7 +135219,7 @@ export const evmNetworks = [
   {
     id: "5102",
     isTestnet: true,
-    sortIndex: 1301,
+    sortIndex: 1294,
     name: "SIC Testnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -135187,7 +135248,7 @@ export const evmNetworks = [
   {
     id: "150",
     isTestnet: true,
-    sortIndex: 1303,
+    sortIndex: 1296,
     name: "Six Protocol Testnet",
     themeColor: "#3cb7f8",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/six.webp",
@@ -135216,7 +135277,7 @@ export const evmNetworks = [
   {
     id: "1564830818",
     isTestnet: true,
-    sortIndex: 1304,
+    sortIndex: 1297,
     name: "SKALE Calypso Hub",
     themeColor: "#fff9ff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/calypso.webp",
@@ -135245,7 +135306,7 @@ export const evmNetworks = [
   {
     id: "974399131",
     isTestnet: true,
-    sortIndex: 1305,
+    sortIndex: 1298,
     name: "SKALE Calypso Hub Testnet",
     themeColor: "#fff9ff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/calypso.webp",
@@ -135274,7 +135335,7 @@ export const evmNetworks = [
   {
     id: "2046399126",
     isTestnet: true,
-    sortIndex: 1306,
+    sortIndex: 1299,
     name: "SKALE Europa Hub",
     themeColor: "#7bd0e6",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/europa.webp",
@@ -135303,7 +135364,7 @@ export const evmNetworks = [
   {
     id: "1444673419",
     isTestnet: true,
-    sortIndex: 1307,
+    sortIndex: 1300,
     name: "SKALE Europa Hub Testnet",
     themeColor: "#7bd0e6",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/europa.webp",
@@ -135332,7 +135393,7 @@ export const evmNetworks = [
   {
     id: "1482601649",
     isTestnet: true,
-    sortIndex: 1308,
+    sortIndex: 1301,
     name: "SKALE Nebula Hub",
     themeColor: "#ffe2ff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/nebula.webp",
@@ -135361,7 +135422,7 @@ export const evmNetworks = [
   {
     id: "37084624",
     isTestnet: true,
-    sortIndex: 1309,
+    sortIndex: 1302,
     name: "SKALE Nebula Hub Testnet",
     themeColor: "#ffe2ff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/nebula.webp",
@@ -135390,7 +135451,7 @@ export const evmNetworks = [
   {
     id: "1350216234",
     isTestnet: true,
-    sortIndex: 1310,
+    sortIndex: 1303,
     name: "SKALE Titan Hub",
     themeColor: "#ffaf54",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/titan.webp",
@@ -135419,7 +135480,7 @@ export const evmNetworks = [
   {
     id: "1020352220",
     isTestnet: true,
-    sortIndex: 1311,
+    sortIndex: 1304,
     name: "SKALE Titan Hub Testnet",
     themeColor: "#ffaf54",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/titan.webp",
@@ -135448,7 +135509,7 @@ export const evmNetworks = [
   {
     id: "1177",
     isTestnet: true,
-    sortIndex: 1314,
+    sortIndex: 1306,
     name: "Smart Host Teknoloji TESTNET",
     themeColor: "#6e4c80",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/smarthost.webp",
@@ -135477,7 +135538,7 @@ export const evmNetworks = [
   {
     id: "82459",
     isTestnet: true,
-    sortIndex: 1315,
+    sortIndex: 1307,
     name: "Smart Layer Network Testnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -135506,7 +135567,7 @@ export const evmNetworks = [
   {
     id: "16",
     isTestnet: true,
-    sortIndex: 1320,
+    sortIndex: 1310,
     name: "Songbird Testnet Coston",
     themeColor: "#ff9866",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/coston.webp",
@@ -135547,7 +135608,7 @@ export const evmNetworks = [
   {
     id: "145",
     isTestnet: true,
-    sortIndex: 1324,
+    sortIndex: 1314,
     name: "SoraAI Testnet",
     themeColor: "#ffffff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/ethereum.webp",
@@ -135576,7 +135637,7 @@ export const evmNetworks = [
   {
     id: "10101010",
     isTestnet: true,
-    sortIndex: 1325,
+    sortIndex: 1315,
     name: "Soverun Mainnet",
     themeColor: "#8a3b98",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/soverun.webp",
@@ -135605,7 +135666,7 @@ export const evmNetworks = [
   {
     id: "14000",
     isTestnet: true,
-    sortIndex: 1326,
+    sortIndex: 1316,
     name: "SPS Testnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -135634,7 +135695,7 @@ export const evmNetworks = [
   {
     id: "20180427",
     isTestnet: true,
-    sortIndex: 1327,
+    sortIndex: 1317,
     name: "Stability Testnet",
     themeColor: "#30c6ff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/stabilitytestnet.webp",
@@ -135663,7 +135724,7 @@ export const evmNetworks = [
   {
     id: "12345",
     isTestnet: true,
-    sortIndex: 1329,
+    sortIndex: 1319,
     name: "Step Testnet",
     themeColor: "#ffffff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/step.webp",
@@ -135692,7 +135753,7 @@ export const evmNetworks = [
   {
     id: "8727",
     isTestnet: true,
-    sortIndex: 1330,
+    sortIndex: 1320,
     name: "Storagechain Testnet",
     themeColor: "#ffa600",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/storagechain.webp",
@@ -135721,7 +135782,7 @@ export const evmNetworks = [
   {
     id: "2047",
     isTestnet: true,
-    sortIndex: 1331,
+    sortIndex: 1321,
     name: "Stratos Testnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -135750,7 +135811,7 @@ export const evmNetworks = [
   {
     id: "1969",
     isTestnet: true,
-    sortIndex: 1337,
+    sortIndex: 1327,
     name: "Super Smart Chain Testnet",
     themeColor: "#ffc72b",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/super.webp",
@@ -135779,7 +135840,7 @@ export const evmNetworks = [
   {
     id: "5105",
     isTestnet: true,
-    sortIndex: 1338,
+    sortIndex: 1328,
     name: "Superloyalty Testnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -135808,7 +135869,7 @@ export const evmNetworks = [
   {
     id: "2024",
     isTestnet: true,
-    sortIndex: 1339,
+    sortIndex: 1329,
     name: "Swan Saturn Testnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -135837,7 +135898,7 @@ export const evmNetworks = [
   {
     id: "1291",
     isTestnet: true,
-    sortIndex: 1340,
+    sortIndex: 1330,
     name: "Swisstronik Testnet",
     themeColor: "#da291c",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/swisstronik.svg",
@@ -135866,7 +135927,7 @@ export const evmNetworks = [
   {
     id: "647",
     isTestnet: true,
-    sortIndex: 1341,
+    sortIndex: 1331,
     name: "SX Network Testnet",
     themeColor: "#bcf8e6",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/SX.webp",
@@ -135895,7 +135956,7 @@ export const evmNetworks = [
   {
     id: "57",
     isTestnet: true,
-    sortIndex: 1344,
+    sortIndex: 1334,
     name: "Syscoin Mainnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -136018,7 +136079,7 @@ export const evmNetworks = [
   {
     id: "5700",
     isTestnet: true,
-    sortIndex: 1345,
+    sortIndex: 1335,
     name: "Syscoin Tanenbaum Testnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -136050,7 +136111,7 @@ export const evmNetworks = [
   {
     id: "3799",
     isTestnet: true,
-    sortIndex: 1348,
+    sortIndex: 1338,
     name: "Tangle Testnet",
     themeColor: "#7c70fd",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/tangle.webp",
@@ -136082,7 +136143,7 @@ export const evmNetworks = [
   {
     id: "842",
     isTestnet: true,
-    sortIndex: 1350,
+    sortIndex: 1340,
     name: "Taraxa Testnet",
     themeColor: "#25d477",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/taraxa.webp",
@@ -136111,7 +136172,7 @@ export const evmNetworks = [
   {
     id: "2023",
     isTestnet: true,
-    sortIndex: 1351,
+    sortIndex: 1341,
     name: "Taycan Testnet",
     themeColor: "#08c8ce",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/shuffle.webp",
@@ -136140,7 +136201,7 @@ export const evmNetworks = [
   {
     id: "1708",
     isTestnet: true,
-    sortIndex: 1352,
+    sortIndex: 1342,
     name: "TBSI Testnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -136169,7 +136230,7 @@ export const evmNetworks = [
   {
     id: "41",
     isTestnet: true,
-    sortIndex: 1353,
+    sortIndex: 1343,
     name: "Telos EVM Testnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -136201,7 +136262,7 @@ export const evmNetworks = [
   {
     id: "155",
     isTestnet: true,
-    sortIndex: 1355,
+    sortIndex: 1345,
     name: "Tenet Testnet",
     themeColor: "#ffffff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/tenet.svg",
@@ -136230,7 +136291,7 @@ export const evmNetworks = [
   {
     id: "7672",
     isTestnet: true,
-    sortIndex: 1360,
+    sortIndex: 1349,
     name: "The Root Network - Porcini Testnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -136259,7 +136320,7 @@ export const evmNetworks = [
   {
     id: "365",
     isTestnet: true,
-    sortIndex: 1363,
+    sortIndex: 1352,
     name: "Theta Testnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -136288,7 +136349,7 @@ export const evmNetworks = [
   {
     id: "60001",
     isTestnet: true,
-    sortIndex: 1365,
+    sortIndex: 1354,
     name: "Thinkium Testnet Chain 1",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -136317,7 +136378,7 @@ export const evmNetworks = [
   {
     id: "60103",
     isTestnet: true,
-    sortIndex: 1366,
+    sortIndex: 1355,
     name: "Thinkium Testnet Chain 103",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -136346,7 +136407,7 @@ export const evmNetworks = [
   {
     id: "60002",
     isTestnet: true,
-    sortIndex: 1367,
+    sortIndex: 1356,
     name: "Thinkium Testnet Chain 2",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -136375,7 +136436,7 @@ export const evmNetworks = [
   {
     id: "18",
     isTestnet: true,
-    sortIndex: 1368,
+    sortIndex: 1357,
     name: "ThunderCore Testnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -136407,7 +136468,7 @@ export const evmNetworks = [
   {
     id: "1127469",
     isTestnet: true,
-    sortIndex: 1369,
+    sortIndex: 1358,
     name: "Tiltyard Subnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -136436,7 +136497,7 @@ export const evmNetworks = [
   {
     id: "404040",
     isTestnet: true,
-    sortIndex: 1370,
+    sortIndex: 1359,
     name: "Tipboxcoin Mainnet",
     themeColor: "#eaeef2",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/tipboxcoinIcon.webp",
@@ -136465,7 +136526,7 @@ export const evmNetworks = [
   {
     id: "4141",
     isTestnet: true,
-    sortIndex: 1371,
+    sortIndex: 1360,
     name: "Tipboxcoin Testnet",
     themeColor: "#eaeef2",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/tipboxcoinIcon.webp",
@@ -136494,7 +136555,7 @@ export const evmNetworks = [
   {
     id: "18889",
     isTestnet: true,
-    sortIndex: 1372,
+    sortIndex: 1361,
     name: "Titan (TKX) Testnet",
     themeColor: "#ff6820",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/titan_tkx.webp",
@@ -136529,7 +136590,7 @@ export const evmNetworks = [
   {
     id: "8768",
     isTestnet: true,
-    sortIndex: 1373,
+    sortIndex: 1362,
     name: "TMY Chain",
     themeColor: "#14161d",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/tmychain.svg",
@@ -136558,7 +136619,7 @@ export const evmNetworks = [
   {
     id: "8194",
     isTestnet: true,
-    sortIndex: 1376,
+    sortIndex: 1365,
     name: "Torus Testnet",
     themeColor: "#4c3b5c",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/torus.webp",
@@ -136587,7 +136648,7 @@ export const evmNetworks = [
   {
     id: "5005",
     isTestnet: true,
-    sortIndex: 1378,
+    sortIndex: 1367,
     name: "Treasurenet Testnet",
     themeColor: "#215bfb",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/treasurenet.webp",
@@ -136625,7 +136686,7 @@ export const evmNetworks = [
   {
     id: "330844",
     isTestnet: true,
-    sortIndex: 1381,
+    sortIndex: 1370,
     name: "TTcoin Smart Chain Mainnet",
     themeColor: "#8585a0",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/tscscan.webp",
@@ -136655,7 +136716,7 @@ export const evmNetworks = [
   {
     id: "1230",
     isTestnet: true,
-    sortIndex: 1383,
+    sortIndex: 1372,
     name: "Ultron Testnet",
     themeColor: "#ffffff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/ultron.webp",
@@ -136684,7 +136745,7 @@ export const evmNetworks = [
   {
     id: "2484",
     isTestnet: true,
-    sortIndex: 1384,
+    sortIndex: 1373,
     name: "Unicorn Ultra Nebulas Testnet",
     themeColor: "#fcffff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/u2u_nebulas.webp",
@@ -136713,7 +136774,7 @@ export const evmNetworks = [
   {
     id: "88817",
     isTestnet: true,
-    sortIndex: 1385,
+    sortIndex: 1374,
     name: "Unit Zero Testnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -136742,7 +136803,7 @@ export const evmNetworks = [
   {
     id: "78600",
     isTestnet: true,
-    sortIndex: 1386,
+    sortIndex: 1375,
     name: "Vanguard",
     themeColor: "#03d9ae",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/vanguard.webp",
@@ -136771,7 +136832,7 @@ export const evmNetworks = [
   {
     id: "56789",
     isTestnet: true,
-    sortIndex: 1388,
+    sortIndex: 1377,
     name: "VELO Labs Mainnet",
     themeColor: "#a21648",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/novachain.webp",
@@ -136800,7 +136861,7 @@ export const evmNetworks = [
   {
     id: "4918",
     isTestnet: true,
-    sortIndex: 1389,
+    sortIndex: 1378,
     name: "Venidium Testnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -136829,7 +136890,7 @@ export const evmNetworks = [
   {
     id: "77612",
     isTestnet: true,
-    sortIndex: 1390,
+    sortIndex: 1379,
     name: "Vention Smart Chain Mainnet",
     themeColor: "#0081f5",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/vention.webp",
@@ -136858,7 +136919,7 @@ export const evmNetworks = [
   {
     id: "741",
     isTestnet: true,
-    sortIndex: 1391,
+    sortIndex: 1380,
     name: "Vention Smart Chain Testnet",
     themeColor: "#0081f5",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/ventionTestnet.webp",
@@ -136887,7 +136948,7 @@ export const evmNetworks = [
   {
     id: "5522",
     isTestnet: true,
-    sortIndex: 1392,
+    sortIndex: 1381,
     name: "VEX EVM TESTNET",
     themeColor: "#ffffff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/vex.webp",
@@ -136916,7 +136977,7 @@ export const evmNetworks = [
   {
     id: "89",
     isTestnet: true,
-    sortIndex: 1393,
+    sortIndex: 1382,
     name: "Viction Testnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -136945,7 +137006,7 @@ export const evmNetworks = [
   {
     id: "601",
     isTestnet: true,
-    sortIndex: 1394,
+    sortIndex: 1383,
     name: "Vine Testnet",
     themeColor: "#00b3f0",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/vine.webp",
@@ -136974,7 +137035,7 @@ export const evmNetworks = [
   {
     id: "206",
     isTestnet: true,
-    sortIndex: 1395,
+    sortIndex: 1384,
     name: "VinuChain Testnet",
     themeColor: "#8936e8",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/vitainu-testnet.webp",
@@ -137003,7 +137064,7 @@ export const evmNetworks = [
   {
     id: "224",
     isTestnet: true,
-    sortIndex: 1396,
+    sortIndex: 1385,
     name: "Viridis Testnet",
     themeColor: "#0fde72",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/viridis.webp",
@@ -137032,7 +137093,7 @@ export const evmNetworks = [
   {
     id: "666666",
     isTestnet: true,
-    sortIndex: 1397,
+    sortIndex: 1386,
     name: "Vision - Vpioneer Test Chain",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -137061,7 +137122,7 @@ export const evmNetworks = [
   {
     id: "14333",
     isTestnet: true,
-    sortIndex: 1398,
+    sortIndex: 1387,
     name: "Vitruveo Testnet",
     themeColor: "#6c93ff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/vitruveo.webp",
@@ -137090,7 +137151,7 @@ export const evmNetworks = [
   {
     id: "32001",
     isTestnet: true,
-    sortIndex: 1399,
+    sortIndex: 1388,
     name: "W3Gamez Holesky Testnet",
     themeColor: "#6e8d95",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/w3gamez.webp",
@@ -137119,7 +137180,7 @@ export const evmNetworks = [
   {
     id: "11111",
     isTestnet: true,
-    sortIndex: 1400,
+    sortIndex: 1389,
     name: "WAGMI",
     themeColor: "#ffe669",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/wagmi.webp",
@@ -137148,7 +137209,7 @@ export const evmNetworks = [
   {
     id: "999",
     isTestnet: true,
-    sortIndex: 1401,
+    sortIndex: 1390,
     name: "Wanchain Testnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -137177,7 +137238,7 @@ export const evmNetworks = [
   {
     id: "688",
     isTestnet: true,
-    sortIndex: 1403,
+    sortIndex: 1392,
     name: "Watr Testnet",
     themeColor: "#f5f5f3",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/rococo-watr-testnet.svg",
@@ -137208,7 +137269,7 @@ export const evmNetworks = [
   {
     id: "102",
     isTestnet: true,
-    sortIndex: 1404,
+    sortIndex: 1393,
     name: "Web3Games Testnet",
     themeColor: "#ffffff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/web3games.webp",
@@ -137243,7 +137304,7 @@ export const evmNetworks = [
   {
     id: "3333",
     isTestnet: true,
-    sortIndex: 1405,
+    sortIndex: 1394,
     name: "Web3Q Testnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -137272,7 +137333,7 @@ export const evmNetworks = [
   {
     id: "1112",
     isTestnet: true,
-    sortIndex: 1406,
+    sortIndex: 1395,
     name: "WEMIX3.0 Testnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -137301,7 +137362,7 @@ export const evmNetworks = [
   {
     id: "2625",
     isTestnet: true,
-    sortIndex: 1409,
+    sortIndex: 1398,
     name: "Whitechain Testnet",
     themeColor: "#0066fe",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/whitechain-testnet.webp",
@@ -137330,7 +137391,7 @@ export const evmNetworks = [
   {
     id: "49049",
     isTestnet: true,
-    sortIndex: 1410,
+    sortIndex: 1399,
     name: "Wireshape Floripa Testnet",
     themeColor: "#fff19e",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/wireshape.webp",
@@ -137362,7 +137423,7 @@ export const evmNetworks = [
   {
     id: "686868",
     isTestnet: true,
-    sortIndex: 1411,
+    sortIndex: 1400,
     name: "Won Network",
     themeColor: "#2fba90",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/won.webp",
@@ -137391,7 +137452,7 @@ export const evmNetworks = [
   {
     id: "10395",
     isTestnet: true,
-    sortIndex: 1412,
+    sortIndex: 1401,
     name: "Worldland Testnet",
     themeColor: "#e2312b",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/worldland.webp",
@@ -137420,7 +137481,7 @@ export const evmNetworks = [
   {
     id: "309",
     isTestnet: true,
-    sortIndex: 1413,
+    sortIndex: 1402,
     name: "Wyzth Testnet",
     themeColor: "#ffffff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/wyzth_icon.webp",
@@ -137449,7 +137510,7 @@ export const evmNetworks = [
   {
     id: "195",
     isTestnet: true,
-    sortIndex: 1414,
+    sortIndex: 1403,
     name: "X Layer Testnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -137481,7 +137542,7 @@ export const evmNetworks = [
   {
     id: "204005",
     isTestnet: true,
-    sortIndex: 1415,
+    sortIndex: 1404,
     name: "X1 Network",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -137510,7 +137571,7 @@ export const evmNetworks = [
   {
     id: "51",
     isTestnet: true,
-    sortIndex: 1416,
+    sortIndex: 1405,
     name: "XDC Apothem Network",
     themeColor: "#b7b7b5",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/xdc.webp",
@@ -137542,7 +137603,7 @@ export const evmNetworks = [
   {
     id: "520",
     isTestnet: true,
-    sortIndex: 1419,
+    sortIndex: 1407,
     name: "XT Smart Chain Mainnet",
     themeColor: "#ffbf40",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/xsc.webp",
@@ -137577,7 +137638,7 @@ export const evmNetworks = [
   {
     id: "50006",
     isTestnet: true,
-    sortIndex: 1421,
+    sortIndex: 1409,
     name: "Yooldo Verse Testnet",
     themeColor: "#838b9d",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/yooldo_verse.webp",
@@ -137606,7 +137667,7 @@ export const evmNetworks = [
   {
     id: "3331",
     isTestnet: true,
-    sortIndex: 1422,
+    sortIndex: 1410,
     name: "ZCore Testnet",
     themeColor: "#105f54",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/zcore.webp",
@@ -137635,7 +137696,7 @@ export const evmNetworks = [
   {
     id: "383414847825",
     isTestnet: true,
-    sortIndex: 1424,
+    sortIndex: 1412,
     name: "Zeniq",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -137664,7 +137725,7 @@ export const evmNetworks = [
   {
     id: "7001",
     isTestnet: true,
-    sortIndex: 1425,
+    sortIndex: 1413,
     name: "ZetaChain Athens 3 Testnet",
     themeColor: "#005740",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/zetachain.webp",
@@ -137696,7 +137757,7 @@ export const evmNetworks = [
   {
     id: "282828",
     isTestnet: true,
-    sortIndex: 1426,
+    sortIndex: 1414,
     name: "Zillion Sepolia Testnet",
     themeColor: "#a134fa",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/zillion.webp",
@@ -137725,7 +137786,7 @@ export const evmNetworks = [
   {
     id: "33385",
     isTestnet: true,
-    sortIndex: 1427,
+    sortIndex: 1415,
     name: "Zilliqa EVM Devnet",
     themeColor: "#ffffff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/zilliqa.webp",
@@ -137754,7 +137815,7 @@ export const evmNetworks = [
   {
     id: "32990",
     isTestnet: true,
-    sortIndex: 1428,
+    sortIndex: 1416,
     name: "Zilliqa EVM Isolated Server",
     themeColor: "#ffffff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/zilliqa.webp",
@@ -137783,7 +137844,7 @@ export const evmNetworks = [
   {
     id: "33101",
     isTestnet: true,
-    sortIndex: 1429,
+    sortIndex: 1417,
     name: "Zilliqa EVM Testnet",
     themeColor: "#505050",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -137812,7 +137873,7 @@ export const evmNetworks = [
   {
     id: "33469",
     isTestnet: true,
-    sortIndex: 1430,
+    sortIndex: 1418,
     name: "Zilliqa-2 EVM Devnet",
     themeColor: "#ffffff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/zilliqa.webp",
@@ -137841,7 +137902,7 @@ export const evmNetworks = [
   {
     id: "380",
     isTestnet: true,
-    sortIndex: 1431,
+    sortIndex: 1419,
     name: "ZKAmoeba Testnet",
     themeColor: "#ffffff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/zkamoeba-micro.webp",
@@ -137873,7 +137934,7 @@ export const evmNetworks = [
   {
     id: "1261120",
     isTestnet: true,
-    sortIndex: 1432,
+    sortIndex: 1420,
     name: "zKatana",
     themeColor: "#0be3ff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/astarzk.webp",
@@ -137908,7 +137969,7 @@ export const evmNetworks = [
   {
     id: "43851",
     isTestnet: true,
-    sortIndex: 1433,
+    sortIndex: 1421,
     name: "ZKFair Testnet",
     themeColor: "#ffffff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/zkfair.webp",
@@ -137937,7 +137998,7 @@ export const evmNetworks = [
   {
     id: "810182",
     isTestnet: true,
-    sortIndex: 1434,
+    sortIndex: 1422,
     name: "zkLink Nova Goerli Testnet",
     themeColor: "#01d699",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/zklink-nova.webp",
@@ -137966,7 +138027,7 @@ export const evmNetworks = [
   {
     id: "810181",
     isTestnet: true,
-    sortIndex: 1435,
+    sortIndex: 1423,
     name: "zkLink Nova Sepolia Testnet",
     themeColor: "#01d699",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/zklink-nova.webp",
@@ -137995,7 +138056,7 @@ export const evmNetworks = [
   {
     id: "300",
     isTestnet: true,
-    sortIndex: 1436,
+    sortIndex: 1424,
     name: "zkSync Sepolia Testnet",
     themeColor: "#ffffff",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/zksync-era.svg",
@@ -138027,7 +138088,7 @@ export const evmNetworks = [
   {
     id: "999999999",
     isTestnet: true,
-    sortIndex: 1437,
+    sortIndex: 1425,
     name: "Zora Sepolia Testnet",
     themeColor: "#131b13",
     logo: "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/zoraSepoliaTestnet.webp",
